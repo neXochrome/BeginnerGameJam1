@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dwn221mktpei2"
-path.s3tc="res://.godot/imported/HouseLayout.jpg-351abc905b12c77676b84afea30bf621.s3tc.ctex"
+path.s3tc="res://.godot/imported/HouseLayout.jpg-206178749eda1c1140c5dd17cc89398b.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -11,8 +11,8 @@ metadata={
 
 [deps]
 
-source_file="res://HouseLayout.jpg"
-dest_files=["res://.godot/imported/HouseLayout.jpg-351abc905b12c77676b84afea30bf621.s3tc.ctex"]
+source_file="res://Assets/Textures/HouseLayout.jpg"
+dest_files=["res://.godot/imported/HouseLayout.jpg-206178749eda1c1140c5dd17cc89398b.s3tc.ctex"]
 
 [params]
 
