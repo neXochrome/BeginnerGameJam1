@@ -1,6 +1,6 @@
-[gd_scene format=3 uid="uid://d3qasxtqc5b51"]
+[gd_scene format=3 uid="uid://d38locbocja67"]
 
-[ext_resource type="Script" uid="uid://iywqa7c4ut54" path="res://Scenes/Player/player.gd" id="1_uvnfx"]
+[ext_resource type="Script" uid="uid://bouw4mbswngru" path="res://Scenes/Player/player.gd" id="1_uvnfx"]
 
 [sub_resource type="CapsuleMesh" id="CapsuleMesh_6e1qy"]
 

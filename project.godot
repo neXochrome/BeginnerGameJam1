@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="JamProject"
-run/main_scene="uid://iae6y6puigef"
+run/main_scene="uid://yoyuhgr6dsp1"
 config/features=PackedStringArray("4.8", "GL Compatibility")
 config/icon="res://icon.svg"
 
@@ -41,7 +41,7 @@ Left={
 "keycode": 0,
 "physical_keycode": 65,
 "key_label": 0,
-"unicode": 113,
+"unicode": 97,
 "location": 0,
 "echo": false,
 "script": null
@@ -58,7 +58,7 @@ Left={
 "keycode": 0,
 "physical_keycode": 81,
 "key_label": 0,
-"unicode": 97,
+"unicode": 113,
 "location": 0,
 "echo": false,
 "script": null
@@ -100,7 +100,7 @@ Forward={
 "keycode": 0,
 "physical_keycode": 87,
 "key_label": 0,
-"unicode": 122,
+"unicode": 119,
 "location": 0,
 "echo": false,
 "script": null
@@ -117,7 +117,7 @@ Forward={
 "keycode": 0,
 "physical_keycode": 90,
 "key_label": 0,
-"unicode": 119,
+"unicode": 122,
 "location": 0,
 "echo": false,
 "script": null
