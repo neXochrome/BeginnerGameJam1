@@ -10,8 +10,6 @@ metadata={
 
 [deps]
 
-source_file="res://Assets/Textures/grids/Dark (2)/texture_01.png"
-dest_files=["res://.godot/imported/texture_01.png-e4d982a07191c40d75b9c12728f44923.ctex"]
 
 [params]
 

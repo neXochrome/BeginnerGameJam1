@@ -3,7 +3,6 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://btx87vqphurms"
-path.s3tc="res://.godot/imported/texture_06.png-fe513aebf579a506f7fa2250c579980d.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -11,8 +10,6 @@ metadata={
 
 [deps]
 
-source_file="res://Assets/Textures/grids/Dark (2)/texture_06.png"
-dest_files=["res://.godot/imported/texture_06.png-fe513aebf579a506f7fa2250c579980d.s3tc.ctex"]
 
 [params]
 

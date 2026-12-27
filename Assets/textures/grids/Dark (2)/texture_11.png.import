@@ -3,15 +3,12 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://b1qursb7tjed8"
-path="res://.godot/imported/texture_11.png-5492d1bb00451296f6a59e2536315f5f.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/Textures/grids/Dark (2)/texture_11.png"
-dest_files=["res://.godot/imported/texture_11.png-5492d1bb00451296f6a59e2536315f5f.ctex"]
 
 [params]
 
