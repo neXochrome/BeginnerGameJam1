@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://iae6y6puigef"]
 
-[ext_resource type="PackedScene" uid="uid://d3qasxtqc5b51" path="res://Scenes/player.tscn" id="1_a02cp"]
-[ext_resource type="Texture2D" uid="uid://btx87vqphurms" path="res://Assets/textures/grids/Dark (2)/texture_06.png" id="1_go701"]
+[ext_resource type="Texture2D" uid="uid://btx87vqphurms" path="res://Assets/textures/grids/Dark (2)/texture_06.png" id="1_s7hl4"]
+[ext_resource type="PackedScene" uid="uid://d3qasxtqc5b51" path="res://Scenes/Player/player.tscn" id="2_arg7f"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_5ukr8"]
 
@@ -16,7 +16,7 @@ sdfgi_use_occlusion = true
 fog_enabled = true
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_5a7ea"]
-albedo_texture = ExtResource("1_go701")
+albedo_texture = ExtResource("1_s7hl4")
 uv1_triplanar = true
 
 [node name="World" type="Node3D" unique_id=1630718648]
@@ -39,7 +39,7 @@ use_collision = true
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.179, 1, 2.382)
 use_collision = true
 
-[node name="Player" parent="." unique_id=1027590084 instance=ExtResource("1_a02cp")]
+[node name="Player" parent="." unique_id=1027590084 instance=ExtResource("2_arg7f")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 0)
 
 [node name="CSGBox3D" type="CSGBox3D" parent="." unique_id=1697724704]

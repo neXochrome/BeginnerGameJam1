@@ -1,13 +1,13 @@
 [gd_scene format=3 uid="uid://d3qasxtqc5b51"]
 
-[ext_resource type="Script" uid="uid://iywqa7c4ut54" path="res://Scripts/player.gd" id="1_v0iea"]
+[ext_resource type="Script" uid="uid://iywqa7c4ut54" path="res://Scenes/Player/player.gd" id="1_uvnfx"]
 
 [sub_resource type="CapsuleMesh" id="CapsuleMesh_6e1qy"]
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_m45ma"]
 
 [node name="Player" type="CharacterBody3D" unique_id=1027590084]
-script = ExtResource("1_v0iea")
+script = ExtResource("1_uvnfx")
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1942913913]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
