@@ -2,6 +2,8 @@
 
 [ext_resource type="Texture2D" uid="uid://5a61f6g22xd6" path="res://Assets/Textures/PrototypeTextures/Dark/texture_06.png" id="1_k0o2j"]
 [ext_resource type="PackedScene" uid="uid://d38locbocja67" path="res://Scenes/Player/player.tscn" id="2_qe5b4"]
+[ext_resource type="PackedScene" uid="uid://dfpatff4d5okj" path="res://addons/godot_3d_cursor/scenes/3d_cursor.tscn" id="3_pem2h"]
+[ext_resource type="Script" uid="uid://dt04kfvdc21nb" path="res://addons/godot_3d_cursor/scripts/3d_cursor.gd" id="3_xlku6"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_uydl6"]
 sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
@@ -16,7 +18,6 @@ sky = SubResource("Sky_k0o2j")
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_pem2h"]
 transparency = 1
-albedo_color = Color(1, 1, 1, 0.3372549)
 albedo_texture = ExtResource("1_k0o2j")
 uv1_scale = Vector3(2, 2, 2)
 uv1_triplanar = true
@@ -28,7 +29,30 @@ size = Vector3(300, 1, 300)
 [sub_resource type="BoxShape3D" id="BoxShape3D_k0o2j"]
 size = Vector3(300, 1, 300)
 
+[sub_resource type="Gradient" id="Gradient_qe5b4"]
+offsets = PackedFloat32Array(0, 0.1724138, 0.5221675, 0.8522167, 1)
+colors = PackedColorArray(0, 0, 0, 1, 0, 0, 0, 1, 0.17624411, 0.17624414, 0.17624411, 1, 0, 0, 0, 1, 0, 0, 0, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_1cxka"]
+gradient = SubResource("Gradient_qe5b4")
+fill_from = Vector2(1, 0)
+fill_to = Vector2(0, 0)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_8jqqa"]
+albedo_texture = SubResource("GradientTexture2D_1cxka")
+uv1_scale = Vector3(3, 3, 3)
+
+[sub_resource type="BoxMesh" id="BoxMesh_qe5b4"]
+material = SubResource("StandardMaterial3D_8jqqa")
+size = Vector3(15.838867, 1.2538452, 305)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_qe5b4"]
+size = Vector3(15.838867, 1.2764282, 305)
+
 [node name="TestingScene" type="Node3D" unique_id=522583142]
+
+[node name="Player" parent="." unique_id=1027590084 instance=ExtResource("2_qe5b4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.07727, 0.23260176)
 
 [node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=858575255]
 environment = SubResource("Environment_qe5b4")
@@ -37,12 +61,54 @@ environment = SubResource("Environment_qe5b4")
 transform = Transform3D(-0.8660254, -0.43301278, 0.25, 0, 0.49999997, 0.86602545, -0.50000006, 0.75, -0.43301266, 0, 0, 0)
 shadow_enabled = true
 
-[node name="WorldFloor" type="StaticBody3D" parent="." unique_id=2028367862]
+[node name="World" type="Node3D" parent="." unique_id=834739197]
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="WorldFloor" unique_id=909388492]
+[node name="WorldFloor" type="StaticBody3D" parent="World" unique_id=2028367862]
+metadata/_edit_lock_ = true
+metadata/_edit_group_ = true
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="World/WorldFloor" unique_id=909388492]
 mesh = SubResource("BoxMesh_xlku6")
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="WorldFloor" unique_id=459030875]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="World/WorldFloor" unique_id=459030875]
 shape = SubResource("BoxShape3D_k0o2j")
 
-[node name="Player" parent="." unique_id=1027590084 instance=ExtResource("2_qe5b4")]
+[node name="Road" type="StaticBody3D" parent="World" unique_id=1223280963]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="World/Road" unique_id=563588006]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.1269226, 0)
+mesh = SubResource("BoxMesh_qe5b4")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="World/Road" unique_id=774724787]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.13821411, 0)
+shape = SubResource("BoxShape3D_qe5b4")
+
+[node name="CSGBox3D" type="CSGBox3D" parent="World" unique_id=845154804]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 51, 0, 0)
+
+[node name="3DCursor" type="Marker3D" parent="." unique_id=4171534 groups=["Plugin3DCursor"] instance=ExtResource("3_pem2h")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -30.252441, 3.2158322, 7.516762)
+gizmo_extents = 0.0
+script = ExtResource("3_xlku6")
+metadata/cursor_id = 0
+metadata/size_scale = 1.0
+metadata/constant_screen_size = false
+metadata/show_title_label = true
+metadata/show_number_label = true
+metadata/scale_affect_labels = true
+metadata/_edit_lock_ = true
+
+[node name="CSGBox3D" type="CSGBox3D" parent="." unique_id=1023506403]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -48, 0.32789278, 0)
+size = Vector3(36, 1, 24)
+
+[node name="CSGBox3D2" type="CSGBox3D" parent="." unique_id=585087926]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -34.960663, 3.2158322, -7.164612)
+size = Vector3(0.4951172, 6.775879, 9.650757)
+
+[node name="CSGBox3D3" type="CSGBox3D" parent="." unique_id=1658878969]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -30.252441, 3.2158322, 7.516762)
+size = Vector3(0.4951172, 6.775879, 8.935181)
+
+[node name="CSGBox3D3" type="CSGBox3D" parent="CSGBox3D3" unique_id=393451562]
+size = Vector3(0.4951172, 6.775879, 8.935181)
