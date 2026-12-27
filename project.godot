@@ -41,7 +41,7 @@ Left={
 "keycode": 0,
 "physical_keycode": 65,
 "key_label": 0,
-"unicode": 113,
+"unicode": 97,
 "location": 0,
 "echo": false,
 "script": null
@@ -58,7 +58,7 @@ Left={
 "keycode": 0,
 "physical_keycode": 81,
 "key_label": 0,
-"unicode": 97,
+"unicode": 113,
 "location": 0,
 "echo": false,
 "script": null
@@ -100,7 +100,7 @@ Forward={
 "keycode": 0,
 "physical_keycode": 87,
 "key_label": 0,
-"unicode": 122,
+"unicode": 119,
 "location": 0,
 "echo": false,
 "script": null
@@ -117,7 +117,7 @@ Forward={
 "keycode": 0,
 "physical_keycode": 90,
 "key_label": 0,
-"unicode": 119,
+"unicode": 122,
 "location": 0,
 "echo": false,
 "script": null

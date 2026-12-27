@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://t22tewno1ok4"]
 
 [ext_resource type="Texture2D" uid="uid://5a61f6g22xd6" path="res://Assets/Textures/PrototypeTextures/Dark/texture_06.png" id="1_k0o2j"]
-[ext_resource type="PackedScene" uid="uid://d3qasxtqc5b51" path="res://Scenes/player.tscn" id="2_qe5b4"]
+[ext_resource type="PackedScene" uid="uid://d38locbocja67" path="res://Scenes/Player/player.tscn" id="2_qe5b4"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_uydl6"]
 sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
@@ -46,4 +46,3 @@ mesh = SubResource("BoxMesh_xlku6")
 shape = SubResource("BoxShape3D_k0o2j")
 
 [node name="Player" parent="." unique_id=1027590084 instance=ExtResource("2_qe5b4")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4.81479, 0)
