@@ -1,8 +1,9 @@
+class_name player
 extends CharacterBody3D
 
 
 var SPEED = 0.0
-const SENSITIVITY = 0.005
+var SENSITIVITY = 0.005
 const SPRINT_SPEED = 8.0
 const WALK_SPEED = 2.5
 
@@ -18,6 +19,9 @@ func _ready() -> void:
 	Input.mouse_mode = Input.MOUSE_MODE_CAPTURED
 
 func _unhandled_input(event):
+	if Dialogue.is_active():
+		return
+		
 	if event is InputEventMouseMotion:
 		head.rotate_y(-event.relative.x * SENSITIVITY)
 		camera_3d.rotate_x(-event.relative.y * SENSITIVITY)
@@ -26,8 +30,10 @@ func _unhandled_input(event):
 func _physics_process(delta: float) -> void:
 	if not is_on_floor():
 		velocity += get_gravity() * delta
-
-	var input_dir := Input.get_vector("Left", "Right", "Forward", "Back")
+	
+	var input_dir = Vector2.ZERO
+	if not Dialogue.is_active():
+		input_dir = Input.get_vector("Left", "Right", "Forward", "Back")
 	var direction := (head.transform.basis * Vector3(input_dir.x, 0, input_dir.y)).normalized()
 	if direction:
 		velocity.x = direction.x * SPEED
@@ -53,3 +59,8 @@ func _headbob(time) -> Vector3:
 	pos.y = sin(time * frequency) * amplitude
 	pos.x = cos(time * frequency / 2) * amplitude
 	return pos
+	
+func _stoping_movement():
+	SPEED = 0
+	SENSITIVITY = 0
+	

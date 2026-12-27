@@ -1,5 +1,7 @@
 [gd_scene format=3 uid="uid://deejgu4omu27f"]
 
+[ext_resource type="Script" uid="uid://c6at473s8aoc2" path="res://Scenes/Dialogue/dialogue.gd" id="1_fero3"]
+
 [node name="Dialogue" type="Control" unique_id=527217311]
 layout_mode = 3
 anchors_preset = 15
@@ -7,6 +9,8 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+mouse_filter = 2
+script = ExtResource("1_fero3")
 metadata/_edit_use_anchors_ = true
 
 [node name="Text" type="Label" parent="." unique_id=742154383]

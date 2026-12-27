@@ -7,11 +7,14 @@
 [sub_resource type="CylinderShape3D" id="CylinderShape3D_glv2g"]
 height = 1.0078125
 
-[node name="Phone" type="StaticBody3D" unique_id=428866391]
+[node name="Phone" type="StaticBody3D" unique_id=428866391 groups=["Interactibles"]]
 script = ExtResource("1_w0vie")
+sentences = Array[String](["You  : Hello, My Friend (Space to continue...)", "Bob : How are you (Space to continue...)", "You : Goodbye (Space to continue...)"])
 
 [node name="CSGMesh3D" type="CSGMesh3D" parent="." unique_id=1889432546]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 0)
+use_collision = true
+collision_layer = 2
 mesh = SubResource("TubeTrailMesh_r25sx")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=2066851518]

@@ -1,11 +1,12 @@
 extends StaticBody3D
 
+# Nodes References
+@export var sentences: Array[String] = [
+	"Hello, My Friend (Space to continue...)",
+	"How are you (Space to continue...)",
+	"Goodbye (Space to continue...)"
+]
 
-# Called when the node enters the scene tree for the first time.
-func _ready() -> void:
-	pass # Replace with function body.
-
-
-# Called every frame. 'delta' is the elapsed time since the previous frame.
-func _process(delta: float) -> void:
-	pass
+# Functions
+func interact():
+	Dialogue.StartDialogue(sentences)

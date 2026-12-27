@@ -5,9 +5,7 @@ extends Control
 @onready var timer: Timer = $Timer
 
 # Variables
-var dialogue_array : Array = [
-	""
-]
+var dialogue_array : Array = []
 var dialogue_index : int = 0:
 	set(value):
 		dialogue_index = value
@@ -16,6 +14,7 @@ var dialogue_index : int = 0:
 
 # Functions
 func _ready() -> void:
+	mouse_filter = Control.MOUSE_FILTER_IGNORE
 	text.text = ""
 	timer.timeout.connect(_animate_label)
 	
@@ -35,3 +34,13 @@ func _animate_label():
 func _input(event) -> void:
 	if Input.is_action_just_pressed("Continue"):
 		_animate_label()
+		
+func StartDialogue(sentences: Array):
+	timer.stop()
+	text.text = ""
+	dialogue_array = sentences
+	dialogue_index = 0
+	_animate_label()
+	
+func is_active() -> bool:
+	return text.text != ""
