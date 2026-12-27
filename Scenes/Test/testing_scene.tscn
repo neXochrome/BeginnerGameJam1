@@ -11,10 +11,6 @@ sky_material = SubResource("ProceduralSkyMaterial_uydl6")
 background_mode = 2
 sky = SubResource("Sky_k0o2j")
 
-[sub_resource type="SphereMesh" id="SphereMesh_uydl6"]
-
-[sub_resource type="SphereShape3D" id="SphereShape3D_uydl6"]
-
 [node name="TestingScene" type="Node3D" unique_id=522583142]
 
 [node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=858575255]
@@ -30,13 +26,3 @@ size = Vector3(7.578369, 1, 6.720459)
 
 [node name="Camera3D" type="Camera3D" parent="." unique_id=667570869]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.654335, 5.369507)
-
-[node name="RigidBody3D" type="RigidBody3D" parent="." unique_id=986945763]
-
-[node name="MeshInstance3D" type="MeshInstance3D" parent="RigidBody3D" unique_id=127101285]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.7637386, 0)
-mesh = SubResource("SphereMesh_uydl6")
-
-[node name="CollisionShape3D" type="CollisionShape3D" parent="RigidBody3D" unique_id=1183770504]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.7637386, 0)
-shape = SubResource("SphereShape3D_uydl6")
