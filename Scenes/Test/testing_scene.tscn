@@ -1,5 +1,7 @@
 [gd_scene format=3 uid="uid://t22tewno1ok4"]
 
+[ext_resource type="Texture2D" uid="uid://5a61f6g22xd6" path="res://Assets/Textures/PrototypeTextures/Dark/texture_06.png" id="1_k0o2j"]
+
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_uydl6"]
 sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
 ground_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
@@ -11,6 +13,20 @@ sky_material = SubResource("ProceduralSkyMaterial_uydl6")
 background_mode = 2
 sky = SubResource("Sky_k0o2j")
 
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_pem2h"]
+transparency = 1
+albedo_color = Color(1, 1, 1, 0.3372549)
+albedo_texture = ExtResource("1_k0o2j")
+uv1_scale = Vector3(2, 2, 2)
+uv1_triplanar = true
+
+[sub_resource type="BoxMesh" id="BoxMesh_xlku6"]
+material = SubResource("StandardMaterial3D_pem2h")
+size = Vector3(300, 1, 300)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_k0o2j"]
+size = Vector3(300, 1, 300)
+
 [node name="TestingScene" type="Node3D" unique_id=522583142]
 
 [node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=858575255]
@@ -20,9 +36,13 @@ environment = SubResource("Environment_qe5b4")
 transform = Transform3D(-0.8660254, -0.43301278, 0.25, 0, 0.49999997, 0.86602545, -0.50000006, 0.75, -0.43301266, 0, 0, 0)
 shadow_enabled = true
 
-[node name="CSGBox3D" type="CSGBox3D" parent="." unique_id=814774898]
-use_collision = true
-size = Vector3(7.578369, 1, 6.720459)
-
 [node name="Camera3D" type="Camera3D" parent="." unique_id=667570869]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.654335, 5.369507)
+
+[node name="WorldFloor" type="StaticBody3D" parent="." unique_id=2028367862]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="WorldFloor" unique_id=909388492]
+mesh = SubResource("BoxMesh_xlku6")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="WorldFloor" unique_id=459030875]
+shape = SubResource("BoxShape3D_k0o2j")
