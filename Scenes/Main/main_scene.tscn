@@ -1,3 +1,48 @@
 [gd_scene format=3 uid="uid://yoyuhgr6dsp1"]
 
+[ext_resource type="Texture2D" uid="uid://5a61f6g22xd6" path="res://Assets/Textures/PrototypeTextures/Dark/texture_06.png" id="1_llcsg"]
+[ext_resource type="PackedScene" uid="uid://d38locbocja67" path="res://Scenes/Player/player.tscn" id="2_nmunk"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_ywtrf"]
+sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
+ground_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
+
+[sub_resource type="Sky" id="Sky_k0o2j"]
+sky_material = SubResource("ProceduralSkyMaterial_ywtrf")
+
+[sub_resource type="Environment" id="Environment_dahi5"]
+background_mode = 2
+sky = SubResource("Sky_k0o2j")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_pem2h"]
+transparency = 1
+albedo_color = Color(1, 1, 1, 0.3372549)
+albedo_texture = ExtResource("1_llcsg")
+uv1_scale = Vector3(2, 2, 2)
+uv1_triplanar = true
+
+[sub_resource type="BoxMesh" id="BoxMesh_ip5ju"]
+material = SubResource("StandardMaterial3D_pem2h")
+size = Vector3(300, 1, 300)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_d5b16"]
+size = Vector3(300, 1, 300)
+
 [node name="MainScene" type="Node3D" unique_id=723958185]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=614101409]
+environment = SubResource("Environment_dahi5")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=222036190]
+transform = Transform3D(-0.8660254, -0.43301278, 0.25, 0, 0.49999997, 0.86602545, -0.50000006, 0.75, -0.43301266, 0, 0, 0)
+shadow_enabled = true
+
+[node name="WorldFloor" type="StaticBody3D" parent="." unique_id=429515691]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="WorldFloor" unique_id=1664409465]
+mesh = SubResource("BoxMesh_ip5ju")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="WorldFloor" unique_id=338809362]
+shape = SubResource("BoxShape3D_d5b16")
+
+[node name="Player" parent="." unique_id=1027590084 instance=ExtResource("2_nmunk")]
