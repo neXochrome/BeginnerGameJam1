@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://d38locbocja67"]
 
 [ext_resource type="Script" uid="uid://bouw4mbswngru" path="res://Scenes/Player/player.gd" id="1_uvnfx"]
+[ext_resource type="Script" uid="uid://dmedh138yjamx" path="res://Scenes/Player/Interaction.gd" id="2_a3d8c"]
 
 [sub_resource type="CapsuleMesh" id="CapsuleMesh_6e1qy"]
 
@@ -13,11 +14,16 @@ script = ExtResource("1_uvnfx")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
 mesh = SubResource("CapsuleMesh_6e1qy")
 
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=2095995664]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
+shape = SubResource("CapsuleShape3D_m45ma")
+
 [node name="Head" type="Node3D" parent="." unique_id=807298367]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5, -0.15787601)
 
 [node name="Camera3D" type="Camera3D" parent="Head" unique_id=1663214444]
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=2095995664]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
-shape = SubResource("CapsuleShape3D_m45ma")
+[node name="RayCast3D" type="RayCast3D" parent="Head" unique_id=2016034036]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0, 0)
+target_position = Vector3(0, 1.5, 0)
+script = ExtResource("2_a3d8c")

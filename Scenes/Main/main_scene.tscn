@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://yoyuhgr6dsp1"]
 
-[ext_resource type="Texture2D" uid="uid://5a61f6g22xd6" path="res://Assets/Textures/PrototypeTextures/Dark/texture_06.png" id="1_llcsg"]
+[ext_resource type="Texture2D" uid="uid://5a61f6g22xd6" path="res://Assets/textures/PrototypeTextures/Dark/texture_06.png" id="1_llcsg"]
 [ext_resource type="PackedScene" uid="uid://d38locbocja67" path="res://Scenes/Player/player.tscn" id="2_nmunk"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_ywtrf"]
@@ -46,3 +46,4 @@ mesh = SubResource("BoxMesh_ip5ju")
 shape = SubResource("BoxShape3D_d5b16")
 
 [node name="Player" parent="." unique_id=1027590084 instance=ExtResource("2_nmunk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 0)

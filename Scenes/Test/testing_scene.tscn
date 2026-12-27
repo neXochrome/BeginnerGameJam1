@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://t22tewno1ok4"]
 
-[ext_resource type="Texture2D" uid="uid://5a61f6g22xd6" path="res://Assets/textures/PrototypeTextures/Dark/texture_06.png" id="1_k0o2j"]
+[ext_resource type="Texture2D" uid="uid://5a61f6g22xd6" path="res://Assets/Textures/PrototypeTextures/Dark/texture_06.png" id="1_k0o2j"]
 [ext_resource type="PackedScene" uid="uid://d38locbocja67" path="res://Scenes/Player/player.tscn" id="2_qe5b4"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_uydl6"]
