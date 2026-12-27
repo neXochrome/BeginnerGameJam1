@@ -4,7 +4,6 @@
 [ext_resource type="PackedScene" uid="uid://d38locbocja67" path="res://Scenes/Player/player.tscn" id="2_qe5b4"]
 [ext_resource type="Texture2D" uid="uid://dwn221mktpei2" path="res://HouseLayout.jpg" id="3_8jqqa"]
 [ext_resource type="PackedScene" uid="uid://dfpatff4d5okj" path="res://addons/godot_3d_cursor/scenes/3d_cursor.tscn" id="3_pem2h"]
-[ext_resource type="Script" uid="uid://dt04kfvdc21nb" path="res://addons/godot_3d_cursor/scripts/3d_cursor.gd" id="3_xlku6"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_uydl6"]
 sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
@@ -20,6 +19,7 @@ sky = SubResource("Sky_k0o2j")
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_pem2h"]
 transparency = 1
+albedo_color = Color(1, 1, 1, 0.3372549)
 albedo_texture = ExtResource("1_k0o2j")
 uv1_scale = Vector3(2, 2, 2)
 uv1_triplanar = true
@@ -275,10 +275,8 @@ size = Vector3(18.553345, 3.6626587, 14.07428)
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -163.09464, 0, -74.47852)
 size = Vector3(18.553345, 3.6626587, 14.07428)
 
-[node name="3DCursor" type="Marker3D" parent="." unique_id=4171534 groups=["Plugin3DCursor"] instance=ExtResource("3_pem2h")]
+[node name="3DCursor" parent="." unique_id=4171534 instance=ExtResource("3_pem2h")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 127.59618, 1.9981284, -27.198662)
-gizmo_extents = 0.0
-script = ExtResource("3_xlku6")
 metadata/cursor_id = 0
 metadata/size_scale = 1.0
 metadata/constant_screen_size = false
