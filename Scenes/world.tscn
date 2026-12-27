@@ -1,7 +1,6 @@
 [gd_scene format=3 uid="uid://iae6y6puigef"]
 
 [ext_resource type="PackedScene" uid="uid://d3qasxtqc5b51" path="res://Scenes/player.tscn" id="1_a02cp"]
-[ext_resource type="Texture2D" path="res://Assets/textures/grids/Dark/texture_06.png" id="1_go701"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_5ukr8"]
 
@@ -16,7 +15,6 @@ sdfgi_use_occlusion = true
 fog_enabled = true
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_5a7ea"]
-albedo_texture = ExtResource("1_go701")
 uv1_triplanar = true
 
 [node name="World" type="Node3D" unique_id=1630718648]
