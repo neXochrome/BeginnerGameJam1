@@ -326,11 +326,13 @@ func is_in_3d_tab() -> bool:
 
 	# WARNING: Hacky solution below
 	var editor_main_screen := EditorInterface.get_editor_main_screen()
-	var screen := editor_main_screen.get_children()[1]
-	if not screen is Node:
-		return false
+	var screens: Array[Node] = editor_main_screen.get_children()
 
-	return screen.is_visible_in_tree()
+	for screen: Node in screens:
+		if screen.is_visible_in_tree():
+			return true
+
+	return false
 
 
 func unset_cursor() -> void:
