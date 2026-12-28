@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://bah80xikjvrev"]
+
+[ext_resource type="Script" uid="uid://kplip46qww5" path="res://Scenes/Door/Door.gd" id="1_clkno"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_tdaws"]
+size = Vector3(0.14648438, 3.4476547, 1.4025879)
+
+[sub_resource type="BoxMesh" id="BoxMesh_h7sat"]
+size = Vector3(0.13867188, 3.4511719, 1.4377441)
+
+[node name="Pivot" type="Node3D" unique_id=1511807684 groups=["Usable"]]
+
+[node name="Door" type="StaticBody3D" parent="." unique_id=1420468571 groups=["Interaction", "Usable"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.7)
+script = ExtResource("1_clkno")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Door" unique_id=69768143]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.000313282, 0)
+shape = SubResource("BoxShape3D_tdaws")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Door" unique_id=1304199499]
+mesh = SubResource("BoxMesh_h7sat")

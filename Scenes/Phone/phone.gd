@@ -7,6 +7,16 @@ extends StaticBody3D
 	"Goodbye (Space to continue...)"
 ]
 
+func Aim():
+	GameManager.crosshair.Display()
+
+func NotAim():
+	GameManager.crosshair.NotDisplay()
+
 # Functions
-func interact():
+func Interact():
+	if GameManager.task_manager.is_in_progress("phone"):
+		GameManager.task_manager.to_do("phone")
+		NotAim()
+	
 	GameManager.dialogue.StartDialogue(sentences)
