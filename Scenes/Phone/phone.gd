@@ -9,4 +9,4 @@ extends StaticBody3D
 
 # Functions
 func interact():
-	Dialogue.StartDialogue(sentences)
+	GameManager.dialogue.StartDialogue(sentences)
