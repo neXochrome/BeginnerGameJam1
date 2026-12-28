@@ -59,3 +59,4 @@ metadata/show_title_label = true
 metadata/show_number_label = true
 metadata/scale_affect_labels = true
 metadata/_edit_lock_ = true
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 0)

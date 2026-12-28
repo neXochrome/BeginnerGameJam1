@@ -1,0 +1,12 @@
+extends RayCast3D
+
+# Variables
+var Interaction = false
+var hit
+
+# Function
+func _process(delta: float) -> void:
+	if is_colliding() and Input.is_action_just_pressed("Interact") and hit.is_in_group("Interactibles"):
+		hit = get_collider()
+		print(hit.name + " is use")
+		Interaction = true
