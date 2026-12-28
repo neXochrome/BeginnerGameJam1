@@ -1,20 +1,19 @@
 [gd_scene format=3 uid="uid://byce2ung37wxg"]
 
-[ext_resource type="Texture2D" uid="uid://cs8pkbjqikrpo" path="res://Assets/Textures/starry-night.png" id="1_gdpgs"]
 [ext_resource type="PackedScene" uid="uid://d2qg0fib40gqt" path="res://Scenes/Props/Road/road.tscn" id="1_prx2t"]
 [ext_resource type="Texture2D" uid="uid://cbsfrdho1po2l" path="res://Assets/Textures/PrototypeTextures/Dark/texture_07.png" id="2_vbvu6"]
 [ext_resource type="PackedScene" uid="uid://d38locbocja67" path="res://Scenes/Player/player.tscn" id="3_42e0b"]
 [ext_resource type="PackedScene" uid="uid://cjsookwjjak54" path="res://Scenes/Props/House/basic_cube_test.tscn" id="4_jqblg"]
+[ext_resource type="PackedScene" uid="uid://dfpatff4d5okj" path="res://addons/godot_3d_cursor/scenes/3d_cursor.tscn" id="5_1xvj6"]
 
-[sub_resource type="PanoramaSkyMaterial" id="PanoramaSkyMaterial_1xvj6"]
-panorama = ExtResource("1_gdpgs")
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_e5gwl"]
 
-[sub_resource type="Sky" id="Sky_1xvj6"]
-sky_material = SubResource("PanoramaSkyMaterial_1xvj6")
+[sub_resource type="Sky" id="Sky_yh80n"]
+sky_material = SubResource("ProceduralSkyMaterial_e5gwl")
 
-[sub_resource type="Environment" id="Environment_jqblg"]
+[sub_resource type="Environment" id="Environment_g0wpk"]
 background_mode = 2
-sky = SubResource("Sky_1xvj6")
+sky = SubResource("Sky_yh80n")
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_prx2t"]
 albedo_texture = ExtResource("2_vbvu6")
@@ -23,10 +22,10 @@ uv1_triplanar = true
 [node name="3dMuseum" type="Node3D" unique_id=1704577814]
 
 [node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=670973593]
-environment = SubResource("Environment_jqblg")
+environment = SubResource("Environment_g0wpk")
 
 [node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1234306716]
-transform = Transform3D(-0.8660254, -0.43301278, 0.25, 0, 0.49999997, 0.86602545, -0.50000006, 0.75, -0.43301266, 0, 0, 0)
+transform = Transform3D(-1.7613615e-07, 0.9659258, -0.25881898, 7.956734e-08, 0.25881892, 0.9659259, 1, 1.4672857e-07, -1.2359364e-07, 0, 5, 0)
 shadow_enabled = true
 
 [node name="Floor" type="CSGBox3D" parent="." unique_id=170437293]
@@ -44,3 +43,18 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.3219817, 1.3806736, 5.02174
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.9473566, 5.4584513)
 
 [node name="BasicCubeTest" parent="Objects" unique_id=384513354 instance=ExtResource("4_jqblg")]
+
+[node name="TestHouse" type="Node3D" parent="." unique_id=1073942668]
+
+[node name="Floor" type="Node3D" parent="TestHouse" unique_id=1670116588]
+
+[node name="Walls" type="Node3D" parent="TestHouse" unique_id=1930119838]
+
+[node name="3DCursor" parent="." unique_id=70521302 instance=ExtResource("5_1xvj6")]
+metadata/cursor_id = 0
+metadata/size_scale = 1.0
+metadata/constant_screen_size = false
+metadata/show_title_label = true
+metadata/show_number_label = true
+metadata/scale_affect_labels = true
+metadata/_edit_lock_ = true
