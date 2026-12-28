@@ -7,7 +7,7 @@ extends CharacterBody3D
 # Variables
 var SPEED
 var direction = Vector3.ZERO
-var input_direction = Vector3.ZERO
+var input_direction := Vector2.ZERO
 var SENSITIVITY = 0.002
 var FOV = 75.0
 var FOV_CHANGE = 5.0
@@ -32,12 +32,18 @@ func _ready() -> void:
 	Input.mouse_mode = Input.MOUSE_MODE_CAPTURED
 	
 func _unhandled_input(event: InputEvent) -> void:
+	if GameManager.dialogue.is_active():
+		return
+	
 	if event is InputEventMouseMotion:
 		head.rotate_y(-event.relative.x * SENSITIVITY)
 		camera.rotate_x(-event.relative.y * SENSITIVITY)
 		camera.rotation.x = clamp(camera.rotation.x, deg_to_rad(-40), deg_to_rad(60))
 
 func _physics_process(delta: float) -> void:
+	if GameManager.dialogue.is_active():
+		return
+	
 	if not is_on_floor():
 		velocity += get_gravity() * delta
 		
@@ -51,7 +57,9 @@ func _physics_process(delta: float) -> void:
 		StateMovement.air:
 			SPEED = AIR_SPEED
 
-	input_direction = Input.get_vector("Left", "Right", "Forward", "Back")
+	if not GameManager.dialogue.is_active():
+		input_direction = Input.get_vector("Left", "Right", "Forward", "Back")
+		
 	direction = (head.transform.basis * Vector3(input_direction.x, 0, input_direction.y)).normalized()
 	if is_on_floor():
 		if direction:

@@ -1,7 +1,7 @@
 extends RayCast3D
 
 func _physics_process(_delta):
-	if Dialogue.is_active():
+	if GameManager.dialogue.is_active():
 		return
 		
 	if is_colliding() and Input.is_action_just_pressed("Interact"):

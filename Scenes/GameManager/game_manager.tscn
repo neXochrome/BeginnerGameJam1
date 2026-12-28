@@ -1,0 +1,62 @@
+[gd_scene format=3 uid="uid://diyskwnte25gs"]
+
+[ext_resource type="Script" uid="uid://dk4yonipvfl4p" path="res://Scenes/GameManager/game_manager.gd" id="1_ihm82"]
+[ext_resource type="Script" uid="uid://c6at473s8aoc2" path="res://Scenes/GameManager/dialogue.gd" id="1_mtm67"]
+
+[node name="GameManager" type="Node" unique_id=1130730342]
+script = ExtResource("1_ihm82")
+
+[node name="DialogueManager" type="Control" parent="." unique_id=527217311]
+layout_mode = 3
+anchor_left = -0.00086805556
+anchor_top = 0.8611111
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+script = ExtResource("1_mtm67")
+metadata/_edit_use_anchors_ = true
+
+[node name="Text" type="Label" parent="DialogueManager" unique_id=742154383]
+layout_mode = 1
+anchors_preset = 14
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_top = -11.5
+offset_bottom = 11.5
+grow_horizontal = 2
+grow_vertical = 2
+text = "You : Hello my friend, how you doing"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Timer" type="Timer" parent="DialogueManager" unique_id=44662720]
+wait_time = 0.1
+one_shot = true
+
+[node name="TaskManager" type="Control" parent="." unique_id=151344071]
+layout_mode = 3
+anchor_right = 1.0
+anchor_bottom = 0.108
+offset_bottom = 0.01599884
+grow_horizontal = 2
+size_flags_horizontal = 4
+size_flags_vertical = 0
+
+[node name="Text" type="RichTextLabel" parent="TaskManager" unique_id=1356355907]
+layout_mode = 1
+anchors_preset = 14
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = 1.000061
+offset_top = -11.0
+offset_right = -1.0
+offset_bottom = 12.000008
+grow_horizontal = 2
+grow_vertical = 2
+text = "This a task"
+horizontal_alignment = 1
+vertical_alignment = 1
