@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://cjsookwjjak54"]
+
+[ext_resource type="PackedScene" uid="uid://52ak2s1h1sly" path="res://Assets/Models/BlenderFiles/cube.glb" id="1_n3gtd"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ec5ix"]
+
+[node name="BasicCubeTest" unique_id=384513354 instance=ExtResource("1_n3gtd")]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." index="1" unique_id=2003530345]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5, 0.5, -0.5)
+shape = SubResource("BoxShape3D_ec5ix")

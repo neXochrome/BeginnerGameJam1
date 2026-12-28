@@ -1,19 +1,20 @@
 [gd_scene format=3 uid="uid://byce2ung37wxg"]
 
+[ext_resource type="Texture2D" uid="uid://cs8pkbjqikrpo" path="res://Assets/Textures/starry-night.png" id="1_gdpgs"]
 [ext_resource type="PackedScene" uid="uid://d2qg0fib40gqt" path="res://Scenes/Props/Road/road.tscn" id="1_prx2t"]
 [ext_resource type="Texture2D" uid="uid://cbsfrdho1po2l" path="res://Assets/Textures/PrototypeTextures/Dark/texture_07.png" id="2_vbvu6"]
 [ext_resource type="PackedScene" uid="uid://d38locbocja67" path="res://Scenes/Player/player.tscn" id="3_42e0b"]
+[ext_resource type="PackedScene" uid="uid://cjsookwjjak54" path="res://Scenes/Props/House/basic_cube_test.tscn" id="4_jqblg"]
 
-[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_42e0b"]
-sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
-ground_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
+[sub_resource type="PanoramaSkyMaterial" id="PanoramaSkyMaterial_1xvj6"]
+panorama = ExtResource("1_gdpgs")
 
-[sub_resource type="Sky" id="Sky_jqblg"]
-sky_material = SubResource("ProceduralSkyMaterial_42e0b")
+[sub_resource type="Sky" id="Sky_1xvj6"]
+sky_material = SubResource("PanoramaSkyMaterial_1xvj6")
 
-[sub_resource type="Environment" id="Environment_gdpgs"]
+[sub_resource type="Environment" id="Environment_jqblg"]
 background_mode = 2
-sky = SubResource("Sky_jqblg")
+sky = SubResource("Sky_1xvj6")
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_prx2t"]
 albedo_texture = ExtResource("2_vbvu6")
@@ -22,20 +23,25 @@ uv1_triplanar = true
 [node name="3dMuseum" type="Node3D" unique_id=1704577814]
 
 [node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=670973593]
-environment = SubResource("Environment_gdpgs")
+environment = SubResource("Environment_jqblg")
 
 [node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1234306716]
 transform = Transform3D(-0.8660254, -0.43301278, 0.25, 0, 0.49999997, 0.86602545, -0.50000006, 0.75, -0.43301266, 0, 0, 0)
 shadow_enabled = true
 
-[node name="Road" parent="." unique_id=1971711514 instance=ExtResource("1_prx2t")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.9473566, 5.4584513)
-
 [node name="Floor" type="CSGBox3D" parent="." unique_id=170437293]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.71076775, 0)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.5, 0)
 use_collision = true
 size = Vector3(100, 1, 100)
 material = SubResource("StandardMaterial3D_prx2t")
 
 [node name="Player" parent="." unique_id=1027590084 instance=ExtResource("3_42e0b")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.3219817, 1.3806736, 5.021747)
+
+[node name="Objects" type="Node3D" parent="." unique_id=1529043554]
+
+[node name="Road" parent="Objects" unique_id=1971711514 instance=ExtResource("1_prx2t")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.9473566, 5.4584513)
+
+[node name="BasicCubeTest" parent="Objects" unique_id=384513354 instance=ExtResource("4_jqblg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2)
