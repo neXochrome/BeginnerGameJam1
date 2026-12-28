@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://d2qg0fib40gqt"]
+
+[ext_resource type="PackedScene" uid="uid://kie0rfp7j4bk" path="res://Assets/Models/BlenderFiles/road.glb" id="1_07olv"]
+
+[sub_resource type="ConcavePolygonShape3D" id="ConcavePolygonShape3D_1xvj6"]
+data = PackedVector3Array(-1, 0, 1, 1, 0, -1, 1, 0, 1, -1, 0, 1, -1, 0, -1, 1, 0, -1)
+
+[node name="road" unique_id=1971711514 instance=ExtResource("1_07olv")]
+
+[node name="CollisionShape3D" parent="Plane /StaticBody3D" parent_id_path=PackedInt32Array(476243375) index="0" unique_id=7215483]
+shape = SubResource("ConcavePolygonShape3D_1xvj6")

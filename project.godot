@@ -24,6 +24,10 @@ Dialogue="*uid://deejgu4omu27f"
 window/stretch/mode="canvas_items"
 window/stretch/aspect="expand"
 
+[editor_plugins]
+
+enabled=PackedStringArray("res://addons/godot_3d_cursor/plugin.cfg")
+
 [global_group]
 
 Interactibles=""

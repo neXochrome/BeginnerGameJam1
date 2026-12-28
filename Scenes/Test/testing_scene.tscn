@@ -2,6 +2,8 @@
 
 [ext_resource type="Texture2D" uid="uid://5a61f6g22xd6" path="res://Assets/Textures/PrototypeTextures/Dark/texture_06.png" id="1_k0o2j"]
 [ext_resource type="PackedScene" uid="uid://d38locbocja67" path="res://Scenes/Player/player.tscn" id="2_qe5b4"]
+[ext_resource type="Texture2D" uid="uid://dwn221mktpei2" path="res://Assets/Textures/HouseLayout.jpg" id="3_8jqqa"]
+[ext_resource type="PackedScene" uid="uid://dfpatff4d5okj" path="res://addons/godot_3d_cursor/scenes/3d_cursor.tscn" id="4_8jqqa"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_uydl6"]
 sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
@@ -11,7 +13,8 @@ ground_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
 sky_material = SubResource("ProceduralSkyMaterial_uydl6")
 
 [sub_resource type="Environment" id="Environment_qe5b4"]
-background_mode = 2
+background_mode = 1
+background_color = Color(0.09893703, 0.098937206, 0.09893707, 1)
 sky = SubResource("Sky_k0o2j")
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_pem2h"]
@@ -28,21 +31,256 @@ size = Vector3(300, 1, 300)
 [sub_resource type="BoxShape3D" id="BoxShape3D_k0o2j"]
 size = Vector3(300, 1, 300)
 
+[sub_resource type="Gradient" id="Gradient_qe5b4"]
+offsets = PackedFloat32Array(0, 0.1724138, 0.5221675, 0.8522167, 1)
+colors = PackedColorArray(0, 0, 0, 1, 0, 0, 0, 1, 0.17624411, 0.17624414, 0.17624411, 1, 0, 0, 0, 1, 0, 0, 0, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_1cxka"]
+gradient = SubResource("Gradient_qe5b4")
+fill_from = Vector2(1, 0)
+fill_to = Vector2(0, 0)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_8jqqa"]
+albedo_texture = SubResource("GradientTexture2D_1cxka")
+uv1_scale = Vector3(3, 3, 3)
+
+[sub_resource type="BoxMesh" id="BoxMesh_qe5b4"]
+material = SubResource("StandardMaterial3D_8jqqa")
+size = Vector3(15.838867, 1.2538452, 305)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_qe5b4"]
+size = Vector3(15.838867, 1.2764282, 145.71533)
+
+[sub_resource type="Gradient" id="Gradient_8jqqa"]
+offsets = PackedFloat32Array(0, 0.1724138, 0.5221675, 0.8522167, 1)
+colors = PackedColorArray(0, 0, 0, 1, 0, 0, 0, 1, 0.17624411, 0.17624414, 0.17624411, 1, 0, 0, 0, 1, 0, 0, 0, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_tmyxo"]
+gradient = SubResource("Gradient_8jqqa")
+fill_from = Vector2(1, 0)
+fill_to = Vector2(0, 0)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_1cxka"]
+albedo_texture = SubResource("GradientTexture2D_tmyxo")
+uv1_scale = Vector3(3, 3, 3)
+
+[sub_resource type="BoxMesh" id="BoxMesh_8jqqa"]
+material = SubResource("StandardMaterial3D_1cxka")
+size = Vector3(15.838867, 1.2538452, 145.51855)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_tmyxo"]
+albedo_texture = ExtResource("3_8jqqa")
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_pem2h"]
+material = SubResource("StandardMaterial3D_tmyxo")
+size = Vector2(16.095, 24.87)
+
 [node name="TestingScene" type="Node3D" unique_id=522583142]
+
+[node name="Player" parent="." unique_id=1027590084 instance=ExtResource("2_qe5b4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -36.30622, 1.07727, 32.861095)
 
 [node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=858575255]
 environment = SubResource("Environment_qe5b4")
 
 [node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=845754794]
-transform = Transform3D(-0.8660254, -0.43301278, 0.25, 0, 0.49999997, 0.86602545, -0.50000006, 0.75, -0.43301266, 0, 0, 0)
+transform = Transform3D(0.84916717, 0.49907228, -0.17274831, 0, 0.32709792, 0.94499046, 0.52812415, -0.8024549, 0.2777608, 0, 3.6566873, 0)
 shadow_enabled = true
 
-[node name="WorldFloor" type="StaticBody3D" parent="." unique_id=2028367862]
+[node name="World" type="Node3D" parent="." unique_id=834739197]
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="WorldFloor" unique_id=909388492]
+[node name="WorldFloor" type="StaticBody3D" parent="World" unique_id=2028367862]
+metadata/_edit_lock_ = true
+metadata/_edit_group_ = true
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="World/WorldFloor" unique_id=909388492]
 mesh = SubResource("BoxMesh_xlku6")
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="WorldFloor" unique_id=459030875]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="World/WorldFloor" unique_id=459030875]
 shape = SubResource("BoxShape3D_k0o2j")
 
-[node name="Player" parent="." unique_id=1027590084 instance=ExtResource("2_qe5b4")]
+[node name="Road" type="StaticBody3D" parent="World" unique_id=1223280963]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="World/Road" unique_id=563588006]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.00636065, 0.13678718, -0.008818388)
+mesh = SubResource("BoxMesh_qe5b4")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="World/Road" unique_id=774724787]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.13821411, 0)
+shape = SubResource("BoxShape3D_qe5b4")
+
+[node name="Road2" type="StaticBody3D" parent="World" unique_id=1110402716]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0.127, 0)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="World/Road2" unique_id=1391278400]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.003, 79.741)
+mesh = SubResource("BoxMesh_8jqqa")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="World/Road2" unique_id=1870183486]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 79.642)
+shape = SubResource("BoxShape3D_qe5b4")
+
+[node name="PlayerHouse" type="Node3D" parent="World" unique_id=1481821902]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -33.275616, 2.357656, -0.6785946)
+
+[node name="Ground" type="CSGBox3D" parent="World/PlayerHouse" unique_id=1023506403]
+transform = Transform3D(0.5513613, 0, 0, 0, 1, 0, 0, 0, 0.5513613, -1.5642309, -2.0297632, -0.43767738)
+size = Vector3(36, 1, 24)
+
+[node name="Ground2" type="CSGBox3D" parent="World/PlayerHouse" unique_id=1120108354]
+transform = Transform3D(0.55136126, 0, 0, 0, 1, 0, 0, 0, 0.55136126, -2.1913252, 1.199898, -0.3544178)
+size = Vector3(33.725464, 0.46240234, 25.523438)
+
+[node name="FloorPlan" type="MeshInstance3D" parent="World/PlayerHouse" unique_id=323618137]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -0.4068632, -1.48298, -0.37621498)
+mesh = SubResource("PlaneMesh_pem2h")
+
+[node name="Walls" type="Node3D" parent="World/PlayerHouse" unique_id=1029351080]
+transform = Transform3D(0.44782764, 0, 0, 0, 1, 0, 0, 0, 0.44782764, 3.475995, -1.48298, 3.2129917)
+
+[node name="CSGBox3D6" type="CSGBox3D" parent="World/PlayerHouse/Walls" unique_id=2132855188]
+transform = Transform3D(7.801162e-08, 0, 1.2311908, 0, 0.41310123, 0, -0.59489924, 0, 1.6145118e-07, -14.06292, 1.2073939, -22.385094)
+size = Vector3(1.3779297, 6.775879, 31.303314)
+
+[node name="CSGBox3D8" type="CSGBox3D" parent="World/PlayerHouse/Walls" unique_id=954471065]
+transform = Transform3D(1.8202712e-07, 0, 1.2311908, 0, 0.41310123, 0, -0.59489936, 0, 3.7671947e-07, -13.016121, 1.2073939, 6.6519966)
+size = Vector3(1.243, 6, 33.004)
+
+[node name="CSGBox3D9" type="CSGBox3D" parent="World/PlayerHouse/Walls" unique_id=1190973489]
+transform = Transform3D(-1.2311908, 0, 5.381707e-07, 0, 0.41310123, 0, -5.381708e-07, 0, -1.2311908, -33.02133, 1.2073939, -8.486244)
+size = Vector3(0.495, 6, 23.531)
+
+[node name="CSGBox3D3" type="CSGBox3D" parent="World/PlayerHouse/Walls" unique_id=1658878969]
+transform = Transform3D(1.2311908, 0, 0, 0, 0.41310123, 0, 0, 0, 1.2311908, 6.9241447, 1.2073939, 4.8510933)
+size = Vector3(0.4951172, 6.775879, 2.8460083)
+
+[node name="CSGBox3D11" type="CSGBox3D" parent="World/PlayerHouse/Walls" unique_id=1155857236]
+transform = Transform3D(1.2311908, 0, 0, 0, 0.41310123, 0, 0, 0, 1.2311908, -7.070099, 1.2073939, 1.9869194)
+size = Vector3(0.5822754, 6.775879, 7.4986877)
+
+[node name="CSGBox3D10" type="CSGBox3D" parent="World/PlayerHouse/Walls" unique_id=254341535]
+transform = Transform3D(1.515831, 0, 0, 0, 0.41310123, 0, 0, 0, 1.515831, 6.9241447, 1.2073939, -4.8735733)
+size = Vector3(0.4951172, 6.775879, 2.1261292)
+
+[node name="CSGBox3D7" type="CSGBox3D" parent="World/PlayerHouse/Walls" unique_id=189730726]
+transform = Transform3D(1.2311908, 0, 0, 0, 0.41310123, 0, 0, 0, 1.2311908, -15.0190735, 1.2073939, -0.2741623)
+size = Vector3(0.49023438, 6.775879, 11.171692)
+
+[node name="CSGBox3D12" type="CSGBox3D" parent="World/PlayerHouse/Walls" unique_id=168759000]
+transform = Transform3D(1.2311908, 0, 0, 0, 0.41310123, 0, 0, 0, 1.2311908, -27.8238, 1.2073939, 4.3080406)
+size = Vector3(0.5217285, 6.775879, 3.1944046)
+
+[node name="CSGBox3D13" type="CSGBox3D" parent="World/PlayerHouse/Walls" unique_id=1752748755]
+transform = Transform3D(1.2311908, 0, 0, 0, 0.41310123, 0, 0, 0, 1.2311908, -27.759575, 1.2073939, -5.410675)
+size = Vector3(0.5217285, 6.775879, 1.9916458)
+
+[node name="CSGBox3D5" type="CSGBox3D" parent="World/PlayerHouse/Walls" unique_id=1267843396]
+transform = Transform3D(1.2311908, 0, 0, 0, 0.41310123, 0, 0, 0, 1.2311908, -6.8882675, 1.2073939, 3.7257042)
+size = Vector3(0.4951172, 6.775879, 4.6741333)
+
+[node name="CSGBox3D4" type="CSGBox3D" parent="World/PlayerHouse/Walls" unique_id=393451562]
+transform = Transform3D(-2.6003868e-08, 0, -1.2311908, 0, 0.41310123, 0, 0.5948992, 0, -5.381707e-08, -0.12462616, 1.2073939, -6.8928146)
+size = Vector3(1.249, 6, 12.102)
+
+[node name="CSGBox3D14" type="CSGBox3D" parent="World/PlayerHouse/Walls" unique_id=1063341135]
+transform = Transform3D(-2.6003868e-08, 0, -1.2311908, 0, 0.41310123, 0, 0.5948992, 0, -5.381707e-08, -26.159584, 1.2073939, -6.8928146)
+size = Vector3(1.249, 6, 11.161352)
+
+[node name="CSGBox3D15" type="CSGBox3D" parent="World/PlayerHouse/Walls" unique_id=1851428078]
+transform = Transform3D(-0.5948991, 0, 1.0763413e-07, 0, 0.41310123, 0, -5.200773e-08, 0, -1.2311908, -20.249084, 1.2073939, -16.584839)
+size = Vector3(1.249, 6, 9.36925)
+
+[node name="CSGBox3D18" type="CSGBox3D" parent="World/PlayerHouse/Walls" unique_id=605529671]
+transform = Transform3D(-2.6003868e-08, 0, -1.2311908, 0, 0.41310123, 0, 0.5948991, 0, -5.3817065e-08, -19.768097, 1.2073939, -13.96027)
+size = Vector3(1.249, 6, 1.5464416)
+
+[node name="CSGBox3D19" type="CSGBox3D" parent="World/PlayerHouse/Walls" unique_id=15170476]
+transform = Transform3D(-2.6003868e-08, 0, -1.2311908, 0, 0.41310123, 0, 0.5948991, 0, -5.3817065e-08, 6.8768044, 0.24020898, -22.514038)
+size = Vector3(1.249, 6, 0.6944717)
+
+[node name="CSGBox3D16" type="CSGBox3D" parent="World/PlayerHouse/Walls" unique_id=499482061]
+transform = Transform3D(-0.5948991, 0, 1.0763413e-07, 0, 0.41310123, 0, -5.200773e-08, 0, -1.2311908, -15.071671, 1.2073939, -18.055622)
+size = Vector3(1.249, 6, 6.9800353)
+
+[node name="CSGBox3D17" type="CSGBox3D" parent="World/PlayerHouse/Walls" unique_id=1285412101]
+transform = Transform3D(-0.5948991, 0, 1.0763413e-07, 0, 0.41310123, 0, -5.200773e-08, 0, -1.2311908, 0.96087646, 1.2073939, -16.940628)
+size = Vector3(1.249, 6, 8.791287)
+
+[node name="Lights" type="Node3D" parent="World/PlayerHouse" unique_id=1670315685]
+transform = Transform3D(0.44782764, 0, 0, 0, 1, 0, 0, 0, 0.44782764, 3.475995, -1.48298, 3.2129917)
+
+[node name="OmniLight3D" type="OmniLight3D" parent="World/PlayerHouse/Lights" unique_id=1626882382]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.48298, 0)
+light_color = Color(1, 1, 0.34509805, 1)
+
+[node name="OmniLight3D2" type="OmniLight3D" parent="World/PlayerHouse/Lights" unique_id=946255319]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.6872025, 1.48298, -13.316975)
+light_color = Color(1, 1, 0.34509805, 1)
+
+[node name="HouseComplex" type="Node3D" parent="World" unique_id=3314117]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 127.59618, 1.9981284, -27.198662)
+
+[node name="House" type="CSGBox3D" parent="World/HouseComplex" unique_id=2137693163]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -163.09464, 0, 74.138054)
+size = Vector3(18.553345, 3.6626587, 14.07428)
+
+[node name="House2" type="CSGBox3D" parent="World/HouseComplex" unique_id=1510329370]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -163.09464, 0, 120.104546)
+size = Vector3(18.553345, 3.6626587, 14.07428)
+
+[node name="House3" type="CSGBox3D" parent="World/HouseComplex" unique_id=214831814]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -163.09464, 0, -22.592598)
+size = Vector3(18.553345, 3.6626587, 14.07428)
+
+[node name="House5" type="CSGBox3D" parent="World/HouseComplex" unique_id=314546323]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -96.54143, 0, -2.5145454)
+size = Vector3(18.553345, 3.6626587, 14.07428)
+
+[node name="House6" type="CSGBox3D" parent="World/HouseComplex" unique_id=1901901414]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -96.54143, 0, -51.14103)
+size = Vector3(18.553345, 3.6626587, 14.07428)
+
+[node name="House7" type="CSGBox3D" parent="World/HouseComplex" unique_id=2030850165]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -96.54143, 0, -99.707405)
+size = Vector3(18.553345, 3.6626587, 14.07428)
+
+[node name="House8" type="CSGBox3D" parent="World/HouseComplex" unique_id=132320584]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -96.54143, 0, 58.46195)
+size = Vector3(18.553345, 3.6626587, 14.07428)
+
+[node name="House11" type="CSGBox3D" parent="World/HouseComplex" unique_id=1173333057]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -50.651985, 0, 58.28614)
+size = Vector3(18.553345, 3.6626587, 14.07428)
+
+[node name="House14" type="CSGBox3D" parent="World/HouseComplex" unique_id=1025960630]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 58.28614)
+size = Vector3(18.553345, 3.6626587, 14.07428)
+
+[node name="House15" type="CSGBox3D" parent="World/HouseComplex" unique_id=1552371230]
+size = Vector3(18.553345, 3.6626587, 14.07428)
+
+[node name="House16" type="CSGBox3D" parent="World/HouseComplex" unique_id=2081521182]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -50.16593, 0, 0)
+size = Vector3(18.553345, 3.6626587, 14.07428)
+
+[node name="House12" type="CSGBox3D" parent="World/HouseComplex" unique_id=1951836157]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -96.54143, 0, 112.190315)
+size = Vector3(18.553345, 3.6626587, 14.07428)
+
+[node name="House13" type="CSGBox3D" parent="World/HouseComplex" unique_id=100354880]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -96.50696, 0, 159.73148)
+size = Vector3(18.553345, 3.6626587, 14.07428)
+
+[node name="House4" type="CSGBox3D" parent="World/HouseComplex" unique_id=407193767]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -163.09464, 0, -74.47852)
+size = Vector3(18.553345, 3.6626587, 14.07428)
+
+[node name="3DCursor" parent="." unique_id=2114519400 instance=ExtResource("4_8jqqa")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.0841842, 0.7636869, -1.7217915)
+metadata/cursor_id = 0
+metadata/size_scale = 2.2
+metadata/constant_screen_size = true
+metadata/show_title_label = true
+metadata/show_number_label = true
+metadata/scale_affect_labels = true
+metadata/_edit_lock_ = true
