@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bifalmyoackel"
-path.s3tc="res://.godot/imported/texture_12.png-4793a288beb64d66d0bc7eafd6f5d115.s3tc.ctex"
+path.s3tc="res://.godot/imported/texture_12.png-b62f9d492a72743ca7cb22c9f9860548.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -11,8 +11,8 @@ metadata={
 
 [deps]
 
-source_file="res://Assets/textures/PrototypeTextures/Dark/texture_12.png"
-dest_files=["res://.godot/imported/texture_12.png-4793a288beb64d66d0bc7eafd6f5d115.s3tc.ctex"]
+source_file="res://Assets/Textures/PrototypeTextures/Dark/texture_12.png"
+dest_files=["res://.godot/imported/texture_12.png-b62f9d492a72743ca7cb22c9f9860548.s3tc.ctex"]
 
 [params]
 
