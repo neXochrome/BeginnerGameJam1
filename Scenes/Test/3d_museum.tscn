@@ -44,4 +44,3 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.3219817, 1.3806736, 5.02174
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.9473566, 5.4584513)
 
 [node name="BasicCubeTest" parent="Objects" unique_id=384513354 instance=ExtResource("4_jqblg")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2)
