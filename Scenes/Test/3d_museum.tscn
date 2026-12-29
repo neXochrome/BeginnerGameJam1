@@ -185,7 +185,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11, 0, -18)
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6, 0, -21.431503)
 
 [node name="3DCursor" parent="." unique_id=70521302 instance=ExtResource("5_1xvj6")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6, 2.4, -19)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.8537676, 0, 0.9681151)
 metadata/cursor_id = 0
 metadata/size_scale = 2.0
 metadata/constant_screen_size = true
