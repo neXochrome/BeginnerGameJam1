@@ -17,7 +17,6 @@ config/icon="res://icon.svg"
 
 [autoload]
 
-Dialogue="*uid://deejgu4omu27f"
 GameManager="*uid://diyskwnte25gs"
 
 [display]
