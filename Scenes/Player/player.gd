@@ -76,6 +76,9 @@ func _physics_process(delta: float) -> void:
 	var fov_clamp = clamp(ground_velocity - WALK_SPEED, 0.0, SPRINT_SPEED * WALK_SPEED)
 	var target_FOV = FOV + FOV_CHANGE * fov_clamp
 	camera.fov = lerp(camera.fov, target_FOV, delta * 8.0)
+	
+	timeBob += delta * velocity.length() * float(is_on_floor())
+	camera.transform.origin = _headbob(timeBob)
 		
 	StateHandler()
 	move_and_slide()
@@ -89,3 +92,9 @@ func StateHandler():
 		state = StateMovement.run
 	if !is_on_floor():
 		state = StateMovement.air
+		
+func _headbob(time) -> Vector3:
+	var pos = Vector3.ZERO
+	pos.y = sin(time * frequency) * amplitude
+	pos.x = cos(time * frequency / 2) * amplitude
+	return pos

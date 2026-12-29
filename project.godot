@@ -30,7 +30,8 @@ enabled=PackedStringArray("res://addons/godot_3d_cursor/plugin.cfg")
 
 [global_group]
 
-Interactibles=""
+Usable=""
+Interaction=""
 
 [gui]
 
@@ -177,7 +178,7 @@ Sprint={
 "script": null
 )]
 }
-Interact={
+Action={
 "deadzone": 0.2,
 "events": [Object(InputEventKey,
 "resource_local_to_scene": false,
@@ -230,6 +231,7 @@ joypads/ignore_joypad_on_unfocused_application=true
 
 [rendering]
 
+textures/canvas_textures/default_texture_filter=0
 rendering_device/driver.windows="d3d12"
 renderer/rendering_method="gl_compatibility"
 renderer/rendering_method.mobile="gl_compatibility"

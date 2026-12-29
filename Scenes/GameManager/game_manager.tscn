@@ -2,9 +2,40 @@
 
 [ext_resource type="Script" uid="uid://dk4yonipvfl4p" path="res://Scenes/GameManager/game_manager.gd" id="1_ihm82"]
 [ext_resource type="Script" uid="uid://c6at473s8aoc2" path="res://Scenes/GameManager/dialogue.gd" id="1_mtm67"]
+[ext_resource type="Script" uid="uid://bflxoujbc8s0r" path="res://Scenes/GameManager/Cursor.gd" id="2_40gt6"]
+[ext_resource type="Texture2D" uid="uid://bhcq25ds0w6uw" path="res://Assets/Cursor_pack/PNG/Basic/Double/progress_full.png" id="2_tvo5b"]
+[ext_resource type="Texture2D" uid="uid://dq7kv8chsky6p" path="res://Assets/Cursor_pack/PNG/Basic/Double/progress_empty.png" id="2_w4wm0"]
+[ext_resource type="Script" uid="uid://ddvvvcp0ii24k" path="res://Scenes/GameManager/task.gd" id="6_c15nt"]
 
 [node name="GameManager" type="Node" unique_id=1130730342]
 script = ExtResource("1_ihm82")
+
+[node name="Crosshair" type="Control" parent="." unique_id=746074653]
+layout_mode = 3
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 4
+mouse_filter = 2
+script = ExtResource("2_40gt6")
+
+[node name="CursorEmpty" type="Sprite2D" parent="Crosshair" unique_id=1510841286]
+position = Vector2(20, 20)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("2_w4wm0")
+
+[node name="CursorFull" type="Sprite2D" parent="Crosshair" unique_id=579637436]
+position = Vector2(20, 20)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("2_tvo5b")
 
 [node name="DialogueManager" type="Control" parent="." unique_id=527217311]
 layout_mode = 3
@@ -44,8 +75,10 @@ offset_bottom = 0.01599884
 grow_horizontal = 2
 size_flags_horizontal = 4
 size_flags_vertical = 0
+mouse_filter = 2
+script = ExtResource("6_c15nt")
 
-[node name="Text" type="RichTextLabel" parent="TaskManager" unique_id=1356355907]
+[node name="objective" type="RichTextLabel" parent="TaskManager" unique_id=1356355907]
 layout_mode = 1
 anchors_preset = 14
 anchor_top = 0.5
@@ -60,3 +93,6 @@ grow_vertical = 2
 text = "This a task"
 horizontal_alignment = 1
 vertical_alignment = 1
+
+[node name="Timer" type="Timer" parent="TaskManager" unique_id=738785104]
+one_shot = true
