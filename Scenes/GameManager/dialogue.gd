@@ -3,6 +3,7 @@ extends Control
 # Node References
 @onready var text: Label = $Text
 @onready var timer: Timer = $Timer
+@onready var type_sound: AudioStreamPlayer3D = $TypeSound
 
 # Variables
 var dialogue_array : Array = []
@@ -25,6 +26,10 @@ func _animate_label():
 	
 	text.text = dialogue_array[dialogue_index]
 	text.visible_characters += 1
+	
+	if text.visible_characters > 0:
+		type_sound.pitch_scale = randf_range(0.9, 1.0)
+		type_sound.play()
 	
 	if text.visible_ratio == 1:
 		dialogue_index += 1

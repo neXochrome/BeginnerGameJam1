@@ -1,0 +1,49 @@
+[gd_scene format=3 uid="uid://buyrpkibcwexw"]
+
+[ext_resource type="Script" uid="uid://cxrb7q3k6rytq" path="res://Scenes/Window/window.gd" id="1_r0g18"]
+[ext_resource type="Script" uid="uid://b0rkcwcsb406r" path="res://Scenes/Window/window_part.gd" id="2_igw63"]
+[ext_resource type="AudioStream" uid="uid://c7ho4of1ggw7k" path="res://Assets/SFX/freesound_community-wooden-window-1-39599.mp3" id="3_v8n6k"]
+[ext_resource type="AudioStream" uid="uid://do2j45ymuyxdd" path="res://Assets/SFX/dragon-studio-door-close-652988.mp3" id="4_euasr"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_80cb6"]
+size = Vector3(0.0390625, 1.4423828, 1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_80cb6"]
+size = Vector3(0.032226563, 1.4411621, 1)
+
+[node name="Window" type="Node3D" unique_id=1785845000 groups=["Interaction", "Usable"]]
+script = ExtResource("1_r0g18")
+
+[node name="Swinging_Door_Right_pivot" type="Node3D" parent="." unique_id=705118861]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -1)
+
+[node name="Swinging_Door_Right" type="StaticBody3D" parent="Swinging_Door_Right_pivot" unique_id=587964425 groups=["Interaction", "Usable"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.5)
+script = ExtResource("2_igw63")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Swinging_Door_Right_pivot/Swinging_Door_Right" unique_id=1986749629]
+mesh = SubResource("BoxMesh_80cb6")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Swinging_Door_Right_pivot/Swinging_Door_Right" unique_id=1040877651]
+shape = SubResource("BoxShape3D_80cb6")
+
+[node name="Swinging_Door_Left_pivot" type="Node3D" parent="." unique_id=18420974]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 1)
+
+[node name="Swinging_Door_Left" type="StaticBody3D" parent="Swinging_Door_Left_pivot" unique_id=1340988607 groups=["Interaction", "Usable"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.5)
+script = ExtResource("2_igw63")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Swinging_Door_Left_pivot/Swinging_Door_Left" unique_id=296794987]
+mesh = SubResource("BoxMesh_80cb6")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Swinging_Door_Left_pivot/Swinging_Door_Left" unique_id=1667737038]
+shape = SubResource("BoxShape3D_80cb6")
+
+[node name="Open" type="AudioStreamPlayer3D" parent="." unique_id=996042874]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.5)
+stream = ExtResource("3_v8n6k")
+
+[node name="Close" type="AudioStreamPlayer3D" parent="." unique_id=1583759576]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.5)
+stream = ExtResource("4_euasr")

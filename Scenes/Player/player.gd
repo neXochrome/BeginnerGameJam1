@@ -88,7 +88,7 @@ func StateHandler():
 		state = StateMovement.idle
 	if direction.length() >= 0.01 and !Input.is_action_pressed("Sprint"):
 		state = StateMovement.walk
-	if direction.length() >= 0.01 and Input.is_action_pressed("Sprint"):
+	if direction.length() >= 0.01 and Input.is_action_pressed("Sprint") and Input.is_action_pressed("Forward"):
 		state = StateMovement.run
 	if !is_on_floor():
 		state = StateMovement.air
