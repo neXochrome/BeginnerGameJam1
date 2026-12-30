@@ -1,0 +1,54 @@
+[gd_scene format=4 uid="uid://crj1xyetqm48l"]
+
+[ext_resource type="Texture2D" uid="uid://b7xmxenpinjcf" path="res://Assets/Models/BlenderFiles/psx_style_modular_house_WoodSiding009.png" id="1_lwx5x"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_o263b"]
+resource_name = "WoodenFloor"
+cull_mode = 2
+albedo_texture = ExtResource("1_lwx5x")
+roughness = 0.6636363
+texture_filter = 2
+metadata/_gltf_primary_texture_coord = 0
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_5dql6"]
+_surfaces = [{
+"aabb": AABB(-1, 0, -1, 2, 0.1, 2),
+"format": 34896613377,
+"index_count": 36,
+"index_data": PackedByteArray("AAABAAIAAgABAAMAAwABAAAAAgAEAAAAAAAFAAMAAwAGAAIABwAFAAAAAwAFAAcAAAAEAAcABwAGAAMABwAEAAIAAgAGAAcA"),
+"name": "WoodenFloor",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 8,
+"vertex_data": PackedByteArray("AAD//wAAAAD/////AAAAAP///////wAA//8AAAAAAAAAAP////8AAAAAAAAAAAAA//8AAP//AAAAAAAA//8AAA==")
+}]
+blend_shape_mode = 0
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_ymul1"]
+resource_name = "psx_style_modular_house_floor_001"
+_surfaces = [{
+"aabb": AABB(-1, 0, -1, 2, 0.1, 2),
+"attribute_data": PackedByteArray("doF+vb/Lfr2/y0X6doFF+q3q//+t6vCzAvDwswLw//+/yyS+doEkvnaBEYC/yxGAAvDws1b18LNW9f//AvD//6r68LOq+v//VvX//1b18LOq+vCz///ws/////+q+v//"),
+"format": 34896613399,
+"index_count": 36,
+"index_data": PackedByteArray("AAABAAIAAgADAAAABAAFAAYABgAHAAQACAAJAAoACgALAAgADAANAA4ADgAPAAwAEAARABIAEgATABAAFAAVABYAFgAXABQA"),
+"material": SubResource("StandardMaterial3D_o263b"),
+"name": "WoodenFloor",
+"primitive": 3,
+"uv_scale": Vector4(3.3922765, 4.1464195, 0, 0),
+"vertex_count": 24,
+"vertex_data": PackedByteArray("AAD//wAA/7//////AAD/v/////////+/AAD//////7////////9U1f////8AAFTV//8AAAAAVNX//wAA//9U1QAAAAD///////8AAP///////wAAAAD//wAAAAAAAP//AAD//wAA//8AAAAAAAD/////AAAAAP///////wAA//8AAAAA//9U1QAAAAAAAFTVAAD//wAAVNUAAP////9U1f////////+///8AAP///78AAAAA////vwAA//////+/////f////3////9/////f6qqVFWqqlRVqqpUVaqqVFX/f/8//3//P/9//z//f/8//z//v/8//7//P/+//z//v1RVqqpUVaqqVFWqqlRVqqr/f/9//3//f/9//3//f/9/")
+}]
+blend_shape_mode = 0
+shadow_mesh = SubResource("ArrayMesh_5dql6")
+
+[sub_resource type="ConcavePolygonShape3D" id="ConcavePolygonShape3D_5g3r3"]
+data = PackedVector3Array(-1, 0.1, -1, 1, 0.1, -1, 1, 0.1, 1, 1, 0.1, 1, -1, 0.1, 1, -1, 0.1, -1, 1, 0.1, 1, 1, 0.1, -1, 1, 0, -1, 1, 0, -1, 1, 0, 1, 1, 0.1, 1, -1, 0, 1, 1, 0, 1, 1, 0, -1, 1, 0, -1, -1, 0, -1, -1, 0, 1, -1, 0.1, -1, -1, 0, -1, 1, 0, -1, 1, 0, -1, 1, 0.1, -1, -1, 0.1, -1, -1, 0, 1, -1, 0, -1, -1, 0.1, -1, -1, 0.1, -1, -1, 0.1, 1, -1, 0, 1, 1, 0.1, 1, 1, 0, 1, -1, 0, 1, -1, 0, 1, -1, 0.1, 1, 1, 0.1, 1)
+
+[node name="floor _" type="MeshInstance3D" unique_id=1300592379]
+mesh = SubResource("ArrayMesh_ymul1")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=1077998353]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" unique_id=1131208204]
+shape = SubResource("ConcavePolygonShape3D_5g3r3")

@@ -3,18 +3,18 @@
 importer="scene"
 importer_version=1
 type="PackedScene"
-uid="uid://kie0rfp7j4bk"
-path="res://.godot/imported/road.glb-fa5fa09cc3795f8b4a55a52399674f38.scn"
+uid="uid://do3305xfap5b0"
+path="res://.godot/imported/psx_style_modular_house.glb-a1d6a92cef2d2b2422b3fa312ed23a60.scn"
 
 [deps]
 
-source_file="res://Assets/Models/BlenderFiles/road.glb"
-dest_files=["res://.godot/imported/road.glb-fa5fa09cc3795f8b4a55a52399674f38.scn"]
+source_file="res://Assets/Models/BlenderFiles/psx_style_modular_house.glb"
+dest_files=["res://.godot/imported/psx_style_modular_house.glb-a1d6a92cef2d2b2422b3fa312ed23a60.scn"]
 
 [params]
 
-nodes/root_type="Node3D"
-nodes/root_name="RoadMesh"
+nodes/root_type=""
+nodes/root_name=""
 nodes/root_script=null
 mesh_library/use_node_names_as_mesh_names=false
 mesh_library/create_categories_from_hierarchy=false
