@@ -5,6 +5,7 @@
 [ext_resource type="Script" uid="uid://bflxoujbc8s0r" path="res://Scenes/GameManager/Cursor.gd" id="2_40gt6"]
 [ext_resource type="Texture2D" uid="uid://bhcq25ds0w6uw" path="res://Assets/Cursor_pack/PNG/Basic/Double/progress_full.png" id="2_tvo5b"]
 [ext_resource type="Texture2D" uid="uid://dq7kv8chsky6p" path="res://Assets/Cursor_pack/PNG/Basic/Double/progress_empty.png" id="2_w4wm0"]
+[ext_resource type="AudioStream" uid="uid://ckfdjwcom25kp" path="res://Assets/SFX/dragon-studio-single-key-press-393908.mp3" id="6_b4vse"]
 [ext_resource type="Script" uid="uid://ddvvvcp0ii24k" path="res://Scenes/GameManager/task.gd" id="6_c15nt"]
 
 [node name="GameManager" type="Node" unique_id=1130730342]
@@ -66,6 +67,9 @@ vertical_alignment = 1
 [node name="Timer" type="Timer" parent="DialogueManager" unique_id=44662720]
 wait_time = 0.1
 one_shot = true
+
+[node name="TypeSound" type="AudioStreamPlayer3D" parent="DialogueManager" unique_id=1526282314]
+stream = ExtResource("6_b4vse")
 
 [node name="TaskManager" type="Control" parent="." unique_id=151344071]
 layout_mode = 3

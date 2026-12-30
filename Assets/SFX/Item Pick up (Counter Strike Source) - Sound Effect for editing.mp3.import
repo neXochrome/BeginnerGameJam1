@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://b1vh5yraq1wud"
+path="res://.godot/imported/Item Pick up (Counter Strike Source) - Sound Effect for editing.mp3-1ecef46307691db36a750d2b952a185d.mp3str"
+
+[deps]
+
+source_file="res://Assets/SFX/Item Pick up (Counter Strike Source) - Sound Effect for editing.mp3"
+dest_files=["res://.godot/imported/Item Pick up (Counter Strike Source) - Sound Effect for editing.mp3-1ecef46307691db36a750d2b952a185d.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

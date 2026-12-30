@@ -1,6 +1,8 @@
 [gd_scene format=3 uid="uid://bah80xikjvrev"]
 
 [ext_resource type="Script" uid="uid://kplip46qww5" path="res://Scenes/Door/Door.gd" id="1_clkno"]
+[ext_resource type="AudioStream" uid="uid://dp7prsqdafla2" path="res://Assets/SFX/soundreality-opening-door-411632.mp3" id="2_kn2jx"]
+[ext_resource type="AudioStream" uid="uid://do2j45ymuyxdd" path="res://Assets/SFX/dragon-studio-door-close-652988.mp3" id="3_kl73d"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_tdaws"]
 size = Vector3(0.14648438, 3.4476547, 1.4025879)
@@ -20,3 +22,9 @@ shape = SubResource("BoxShape3D_tdaws")
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="Door" unique_id=1304199499]
 mesh = SubResource("BoxMesh_h7sat")
+
+[node name="Open" type="AudioStreamPlayer3D" parent="Door" unique_id=1400854910]
+stream = ExtResource("2_kn2jx")
+
+[node name="Close" type="AudioStreamPlayer3D" parent="Door" unique_id=520059658]
+stream = ExtResource("3_kl73d")
