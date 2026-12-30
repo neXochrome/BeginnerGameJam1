@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://cj1lytxjauk3j"]
+
+[ext_resource type="PackedScene" uid="uid://3us6b2x6fwpu" path="res://Assets/Models/Downloaded/SideWalk_01.glb" id="1_mgt52"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_mgt52"]
+size = Vector3(10, 0.39999998, 4)
+
+[node name="SideWalkStraight" unique_id=221797168 instance=ExtResource("1_mgt52")]
+
+[node name="StaticBody3D" type="StaticBody3D" parent="SideWalk_01_061" parent_id_path=PackedInt32Array(2076668005) index="0" unique_id=595732547]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0.19999999, 2)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="SideWalk_01_061/StaticBody3D" index="0" unique_id=368002047]
+shape = SubResource("BoxShape3D_mgt52")

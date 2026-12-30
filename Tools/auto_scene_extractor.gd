@@ -2,10 +2,10 @@
 extends EditorScript
 
 # GLB LOCATION
-const SOURCE_SCENE = "res://Assets/Models/BlenderFiles/psx_style_modular_house.glb"
+const SOURCE_SCENE = "res://Assets/Models/BlenderFiles/psx_trees_and_grass.glb"
 
 # WHERE EXTRACTED SCENES WILL BE SAVED
-const OUTPUT_DIR = "res://Scenes/Props/House/"
+const OUTPUT_DIR = "res://Scenes/Props/Nature/"
 
 
 func _run():
