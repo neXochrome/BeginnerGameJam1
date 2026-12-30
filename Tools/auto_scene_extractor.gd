@@ -2,7 +2,7 @@
 extends EditorScript
 
 # GLB LOCATION
-const SOURCE_SCENE = "res://Assets/Models/BlenderFiles/house_pieces_test.glb"
+const SOURCE_SCENE = "res://Assets/Models/BlenderFiles/psx_style_modular_house.glb"
 
 # WHERE EXTRACTED SCENES WILL BE SAVED
 const OUTPUT_DIR = "res://Scenes/Props/House/"

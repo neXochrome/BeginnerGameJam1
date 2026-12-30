@@ -2,6 +2,7 @@
 
 [ext_resource type="Texture2D" uid="uid://cbsfrdho1po2l" path="res://Assets/Textures/PrototypeTextures/Dark/texture_07.png" id="2_vbvu6"]
 [ext_resource type="PackedScene" uid="uid://d38locbocja67" path="res://Scenes/Player/player.tscn" id="3_42e0b"]
+[ext_resource type="PackedScene" uid="uid://do3305xfap5b0" path="res://Assets/Models/BlenderFiles/psx_style_modular_house.glb" id="4_jqblg"]
 [ext_resource type="PackedScene" uid="uid://dfpatff4d5okj" path="res://addons/godot_3d_cursor/scenes/3d_cursor.tscn" id="5_1xvj6"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_e5gwl"]
@@ -57,5 +58,7 @@ metadata/show_title_label = true
 metadata/show_number_label = true
 metadata/scale_affect_labels = true
 metadata/_edit_lock_ = true
+
+[node name="psx_style_modular_house" parent="." unique_id=308989549 instance=ExtResource("4_jqblg")]
 
 [editable path="Player"]

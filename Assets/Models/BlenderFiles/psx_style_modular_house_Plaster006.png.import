@@ -2,20 +2,20 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://chev85tb0257k"
-path.s3tc="res://.godot/imported/house_pieces_test_colormap.png-224a5fc090ceb01030875126df16b9dc.s3tc.ctex"
+uid="uid://62g41esfbt80"
+path.s3tc="res://.godot/imported/psx_style_modular_house_Plaster006.png-b2198e6a8fd4676db052dad585d2425d.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
 }
 generator_parameters={
-"md5": "33f661f7c733454fbfdf8fca780aabff"
+"md5": "3e665a4d5cc2a55fe9a5d16fb1c21958"
 }
 
 [deps]
 
-source_file="res://Assets/Models/BlenderFiles/house_pieces_test_colormap.png"
-dest_files=["res://.godot/imported/house_pieces_test_colormap.png-224a5fc090ceb01030875126df16b9dc.s3tc.ctex"]
+source_file="res://Assets/Models/BlenderFiles/psx_style_modular_house_Plaster006.png"
+dest_files=["res://.godot/imported/psx_style_modular_house_Plaster006.png-b2198e6a8fd4676db052dad585d2425d.s3tc.ctex"]
 
 [params]
 

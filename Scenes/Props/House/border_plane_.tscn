@@ -1,0 +1,54 @@
+[gd_scene format=4 uid="uid://dvfkts0j200t5"]
+
+[ext_resource type="Texture2D" uid="uid://jnkuh2r2kpkx" path="res://Assets/Models/BlenderFiles/psx_style_modular_house_PaintedPlaster012.png" id="1_uu6jg"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_vv4qa"]
+resource_name = "DirtyBorder"
+cull_mode = 2
+albedo_texture = ExtResource("1_uu6jg")
+roughness = 0.5
+texture_filter = 2
+metadata/_gltf_primary_texture_coord = 0
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_h6k67"]
+_surfaces = [{
+"aabb": AABB(1.75, 0, -11, 0.20000005, 0.3, 2),
+"format": 34896613377,
+"index_count": 60,
+"index_data": PackedByteArray("AAABAAIAAAADAAEAAgABAAQABQABAAMABQADAAAABQAGAAEABAABAAYABAAGAAUABAAFAAcABQAAAAcAAgAEAAgACQAEAAcACQAIAAQACQAHAAAAAgAIAAoACQAKAAgAAAACAAoACQALAAoAAAAKAAsAAAALAAkA"),
+"name": "DirtyBorder",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 12,
+"vertex_data": PackedByteArray("/3+pqgAAAAAAAKmq//8AAP9/qar//wAAeACpqiEAAAD///////8AAHgA//8hAAAAAAD/////AAD/////AAAAAP//AAD//wAA//8AAAAAAAD/fwAA//8AAP9/AAAAAAAA")
+}]
+blend_shape_mode = 0
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_ga6kd"]
+resource_name = "psx_style_modular_house_border_001"
+_surfaces = [{
+"aabb": AABB(1.75, 0, -11, 0.20000005, 0.3, 2),
+"attribute_data": PackedByteArray("Vsrzv7vPBG1WygRtQc+WvvHEvp3xxE2RVspzlVbKvp1KtNr2YEr//3JIF/hztCX/JJRzlf//vp0klL6d//9zlSSUvp3//02RJJRNkf//vp1WynOV8cS+nVbKvp3xxE2Ru89zlbvPTZHxxPO/VsoEbfHEBG1WyvO/6pVNkf//c5XqlXOV//9NkeqVTZFWynOV8cRNkeqVc5U="),
+"format": 34896613399,
+"index_count": 60,
+"index_data": PackedByteArray("AAABAAIAAAADAAEABAAFAAYABgAHAAQACAAJAAoACAALAAkADAANAA4ADAAPAA0AEAARABIAEAATABEAFAAVABYAFAAXABUAFAAYABcAFwAYABkAGgAbABwAGgAdABsAHgAfACAAHgAhAB8AIgAjACQAIgAlACMA"),
+"material": SubResource("StandardMaterial3D_vv4qa"),
+"name": "DirtyBorder",
+"primitive": 3,
+"uv_scale": Vector4(3.399654, 4.4212594, 0, 0),
+"vertex_count": 38,
+"vertex_data": PackedByteArray("/3+pqgAAdAUAAKmq//+VA/9/qar//wAAeACpqiEADgn//wAAAAD///////8AAP///3+pqgAA////fwAAAAD//////////6DVeAD//yEAptX/////AACy1QAA/////5PV/3+pqgAA/7//fwAA////v/9/AAAAAP+//3+pqv///7///wAAAAAAAP///////wAA/////wAAAAD//wAA//8AAP9/qar//wAA//8AAP//AAD/fwAA//8AAP///////wAAAACpqv//AAAAAP////8AAP//AAAAAAAA/38AAP//AAD//wAA//8AAP9/AAAAAAAAeAD//yEADcAAAKmq//8BwHgAqaohADfAAAD/////AcB4AP//IQAYAP9/qaoAAAAA/////wAAAAB4AKmqIQADADF65kIhfO5B/3//P5V2tET/f/7//3/+//9//v//f///TqrXqkeq26o4quKqXqrPqv9/////f////3////9/////v/9//7//f/+//3//v/9//3//f/9//3//f/9//3//f/9//3//f/9//3//P/9//z//f/8//3//Px11jvr/f///cYUf9f9///+z+v1/////f////3+5+v9/")
+}]
+blend_shape_mode = 0
+shadow_mesh = SubResource("ArrayMesh_h6k67")
+
+[sub_resource type="ConcavePolygonShape3D" id="ConcavePolygonShape3D_nc62d"]
+data = PackedVector3Array(1.85, 0.2, -11, 1.75, 0.2, -9, 1.85, 0.2, -9, 1.85, 0.2, -11, 1.7503676, 0.2, -10.998973, 1.75, 0.2, -9, 1.95, 0, -11, 1.95, 0.3, -11, 1.85, 0.2, -11, 1.85, 0.2, -11, 1.85, 0, -11, 1.95, 0, -11, 1.95, 0.3, -9, 1.7503676, 0.3, -10.998973, 1.95, 0.3, -11, 1.95, 0.3, -9, 1.75, 0.3, -9, 1.7503676, 0.3, -10.998973, 1.85, 0.2, -11, 1.85, 0, -9, 1.85, 0, -11, 1.85, 0.2, -11, 1.85, 0.2, -9, 1.85, 0, -9, 1.95, 0, -11, 1.95, 0.3, -9, 1.95, 0.3, -11, 1.95, 0, -11, 1.95, 0, -9, 1.95, 0.3, -9, 1.85, 0.2, -9, 1.95, 0, -9, 1.85, 0, -9, 1.95, 0.3, -9, 1.75, 0.2, -9, 1.75, 0.3, -9, 1.85, 0.2, -9, 1.95, 0.3, -9, 1.95, 0, -9, 1.85, 0.2, -9, 1.75, 0.2, -9, 1.95, 0.3, -9, 1.95, 0, -11, 1.85, 0, -9, 1.95, 0, -9, 1.95, 0, -11, 1.85, 0, -11, 1.85, 0, -9, 1.7503676, 0.3, -10.998973, 1.75, 0.2, -9, 1.7503676, 0.2, -10.998973, 1.7503676, 0.3, -10.998973, 1.75, 0.3, -9, 1.75, 0.2, -9, 1.7503676, 0.3, -10.998973, 1.85, 0.2, -11, 1.95, 0.3, -11, 1.7503676, 0.3, -10.998973, 1.7503676, 0.2, -10.998973, 1.85, 0.2, -11)
+
+[node name="border-plane " type="MeshInstance3D" unique_id=1468224448]
+mesh = SubResource("ArrayMesh_ga6kd")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=533295283]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" unique_id=484791852]
+shape = SubResource("ConcavePolygonShape3D_nc62d")

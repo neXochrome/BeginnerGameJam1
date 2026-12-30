@@ -1,0 +1,54 @@
+[gd_scene format=4 uid="uid://bporrj4jm3xqm"]
+
+[ext_resource type="Texture2D" uid="uid://b7xmxenpinjcf" path="res://Assets/Models/BlenderFiles/psx_style_modular_house_WoodSiding009.png" id="1_2gd4t"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_o263b"]
+resource_name = "WoodenFloor"
+cull_mode = 2
+albedo_texture = ExtResource("1_2gd4t")
+roughness = 0.6636363
+texture_filter = 2
+metadata/_gltf_primary_texture_coord = 0
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_pgb15"]
+_surfaces = [{
+"aabb": AABB(-5.9604645e-08, 0, -0.9999999, 1, 0.1, 2),
+"format": 34896613377,
+"index_count": 36,
+"index_data": PackedByteArray("AAABAAIAAgABAAMAAwABAAAAAgAEAAAAAAAFAAMAAwAGAAIABwAFAAAAAwAFAAcAAAAEAAcABwAGAAMABwAEAAIAAgAGAAcA"),
+"name": "WoodenFloor",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 8,
+"vertex_data": PackedByteArray("AAD//wAAAAD/////AAAAAP///////wAA//8AAAAAAAAAAP////8AAAAAAAAAAAAA//8AAP//AAAAAAAA//8AAA==")
+}]
+blend_shape_mode = 0
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_fbkw6"]
+resource_name = "psx_style_modular_house_floor-half_002"
+_surfaces = [{
+"aabb": AABB(-5.9604645e-08, 0, -0.9999999, 1, 0.1, 2),
+"attribute_data": PackedByteArray("p69MgKevJcD1gCXA9YBMgNCxI7PP/yOzz/+DvNCxg7z1gP7/9YAlwKevJcCnr///z9jixc/YQc/QsUHP0LHixf//Fc8AshXPALK1xf//tcXP/+LFz/9Bz8/YQc/P2OLF"),
+"format": 34896613399,
+"index_count": 36,
+"index_data": PackedByteArray("AAABAAIAAgADAAAABAAFAAYABgAHAAQACAAJAAoACgALAAgADAANAA4ADgAPAAwAEAARABIAEgATABAAFAAVABYAFgAXABQA"),
+"material": SubResource("StandardMaterial3D_o263b"),
+"name": "WoodenFloor",
+"primitive": 3,
+"uv_scale": Vector4(5.3508825, 1.9566774, 0, 0),
+"vertex_count": 24,
+"vertex_data": PackedByteArray("AAD//wAAVNX/////AABU1f///////1TVAAD/////VNX/////////v/////8AAP+///8AAAAA/7///wAA////vwAAAAD//1TV//8AAP//VNX//wAAAABU1QAAAAAAAFTVAAD//wAA//8AAAAAAAD/////AAAAAP///////wAA//8AAAAA////vwAAAAAAAP+/AAD//wAA/78AAP//////v////////wCA//8AAP//AIAAAAAA//8AgAAA/////wCAVNWqKlTVqipU1aoqVNWqKv9/AAD/fwAA/38AAP9/AABUVVRVVFVUVVRVVFVUVVRV/3////9//v//f////3/+//9/////f////3////9/////f////3////9/////f///")
+}]
+blend_shape_mode = 0
+shadow_mesh = SubResource("ArrayMesh_pgb15")
+
+[sub_resource type="ConcavePolygonShape3D" id="ConcavePolygonShape3D_xbc5n"]
+data = PackedVector3Array(-5.9604645e-08, 0.1, -0.9999999, 0.99999994, 0.1, -0.9999999, 0.99999994, 0.1, 1.0000001, 0.99999994, 0.1, 1.0000001, -5.9604645e-08, 0.1, 1.0000001, -5.9604645e-08, 0.1, -0.9999999, 0.99999994, 0.1, 1.0000001, 0.99999994, 0.1, -0.9999999, 0.99999994, 0, -0.9999999, 0.99999994, 0, -0.9999999, 0.99999994, 0, 1.0000001, 0.99999994, 0.1, 1.0000001, -5.9604645e-08, 0, 1.0000001, 0.99999994, 0, 1.0000001, 0.99999994, 0, -0.9999999, 0.99999994, 0, -0.9999999, -5.9604645e-08, 0, -0.9999999, -5.9604645e-08, 0, 1.0000001, -5.9604645e-08, 0.1, -0.9999999, -5.9604645e-08, 0, -0.9999999, 0.99999994, 0, -0.9999999, 0.99999994, 0, -0.9999999, 0.99999994, 0.1, -0.9999999, -5.9604645e-08, 0.1, -0.9999999, -5.9604645e-08, 0, 1.0000001, -5.9604645e-08, 0, -0.9999999, -5.9604645e-08, 0.1, -0.9999999, -5.9604645e-08, 0.1, -0.9999999, -5.9604645e-08, 0.1, 1.0000001, -5.9604645e-08, 0, 1.0000001, 0.99999994, 0.1, 1.0000001, 0.99999994, 0, 1.0000001, -5.9604645e-08, 0, 1.0000001, -5.9604645e-08, 0, 1.0000001, -5.9604645e-08, 0.1, 1.0000001, 0.99999994, 0.1, 1.0000001)
+
+[node name="floor-half " type="MeshInstance3D" unique_id=687005070]
+mesh = SubResource("ArrayMesh_fbkw6")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=981478909]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" unique_id=1324629467]
+shape = SubResource("ConcavePolygonShape3D_xbc5n")
