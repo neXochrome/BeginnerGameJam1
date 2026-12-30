@@ -73,7 +73,7 @@ func _physics_process(delta: float) -> void:
 		velocity.z = lerp(velocity.z, direction.z * SPEED, delta * 3.0)
 	
 	var ground_velocity = velocity.length()
-	var fov_clamp = clamp(ground_velocity - WALK_SPEED, 0.0, SPRINT_SPEED * WALK_SPEED)
+	var fov_clamp = clamp(ground_velocity - WALK_SPEED, 0.0, SPRINT_SPEED - WALK_SPEED)
 	var target_FOV = FOV + FOV_CHANGE * fov_clamp
 	camera.fov = lerp(camera.fov, target_FOV, delta * 8.0)
 	
