@@ -4,6 +4,12 @@
 [ext_resource type="PackedScene" uid="uid://d38locbocja67" path="res://Scenes/Player/player.tscn" id="3_42e0b"]
 [ext_resource type="PackedScene" uid="uid://do3305xfap5b0" path="res://Assets/Models/BlenderFiles/psx_style_modular_house.glb" id="4_jqblg"]
 [ext_resource type="PackedScene" uid="uid://dfpatff4d5okj" path="res://addons/godot_3d_cursor/scenes/3d_cursor.tscn" id="5_1xvj6"]
+[ext_resource type="PackedScene" uid="uid://djfivfvh72af4" path="res://Scenes/Props/Road/side_walk_bent.tscn" id="7_56b25"]
+[ext_resource type="PackedScene" uid="uid://cj1lytxjauk3j" path="res://Scenes/Props/Road/side_walk_straight.tscn" id="8_wax2m"]
+[ext_resource type="PackedScene" uid="uid://mph6tjx8umwi" path="res://Scenes/Props/Nature/grass.tscn" id="9_56b25"]
+[ext_resource type="PackedScene" uid="uid://c5tkdg4sqloys" path="res://Scenes/Props/Road/straight_road.tscn" id="9_e1afc"]
+[ext_resource type="PackedScene" uid="uid://dg48whe6qoo3k" path="res://Scenes/Props/Road/three_way_road.tscn" id="10_bu1hn"]
+[ext_resource type="PackedScene" uid="uid://c4ywh8hb1d56k" path="res://Scenes/Props/Nature/tree.tscn" id="10_wax2m"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_e5gwl"]
 
@@ -50,7 +56,7 @@ shape = SubResource("CapsuleShape3D_gi53a")
 [node name="Objects" type="Node3D" parent="." unique_id=1529043554]
 
 [node name="3DCursor" parent="." unique_id=70521302 instance=ExtResource("5_1xvj6")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.8537676, 0, 0.9681151)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14, 0, 10)
 metadata/cursor_id = 0
 metadata/size_scale = 2.0
 metadata/constant_screen_size = true
@@ -60,5 +66,23 @@ metadata/scale_affect_labels = true
 metadata/_edit_lock_ = true
 
 [node name="psx_style_modular_house" parent="." unique_id=308989549 instance=ExtResource("4_jqblg")]
+
+[node name="Grass" parent="." unique_id=2123678234 instance=ExtResource("9_56b25")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.6589956, 0, 6.6498966)
+
+[node name="Tree" parent="." unique_id=1476360593 instance=ExtResource("10_wax2m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.267748, 9.536743e-07, 11.437933)
+
+[node name="SideWalkBent" parent="." unique_id=1484598032 instance=ExtResource("7_56b25")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.5552683, -1.9073486e-06, 18.331383)
+
+[node name="SideWalkStraight" parent="." unique_id=221797168 instance=ExtResource("8_wax2m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.5796576, 0, 19.685778)
+
+[node name="StraightRoad" parent="." unique_id=553575975 instance=ExtResource("9_e1afc")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.899362, -1.9073486e-06, 10.910627)
+
+[node name="ThreeWayRoad" parent="." unique_id=653669797 instance=ExtResource("10_bu1hn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.749941, 0, 13.052771)
 
 [editable path="Player"]

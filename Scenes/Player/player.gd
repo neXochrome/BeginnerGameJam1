@@ -9,10 +9,11 @@ extends CharacterBody3D
 var SPEED
 var direction = Vector3.ZERO
 var input_direction := Vector2.ZERO
+
 var SENSITIVITY = 0.002
 var WALK_SPEED = 2.5
-var SPRINT_SPEED = 5
-var AIR_SPEED = 2
+var SPRINT_SPEED = 5.0
+var AIR_SPEED = 2.0
 
 ## Camera Settings
 var FOV = 75.0
@@ -21,7 +22,9 @@ var FOV_CHANGE = 5.0
 ## Headbob
 const frequency = 2.0
 const amplitude = 0.08
+
 var timeBob = 0.0
+var camera_base_position: Vector3
 
 ## Step
 const MAX_STEP_HEIGHT = 0.5
@@ -41,14 +44,24 @@ var state = StateMovement.idle
 func _ready() -> void:
 	Input.mouse_mode = Input.MOUSE_MODE_CAPTURED
 	
+	camera_base_position = camera.position
+	camera.fov = FOV
+
+
 func _unhandled_input(event: InputEvent) -> void:
 	if GameManager.player_locked or GameManager.dialogue.is_active():
 		return
 	
 	if event is InputEventMouseMotion:
 		head.rotate_y(-event.relative.x * SENSITIVITY)
+		
 		camera.rotate_x(-event.relative.y * SENSITIVITY)
-		camera.rotation.x = clamp(camera.rotation.x, deg_to_rad(-40), deg_to_rad(60))
+		camera.rotation.x = clamp(
+			camera.rotation.x,
+			deg_to_rad(-40),
+			deg_to_rad(60)
+		)
+
 
 func _physics_process(delta: float) -> void:
 	if GameManager.player_locked or GameManager.dialogue.is_active():
@@ -57,16 +70,38 @@ func _physics_process(delta: float) -> void:
 	if is_on_floor():
 		_last_frame_was_on_floor = Engine.get_physics_frames()
 	
+	# Gravity
 	if not is_on_floor():
 		velocity += get_gravity() * delta
-		
+	
+	# Input
+	input_direction = Input.get_vector(
+		"Left",
+		"Right",
+		"Forward",
+		"Back"
+	)
+	
+	# Movement Direction
+	direction = (
+		head.transform.basis *
+		Vector3(input_direction.x, 0, input_direction.y)
+	).normalized()
+	
+	# Update Movement State FIRST
+	StateHandler()
+	
+	# Set Movement Speed
 	match state:
 		StateMovement.idle:
 			SPEED = 0.0
+			
 		StateMovement.walk:
 			SPEED = WALK_SPEED
+			
 		StateMovement.run:
 			SPEED = SPRINT_SPEED
+			
 		StateMovement.air:
 			SPEED = AIR_SPEED
 
@@ -79,16 +114,43 @@ func _physics_process(delta: float) -> void:
 			velocity.x = direction.x * SPEED
 			velocity.z = direction.z * SPEED
 		else:
-			velocity.x = lerp(velocity.x, direction.x * SPEED, delta * 7.0)
-			velocity.z = lerp(velocity.z, direction.z * SPEED, delta * 7.0)
-	else :
-		velocity.x = lerp(velocity.x, direction.x * SPEED, delta * 3.0)
-		velocity.z = lerp(velocity.z, direction.z * SPEED, delta * 3.0)
+			velocity.x = lerp(
+				velocity.x,
+				0.0,
+				delta * 7.0
+			)
+			
+			velocity.z = lerp(
+				velocity.z,
+				0.0,
+				delta * 7.0
+			)
+	else:
+		velocity.x = lerp(
+			velocity.x,
+			direction.x * SPEED,
+			delta * 3.0
+		)
+		
+		velocity.z = lerp(
+			velocity.z,
+			direction.z * SPEED,
+			delta * 3.0
+		)
 	
-	var ground_velocity = velocity.length()
-	var fov_clamp = clamp(ground_velocity - WALK_SPEED, 0.0, SPRINT_SPEED - WALK_SPEED)
+	# Dynamic FOV
+	var ground_velocity = Vector2(
+		velocity.x,
+		velocity.z
+	).length()
+	
+	var fov_clamp = clamp(
+		ground_velocity - WALK_SPEED,
+		0.0,
+		SPRINT_SPEED - WALK_SPEED
+	)
+	
 	var target_FOV = FOV + FOV_CHANGE * fov_clamp
-	camera.fov = lerp(camera.fov, target_FOV, delta * 8.0)
 	
 	timeBob += delta * velocity.length() * float(is_on_floor())
 	camera.transform.origin = _headbob(timeBob)
@@ -149,8 +211,10 @@ func StateHandler():
 
 func _headbob(time) -> Vector3:
 	var pos = Vector3.ZERO
+	
 	pos.y = sin(time * frequency) * amplitude
 	pos.x = cos(time * frequency / 2) * amplitude
+	
 	return pos
 
 func is_surface_too_step(normal : Vector3) -> bool:

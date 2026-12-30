@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://c5tkdg4sqloys"]
+
+[ext_resource type="PackedScene" uid="uid://dikgccytsptmo" path="res://Assets/Models/Downloaded/Road_06.glb" id="1_sxpwg"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_sxpwg"]
+size = Vector3(10.000001, 0.20000002, 10.000001)
+
+[node name="StraightRoad" unique_id=553575975 instance=ExtResource("1_sxpwg")]
+
+[node name="StaticBody3D" type="StaticBody3D" parent="Road_06_001" parent_id_path=PackedInt32Array(1928423782) index="0" unique_id=1319457745]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.536743e-07, 0.10000001, 9.536743e-07)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Road_06_001/StaticBody3D" index="0" unique_id=386764340]
+shape = SubResource("BoxShape3D_sxpwg")

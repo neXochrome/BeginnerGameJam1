@@ -39,7 +39,7 @@ func _animate_label():
 	else:
 		timer.start()
 	
-func _input(event) -> void:
+func _input(_event) -> void:
 	if Input.is_action_just_pressed("Continue"):
 		_animate_label()
 		

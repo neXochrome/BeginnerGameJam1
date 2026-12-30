@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://dg48whe6qoo3k"]
+
+[ext_resource type="PackedScene" uid="uid://dqeyqopuxmvhb" path="res://Assets/Models/Downloaded/Road_04.glb" id="1_p6uft"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_hsrgd"]
+size = Vector3(10.000001, 0.20000002, 10.000001)
+
+[node name="ThreeWayRoad" unique_id=653669797 instance=ExtResource("1_p6uft")]
+
+[node name="StaticBody3D" type="StaticBody3D" parent="Road_04_001" parent_id_path=PackedInt32Array(1113792226) index="0" unique_id=974610722]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.10000001, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Road_04_001/StaticBody3D" index="0" unique_id=1207951687]
+shape = SubResource("BoxShape3D_hsrgd")

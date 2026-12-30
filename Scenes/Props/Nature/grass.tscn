@@ -1,0 +1,48 @@
+[gd_scene format=4 uid="uid://mph6tjx8umwi"]
+
+[ext_resource type="Texture2D" uid="uid://cull85ieospo3" path="res://Assets/Models/BlenderFiles/psx_trees_and_grass_grass_64x.png" id="1_k55ta"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ibgaj"]
+resource_name = "grass_32x"
+transparency = 4
+cull_mode = 2
+albedo_texture = ExtResource("1_k55ta")
+roughness = 0.5
+texture_filter = 2
+texture_repeat = false
+metadata/_gltf_primary_texture_coord = 0
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_dc2o4"]
+_surfaces = [{
+"aabb": AABB(-0.5, 0, -0.5, 1, 1, 1),
+"format": 34896613377,
+"index_count": 24,
+"index_data": PackedByteArray("AAABAAIAAAADAAEABAAFAAYABAAHAAUACAAJAAoACAALAAkADAANAA4ADAAPAA0A"),
+"name": "grass_32x",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 16,
+"vertex_data": PackedByteArray("AAAAAP9/AAD//////38AAP//AAD/fwAAAAD///9/AAB9JQAAgdoAAIHa//99JQAAgdoAAH0lAAB9Jf//gdoAAP9/AAD//wAA/3///wAAAAD/fwAAAAAAAP9//////wAAgdoAAIHaAAB9Jf//fSUAAH0lAAB9JQAAgdr//4HaAAA=")
+}]
+blend_shape_mode = 0
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_2ymed"]
+resource_name = "psx_trees_and_grass_grass_32x"
+_surfaces = [{
+"aabb": AABB(-0.5, 0, -0.5, 1, 1, 1),
+"attribute_data": PackedByteArray("AAD/////AAD/////AAAAAAAA/////wAA/////wAAAAAAAP////8AAP////8AAAAAAAD/////AAD/////AAAAAA=="),
+"format": 34896613399,
+"index_count": 24,
+"index_data": PackedByteArray("AAABAAIAAAADAAEABAAFAAYABAAHAAUACAAJAAoACAALAAkADAANAA4ADAAPAA0A"),
+"material": SubResource("StandardMaterial3D_ibgaj"),
+"name": "grass_32x",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 16,
+"vertex_data": PackedByteArray("AAAAAP9/AID//////38AgP//AAD/fwCAAAD///9/AIB9JQAAgdr/n4Ha//99Jf+fgdoAAH0l/599Jf//gdr/n/9/AAD///+//3///wAA/7//fwAAAAD/v/9///////+/gdoAAIHa/999Jf//fSX/330lAAB9Jf/fgdr//4Ha/9//f////3////9/////f////38AAP9/AAD/fwAA/38AAP9/AAD/fwAA/38AAP9/AAD/fwAA/38AAP9/AAD/fwAA")
+}]
+blend_shape_mode = 0
+shadow_mesh = SubResource("ArrayMesh_dc2o4")
+
+[node name="Grass" type="MeshInstance3D" unique_id=2123678234]
+mesh = SubResource("ArrayMesh_2ymed")
