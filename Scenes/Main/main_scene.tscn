@@ -1,8 +1,12 @@
 [gd_scene format=3 uid="uid://yoyuhgr6dsp1"]
 
 [ext_resource type="Texture2D" uid="uid://cbsfrdho1po2l" path="res://Assets/Textures/PrototypeTextures/Dark/texture_07.png" id="1_nmunk"]
+[ext_resource type="PackedScene" uid="uid://dg48whe6qoo3k" path="res://Scenes/Props/Road/three_way_road.tscn" id="2_dahi5"]
 [ext_resource type="PackedScene" uid="uid://d38locbocja67" path="res://Scenes/Player/player.tscn" id="2_nmunk"]
+[ext_resource type="PackedScene" uid="uid://c5tkdg4sqloys" path="res://Scenes/Props/Road/straight_road.tscn" id="3_ip5ju"]
 [ext_resource type="PackedScene" uid="uid://dfpatff4d5okj" path="res://addons/godot_3d_cursor/scenes/3d_cursor.tscn" id="3_ywtrf"]
+[ext_resource type="PackedScene" uid="uid://cj1lytxjauk3j" path="res://Scenes/Props/Road/side_walk_straight.tscn" id="4_ip5ju"]
+[ext_resource type="PackedScene" uid="uid://djfivfvh72af4" path="res://Scenes/Props/Road/side_walk_bent.tscn" id="5_d5b16"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_ywtrf"]
 sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
@@ -21,7 +25,7 @@ uv1_triplanar = true
 
 [sub_resource type="BoxMesh" id="BoxMesh_ip5ju"]
 material = SubResource("StandardMaterial3D_nmunk")
-size = Vector3(300, 1, 300)
+size = Vector3(310, 1, 304)
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_d5b16"]
 size = Vector3(300, 1, 300)
@@ -43,6 +47,7 @@ shadow_enabled = true
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.5, 0)
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="World/WorldFloor" unique_id=1664409465]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 2)
 mesh = SubResource("BoxMesh_ip5ju")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="World/WorldFloor" unique_id=338809362]
@@ -64,12 +69,423 @@ shape = SubResource("BoxShape3D_d5b16")
 
 [node name="Roads" type="Node3D" parent="World/Environment" unique_id=1624193485]
 
+[node name="ThreeWayRoad" parent="World/Environment/Roads" unique_id=653669797 instance=ExtResource("2_dahi5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -1)
+
+[node name="StRoads" type="Node3D" parent="World/Environment/Roads" unique_id=56934470]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -130, 0, -1)
+
+[node name="StraightRoad" parent="World/Environment/Roads/StRoads" unique_id=553575975 instance=ExtResource("3_ip5ju")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 120, 0, 0)
+
+[node name="StraightRoad2" parent="World/Environment/Roads/StRoads" unique_id=1126457909 instance=ExtResource("3_ip5ju")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 110, 0, 0)
+
+[node name="StraightRoad3" parent="World/Environment/Roads/StRoads" unique_id=702884614 instance=ExtResource("3_ip5ju")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 100, 0, 0)
+
+[node name="StraightRoad4" parent="World/Environment/Roads/StRoads" unique_id=795538872 instance=ExtResource("3_ip5ju")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 90, 0, 0)
+
+[node name="StraightRoad5" parent="World/Environment/Roads/StRoads" unique_id=1815825553 instance=ExtResource("3_ip5ju")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 80, 0, 0)
+
+[node name="StraightRoad6" parent="World/Environment/Roads/StRoads" unique_id=1722142899 instance=ExtResource("3_ip5ju")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 70, 0, 0)
+
+[node name="StraightRoad7" parent="World/Environment/Roads/StRoads" unique_id=1041660765 instance=ExtResource("3_ip5ju")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 60, 0, 0)
+
+[node name="StraightRoad8" parent="World/Environment/Roads/StRoads" unique_id=824631653 instance=ExtResource("3_ip5ju")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 50, 0, 0)
+
+[node name="StraightRoad9" parent="World/Environment/Roads/StRoads" unique_id=33751011 instance=ExtResource("3_ip5ju")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 40, 0, 0)
+
+[node name="StraightRoad10" parent="World/Environment/Roads/StRoads" unique_id=498237464 instance=ExtResource("3_ip5ju")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 30, 0, 0)
+
+[node name="StraightRoad11" parent="World/Environment/Roads/StRoads" unique_id=1917636147 instance=ExtResource("3_ip5ju")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20, 0, 0)
+
+[node name="StraightRoad12" parent="World/Environment/Roads/StRoads" unique_id=1042310383 instance=ExtResource("3_ip5ju")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 0, 0)
+
+[node name="StraightRoad13" parent="World/Environment/Roads/StRoads" unique_id=1295567166 instance=ExtResource("3_ip5ju")]
+
+[node name="StraightRoad14" parent="World/Environment/Roads/StRoads" unique_id=812732395 instance=ExtResource("3_ip5ju")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10, 0, 0)
+
+[node name="StraightRoad15" parent="World/Environment/Roads/StRoads" unique_id=953942661 instance=ExtResource("3_ip5ju")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20, 0, 0)
+
+[node name="StraightRoad31" parent="World/Environment/Roads/StRoads" unique_id=1802104865 instance=ExtResource("3_ip5ju")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 130, 0, 150)
+
+[node name="StraightRoad32" parent="World/Environment/Roads/StRoads" unique_id=153857155 instance=ExtResource("3_ip5ju")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 130, 0, 140)
+
+[node name="StraightRoad33" parent="World/Environment/Roads/StRoads" unique_id=438229461 instance=ExtResource("3_ip5ju")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 130, 0, 130)
+
+[node name="StraightRoad34" parent="World/Environment/Roads/StRoads" unique_id=1880335774 instance=ExtResource("3_ip5ju")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 130, 0, 120)
+
+[node name="StraightRoad35" parent="World/Environment/Roads/StRoads" unique_id=382603679 instance=ExtResource("3_ip5ju")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 130, 0, 110)
+
+[node name="StraightRoad36" parent="World/Environment/Roads/StRoads" unique_id=516152953 instance=ExtResource("3_ip5ju")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 130, 0, 100)
+
+[node name="StraightRoad37" parent="World/Environment/Roads/StRoads" unique_id=1044139073 instance=ExtResource("3_ip5ju")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 130, 0, 90)
+
+[node name="StraightRoad38" parent="World/Environment/Roads/StRoads" unique_id=580366874 instance=ExtResource("3_ip5ju")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 130, 0, 80)
+
+[node name="StraightRoad39" parent="World/Environment/Roads/StRoads" unique_id=1587604156 instance=ExtResource("3_ip5ju")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 130, 0, 70)
+
+[node name="StraightRoad40" parent="World/Environment/Roads/StRoads" unique_id=776082027 instance=ExtResource("3_ip5ju")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 130, 0, 60)
+
+[node name="StraightRoad41" parent="World/Environment/Roads/StRoads" unique_id=484141702 instance=ExtResource("3_ip5ju")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 130, 0, 50)
+
+[node name="StraightRoad42" parent="World/Environment/Roads/StRoads" unique_id=307593544 instance=ExtResource("3_ip5ju")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 130, 0, 40)
+
+[node name="StraightRoad43" parent="World/Environment/Roads/StRoads" unique_id=259803535 instance=ExtResource("3_ip5ju")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 130, 0, 30)
+
+[node name="StraightRoad44" parent="World/Environment/Roads/StRoads" unique_id=1694215049 instance=ExtResource("3_ip5ju")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 130, 0, 20)
+
+[node name="StraightRoad45" parent="World/Environment/Roads/StRoads" unique_id=1413688640 instance=ExtResource("3_ip5ju")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 130, 0, 10)
+
+[node name="StraightRoad16" parent="World/Environment/Roads/StRoads" unique_id=1945844222 instance=ExtResource("3_ip5ju")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 280, 0, 0)
+
+[node name="StraightRoad17" parent="World/Environment/Roads/StRoads" unique_id=1038558737 instance=ExtResource("3_ip5ju")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 270, 0, 0)
+
+[node name="StraightRoad18" parent="World/Environment/Roads/StRoads" unique_id=1107703843 instance=ExtResource("3_ip5ju")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 260, 0, 0)
+
+[node name="StraightRoad19" parent="World/Environment/Roads/StRoads" unique_id=1277648650 instance=ExtResource("3_ip5ju")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 250, 0, 0)
+
+[node name="StraightRoad20" parent="World/Environment/Roads/StRoads" unique_id=337314734 instance=ExtResource("3_ip5ju")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 240, 0, 0)
+
+[node name="StraightRoad21" parent="World/Environment/Roads/StRoads" unique_id=859698320 instance=ExtResource("3_ip5ju")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 230, 0, 0)
+
+[node name="StraightRoad22" parent="World/Environment/Roads/StRoads" unique_id=2103848536 instance=ExtResource("3_ip5ju")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 220, 0, 0)
+
+[node name="StraightRoad23" parent="World/Environment/Roads/StRoads" unique_id=654495075 instance=ExtResource("3_ip5ju")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 210, 0, 0)
+
+[node name="StraightRoad24" parent="World/Environment/Roads/StRoads" unique_id=140876806 instance=ExtResource("3_ip5ju")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 200, 0, 0)
+
+[node name="StraightRoad25" parent="World/Environment/Roads/StRoads" unique_id=1969315975 instance=ExtResource("3_ip5ju")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 190, 0, 0)
+
+[node name="StraightRoad26" parent="World/Environment/Roads/StRoads" unique_id=1584722696 instance=ExtResource("3_ip5ju")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 180, 0, 0)
+
+[node name="StraightRoad27" parent="World/Environment/Roads/StRoads" unique_id=663614261 instance=ExtResource("3_ip5ju")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 170, 0, 0)
+
+[node name="StraightRoad28" parent="World/Environment/Roads/StRoads" unique_id=1913466539 instance=ExtResource("3_ip5ju")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 160, 0, 0)
+
+[node name="StraightRoad29" parent="World/Environment/Roads/StRoads" unique_id=919565189 instance=ExtResource("3_ip5ju")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 150, 0, 0)
+
+[node name="StraightRoad30" parent="World/Environment/Roads/StRoads" unique_id=1480633213 instance=ExtResource("3_ip5ju")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 140, 0, 0)
+
+[node name="SideWalks" type="Node3D" parent="World/Environment/Roads" unique_id=1968588226]
+
+[node name="SideWalkStraight" parent="World/Environment/Roads/SideWalks" unique_id=221797168 instance=ExtResource("4_ip5ju")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 5, 0, -6)
+
+[node name="SideWalkStraight2" parent="World/Environment/Roads/SideWalks" unique_id=518149854 instance=ExtResource("4_ip5ju")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 15, 0, -6)
+
+[node name="SideWalkStraight3" parent="World/Environment/Roads/SideWalks" unique_id=774938681 instance=ExtResource("4_ip5ju")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 25, 0, -6)
+
+[node name="SideWalkStraight4" parent="World/Environment/Roads/SideWalks" unique_id=1016745585 instance=ExtResource("4_ip5ju")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 35, 0, -6)
+
+[node name="SideWalkStraight5" parent="World/Environment/Roads/SideWalks" unique_id=1995412288 instance=ExtResource("4_ip5ju")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 45, 0, -6)
+
+[node name="SideWalkStraight6" parent="World/Environment/Roads/SideWalks" unique_id=1872449692 instance=ExtResource("4_ip5ju")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 55, 0, -6)
+
+[node name="SideWalkStraight7" parent="World/Environment/Roads/SideWalks" unique_id=1968496088 instance=ExtResource("4_ip5ju")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 65, 0, -6)
+
+[node name="SideWalkStraight8" parent="World/Environment/Roads/SideWalks" unique_id=1062903799 instance=ExtResource("4_ip5ju")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 75, 0, -6)
+
+[node name="SideWalkStraight9" parent="World/Environment/Roads/SideWalks" unique_id=1570855947 instance=ExtResource("4_ip5ju")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 85, 0, -6)
+
+[node name="SideWalkStraight10" parent="World/Environment/Roads/SideWalks" unique_id=1750905503 instance=ExtResource("4_ip5ju")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 95, 0, -6)
+
+[node name="SideWalkStraight11" parent="World/Environment/Roads/SideWalks" unique_id=2032839165 instance=ExtResource("4_ip5ju")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 105, 0, -6)
+
+[node name="SideWalkStraight12" parent="World/Environment/Roads/SideWalks" unique_id=1570198628 instance=ExtResource("4_ip5ju")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 115, 0, -6)
+
+[node name="SideWalkStraight13" parent="World/Environment/Roads/SideWalks" unique_id=1949002536 instance=ExtResource("4_ip5ju")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 125, 0, -6)
+
+[node name="SideWalkStraight14" parent="World/Environment/Roads/SideWalks" unique_id=1678774015 instance=ExtResource("4_ip5ju")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 135, 0, -6)
+
+[node name="SideWalkStraight15" parent="World/Environment/Roads/SideWalks" unique_id=1423586403 instance=ExtResource("4_ip5ju")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 145, 0, -6)
+
+[node name="SideWalkStraight16" parent="World/Environment/Roads/SideWalks" unique_id=1360206626 instance=ExtResource("4_ip5ju")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 155, 0, -6)
+
+[node name="SideWalkStraight17" parent="World/Environment/Roads/SideWalks" unique_id=1305491821 instance=ExtResource("4_ip5ju")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, -145, 0, -6)
+
+[node name="SideWalkStraight18" parent="World/Environment/Roads/SideWalks" unique_id=616376009 instance=ExtResource("4_ip5ju")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, -135, 0, -6)
+
+[node name="SideWalkStraight19" parent="World/Environment/Roads/SideWalks" unique_id=1459039490 instance=ExtResource("4_ip5ju")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, -125, 0, -6)
+
+[node name="SideWalkStraight20" parent="World/Environment/Roads/SideWalks" unique_id=901805671 instance=ExtResource("4_ip5ju")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, -115, 0, -6)
+
+[node name="SideWalkStraight21" parent="World/Environment/Roads/SideWalks" unique_id=1183097935 instance=ExtResource("4_ip5ju")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, -105, 0, -6)
+
+[node name="SideWalkStraight22" parent="World/Environment/Roads/SideWalks" unique_id=1670801377 instance=ExtResource("4_ip5ju")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, -95, 0, -6)
+
+[node name="SideWalkStraight23" parent="World/Environment/Roads/SideWalks" unique_id=1540965770 instance=ExtResource("4_ip5ju")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, -85, 0, -6)
+
+[node name="SideWalkStraight24" parent="World/Environment/Roads/SideWalks" unique_id=317443293 instance=ExtResource("4_ip5ju")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, -75, 0, -6)
+
+[node name="SideWalkStraight25" parent="World/Environment/Roads/SideWalks" unique_id=991856097 instance=ExtResource("4_ip5ju")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, -65, 0, -6)
+
+[node name="SideWalkStraight26" parent="World/Environment/Roads/SideWalks" unique_id=1146640019 instance=ExtResource("4_ip5ju")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, -55, 0, -6)
+
+[node name="SideWalkStraight27" parent="World/Environment/Roads/SideWalks" unique_id=1058942089 instance=ExtResource("4_ip5ju")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, -45, 0, -6)
+
+[node name="SideWalkStraight28" parent="World/Environment/Roads/SideWalks" unique_id=1196052044 instance=ExtResource("4_ip5ju")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, -35, 0, -6)
+
+[node name="SideWalkStraight29" parent="World/Environment/Roads/SideWalks" unique_id=1345982818 instance=ExtResource("4_ip5ju")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, -25, 0, -6)
+
+[node name="SideWalkStraight30" parent="World/Environment/Roads/SideWalks" unique_id=240654693 instance=ExtResource("4_ip5ju")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, -15, 0, -6)
+
+[node name="SideWalkStraight31" parent="World/Environment/Roads/SideWalks" unique_id=2128029907 instance=ExtResource("4_ip5ju")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, -5, 0, -6)
+
+[node name="SideWalkStraight33" parent="World/Environment/Roads/SideWalks" unique_id=1844138076 instance=ExtResource("4_ip5ju")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -25, 0, 3.9999943)
+
+[node name="SideWalkStraight34" parent="World/Environment/Roads/SideWalks" unique_id=2024482102 instance=ExtResource("4_ip5ju")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -35, 0, 3.9999952)
+
+[node name="SideWalkStraight35" parent="World/Environment/Roads/SideWalks" unique_id=1837280243 instance=ExtResource("4_ip5ju")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -45, 0, 3.9999962)
+
+[node name="SideWalkStraight36" parent="World/Environment/Roads/SideWalks" unique_id=1457188086 instance=ExtResource("4_ip5ju")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -55, 0, 3.9999971)
+
+[node name="SideWalkStraight37" parent="World/Environment/Roads/SideWalks" unique_id=1120172175 instance=ExtResource("4_ip5ju")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -65, 0, 3.999998)
+
+[node name="SideWalkStraight38" parent="World/Environment/Roads/SideWalks" unique_id=225182977 instance=ExtResource("4_ip5ju")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -75, 0, 3.999999)
+
+[node name="SideWalkStraight39" parent="World/Environment/Roads/SideWalks" unique_id=228027889 instance=ExtResource("4_ip5ju")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -85, 0, 4)
+
+[node name="SideWalkStraight40" parent="World/Environment/Roads/SideWalks" unique_id=2120672011 instance=ExtResource("4_ip5ju")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -95, 0, 4.000001)
+
+[node name="SideWalkStraight41" parent="World/Environment/Roads/SideWalks" unique_id=1394133349 instance=ExtResource("4_ip5ju")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -105, 0, 4.000002)
+
+[node name="SideWalkStraight42" parent="World/Environment/Roads/SideWalks" unique_id=810148524 instance=ExtResource("4_ip5ju")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -115, 0, 4.000003)
+
+[node name="SideWalkStraight43" parent="World/Environment/Roads/SideWalks" unique_id=1807347931 instance=ExtResource("4_ip5ju")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -125, 0, 4.000004)
+
+[node name="SideWalkStraight44" parent="World/Environment/Roads/SideWalks" unique_id=1671583285 instance=ExtResource("4_ip5ju")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -135, 0, 4.000005)
+
+[node name="SideWalkStraight45" parent="World/Environment/Roads/SideWalks" unique_id=1174009648 instance=ExtResource("4_ip5ju")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -145, 0, 4.0000057)
+
+[node name="SideWalkStraight46" parent="World/Environment/Roads/SideWalks" unique_id=1649233653 instance=ExtResource("4_ip5ju")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -155, 0, 4.0000057)
+
+[node name="SideWalkStraight47" parent="World/Environment/Roads/SideWalks" unique_id=1360383827 instance=ExtResource("4_ip5ju")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 145, 0, 3.9999943)
+
+[node name="SideWalkStraight48" parent="World/Environment/Roads/SideWalks" unique_id=484766606 instance=ExtResource("4_ip5ju")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 135, 0, 3.9999943)
+
+[node name="SideWalkStraight49" parent="World/Environment/Roads/SideWalks" unique_id=1625634082 instance=ExtResource("4_ip5ju")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 125, 0, 3.9999952)
+
+[node name="SideWalkStraight50" parent="World/Environment/Roads/SideWalks" unique_id=814286599 instance=ExtResource("4_ip5ju")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 115, 0, 3.9999962)
+
+[node name="SideWalkStraight51" parent="World/Environment/Roads/SideWalks" unique_id=1882408858 instance=ExtResource("4_ip5ju")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 105, 0, 3.9999971)
+
+[node name="SideWalkStraight52" parent="World/Environment/Roads/SideWalks" unique_id=1012253744 instance=ExtResource("4_ip5ju")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 95, 0, 3.999998)
+
+[node name="SideWalkStraight53" parent="World/Environment/Roads/SideWalks" unique_id=1588625871 instance=ExtResource("4_ip5ju")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 85, 0, 3.999999)
+
+[node name="SideWalkStraight54" parent="World/Environment/Roads/SideWalks" unique_id=755237778 instance=ExtResource("4_ip5ju")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 75, 0, 4)
+
+[node name="SideWalkStraight55" parent="World/Environment/Roads/SideWalks" unique_id=1722495485 instance=ExtResource("4_ip5ju")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 65, 0, 4.000001)
+
+[node name="SideWalkStraight56" parent="World/Environment/Roads/SideWalks" unique_id=1427832489 instance=ExtResource("4_ip5ju")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 55, 0, 4.000002)
+
+[node name="SideWalkStraight57" parent="World/Environment/Roads/SideWalks" unique_id=1932581452 instance=ExtResource("4_ip5ju")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 45, 0, 4.000003)
+
+[node name="SideWalkStraight58" parent="World/Environment/Roads/SideWalks" unique_id=106646946 instance=ExtResource("4_ip5ju")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 35, 0, 4.000004)
+
+[node name="SideWalkStraight59" parent="World/Environment/Roads/SideWalks" unique_id=167376119 instance=ExtResource("4_ip5ju")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 25, 0, 4.000005)
+
+[node name="SideWalkStraight60" parent="World/Environment/Roads/SideWalks" unique_id=561022957 instance=ExtResource("4_ip5ju")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 15, 0, 4.0000057)
+
+[node name="SideWalkStraight62" parent="World/Environment/Roads/SideWalks" unique_id=1869646111 instance=ExtResource("4_ip5ju")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 4.9999924, 0, 24)
+
+[node name="SideWalkStraight63" parent="World/Environment/Roads/SideWalks" unique_id=1012507329 instance=ExtResource("4_ip5ju")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 4.9999924, 0, 34)
+
+[node name="SideWalkStraight64" parent="World/Environment/Roads/SideWalks" unique_id=1073634836 instance=ExtResource("4_ip5ju")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 4.9999924, 0, 44)
+
+[node name="SideWalkStraight65" parent="World/Environment/Roads/SideWalks" unique_id=2114068648 instance=ExtResource("4_ip5ju")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 4.9999924, 0, 54)
+
+[node name="SideWalkStraight66" parent="World/Environment/Roads/SideWalks" unique_id=684041261 instance=ExtResource("4_ip5ju")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 4.9999924, 0, 64)
+
+[node name="SideWalkStraight67" parent="World/Environment/Roads/SideWalks" unique_id=358764345 instance=ExtResource("4_ip5ju")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 5, 0, 74)
+
+[node name="SideWalkStraight68" parent="World/Environment/Roads/SideWalks" unique_id=2137273690 instance=ExtResource("4_ip5ju")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 5, 0, 84)
+
+[node name="SideWalkStraight69" parent="World/Environment/Roads/SideWalks" unique_id=1102877247 instance=ExtResource("4_ip5ju")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 5, 0, 94)
+
+[node name="SideWalkStraight70" parent="World/Environment/Roads/SideWalks" unique_id=129038617 instance=ExtResource("4_ip5ju")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 5, 0, 104)
+
+[node name="SideWalkStraight71" parent="World/Environment/Roads/SideWalks" unique_id=993457039 instance=ExtResource("4_ip5ju")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 5, 0, 114)
+
+[node name="SideWalkStraight72" parent="World/Environment/Roads/SideWalks" unique_id=1084168144 instance=ExtResource("4_ip5ju")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 5.0000076, 0, 124)
+
+[node name="SideWalkStraight73" parent="World/Environment/Roads/SideWalks" unique_id=459150436 instance=ExtResource("4_ip5ju")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 5.0000076, 0, 134)
+
+[node name="SideWalkStraight74" parent="World/Environment/Roads/SideWalks" unique_id=1803133227 instance=ExtResource("4_ip5ju")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 5.0000076, 0, 144)
+
+[node name="SideWalkStraight75" parent="World/Environment/Roads/SideWalks" unique_id=729204305 instance=ExtResource("4_ip5ju")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 5.0000076, 0, 154)
+
+[node name="SideWalkStraight76" parent="World/Environment/Roads/SideWalks" unique_id=20058304 instance=ExtResource("4_ip5ju")]
+transform = Transform3D(1.3113416e-07, 0, -1, 0, 1, 0, 1, 0, 1.3113416e-07, -4.9999876, 0, 144)
+
+[node name="SideWalkStraight77" parent="World/Environment/Roads/SideWalks" unique_id=649603363 instance=ExtResource("4_ip5ju")]
+transform = Transform3D(1.3113416e-07, 0, -1, 0, 1, 0, 1, 0, 1.3113416e-07, -4.9999886, 0, 134)
+
+[node name="SideWalkStraight78" parent="World/Environment/Roads/SideWalks" unique_id=1161661742 instance=ExtResource("4_ip5ju")]
+transform = Transform3D(1.3113416e-07, 0, -1, 0, 1, 0, 1, 0, 1.3113416e-07, -4.9999895, 0, 124)
+
+[node name="SideWalkStraight79" parent="World/Environment/Roads/SideWalks" unique_id=659195952 instance=ExtResource("4_ip5ju")]
+transform = Transform3D(1.3113416e-07, 0, -1, 0, 1, 0, 1, 0, 1.3113416e-07, -4.9999905, 0, 114)
+
+[node name="SideWalkStraight80" parent="World/Environment/Roads/SideWalks" unique_id=823364368 instance=ExtResource("4_ip5ju")]
+transform = Transform3D(1.3113416e-07, 0, -1, 0, 1, 0, 1, 0, 1.3113416e-07, -4.999991, 0, 104)
+
+[node name="SideWalkStraight81" parent="World/Environment/Roads/SideWalks" unique_id=339040606 instance=ExtResource("4_ip5ju")]
+transform = Transform3D(1.3113416e-07, 0, -1, 0, 1, 0, 1, 0, 1.3113416e-07, -4.9999995, 0, 94)
+
+[node name="SideWalkStraight82" parent="World/Environment/Roads/SideWalks" unique_id=1178451045 instance=ExtResource("4_ip5ju")]
+transform = Transform3D(1.3113416e-07, 0, -1, 0, 1, 0, 1, 0, 1.3113416e-07, -5.0000005, 0, 84)
+
+[node name="SideWalkStraight83" parent="World/Environment/Roads/SideWalks" unique_id=2017031470 instance=ExtResource("4_ip5ju")]
+transform = Transform3D(1.3113416e-07, 0, -1, 0, 1, 0, 1, 0, 1.3113416e-07, -5.0000014, 0, 74)
+
+[node name="SideWalkStraight84" parent="World/Environment/Roads/SideWalks" unique_id=1489708342 instance=ExtResource("4_ip5ju")]
+transform = Transform3D(1.3113416e-07, 0, -1, 0, 1, 0, 1, 0, 1.3113416e-07, -5.0000024, 0, 64)
+
+[node name="SideWalkStraight85" parent="World/Environment/Roads/SideWalks" unique_id=60593879 instance=ExtResource("4_ip5ju")]
+transform = Transform3D(1.3113416e-07, 0, -1, 0, 1, 0, 1, 0, 1.3113416e-07, -5.0000033, 0, 54)
+
+[node name="SideWalkStraight86" parent="World/Environment/Roads/SideWalks" unique_id=1117935270 instance=ExtResource("4_ip5ju")]
+transform = Transform3D(1.3113416e-07, 0, -1, 0, 1, 0, 1, 0, 1.3113416e-07, -5.0000114, 0, 44)
+
+[node name="SideWalkStraight87" parent="World/Environment/Roads/SideWalks" unique_id=1092384876 instance=ExtResource("4_ip5ju")]
+transform = Transform3D(1.3113416e-07, 0, -1, 0, 1, 0, 1, 0, 1.3113416e-07, -5.0000124, 0, 34)
+
+[node name="SideWalkStraight88" parent="World/Environment/Roads/SideWalks" unique_id=900141556 instance=ExtResource("4_ip5ju")]
+transform = Transform3D(1.3113416e-07, 0, -1, 0, 1, 0, 1, 0, 1.3113416e-07, -5.0000134, 0, 24)
+
+[node name="SideWalkStraight89" parent="World/Environment/Roads/SideWalks" unique_id=1495993565 instance=ExtResource("4_ip5ju")]
+transform = Transform3D(1.3113416e-07, 0, -1, 0, 1, 0, 1, 0, 1.3113416e-07, -5.0000143, 0, 14)
+
+[node name="SideWalkBent" parent="World/Environment/Roads/SideWalks" unique_id=1484598032 instance=ExtResource("5_d5b16")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 5, 0, 14)
+
+[node name="SideWalkBent2" parent="World/Environment/Roads/SideWalks" unique_id=187006289 instance=ExtResource("5_d5b16")]
+transform = Transform3D(1, 0, 1.7484555e-07, 0, 1, 0, -1.7484555e-07, 0, 1, -15, 0, 4)
+
 [node name="Nature" type="Node3D" parent="World/Environment" unique_id=2133332562]
 
 [node name="Player" parent="." unique_id=1027590084 instance=ExtResource("2_nmunk")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.5, 1.1200664, 0)
 
 [node name="3DCursor" parent="." unique_id=1716888360 instance=ExtResource("3_ywtrf")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0, -6)
+visible = false
 metadata/cursor_id = 0
 metadata/size_scale = 1.0
 metadata/constant_screen_size = true
