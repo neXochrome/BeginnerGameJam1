@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://co3murcd384yl"]
+
+[ext_resource type="Script" uid="uid://dj8whi8k0pol" path="res://Scenes/TrashCan/trash_can.gd" id="1_mplb2"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_txefw"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_mplb2"]
+
+[node name="TrashCan" type="StaticBody3D" unique_id=1518312128 groups=["Interaction", "Usable"]]
+script = ExtResource("1_mplb2")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1909131204]
+mesh = SubResource("BoxMesh_txefw")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1370131152]
+shape = SubResource("BoxShape3D_mplb2")

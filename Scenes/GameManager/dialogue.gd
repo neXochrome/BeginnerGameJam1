@@ -5,6 +5,8 @@ extends Control
 @onready var timer: Timer = $Timer
 @onready var type_sound: AudioStreamPlayer3D = $TypeSound
 
+signal ended
+
 # Variables
 var dialogue_array : Array = []
 var dialogue_index : int = 0:
@@ -22,6 +24,7 @@ func _ready() -> void:
 func _animate_label():
 	if dialogue_index >= dialogue_array.size():
 		text.text = ""
+		ended.emit()
 		return
 	
 	text.text = dialogue_array[dialogue_index]
