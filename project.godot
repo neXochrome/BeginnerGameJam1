@@ -32,6 +32,7 @@ enabled=PackedStringArray("res://addons/axis_snap/plugin.cfg", "res://addons/god
 
 Usable=""
 Interaction=""
+Pickable=""
 
 [gui]
 
