@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://566pbaduffli"]
+
+[ext_resource type="Script" uid="uid://c58va7umbjk3y" path="res://Scenes/Sheet/sheet.gd" id="1_7h8gm"]
+
+[node name="Sheet" type="CSGBox3D" unique_id=797037947 groups=["Interaction", "Usable"]]
+use_collision = true
+size = Vector3(0.7529297, 0.025146484, 1)
+script = ExtResource("1_7h8gm")

@@ -1,6 +1,8 @@
 [gd_scene format=3 uid="uid://b4mo7va8ev6eg"]
 
 [ext_resource type="Script" uid="uid://da5a2tu0pb6gb" path="res://Scenes/Phone/phone.gd" id="1_w0vie"]
+[ext_resource type="AudioStream" uid="uid://cirl3mprtmhgj" path="res://Assets/SFX/scottishperson-sound-effect-old-phone-191761.mp3" id="2_ilg4l"]
+[ext_resource type="AudioStream" uid="uid://cej8d7laqrhx" path="res://Assets/SFX/freesound_community-phone-pick-up-46796.mp3" id="3_4he7k"]
 
 [sub_resource type="TubeTrailMesh" id="TubeTrailMesh_r25sx"]
 
@@ -20,3 +22,11 @@ mesh = SubResource("TubeTrailMesh_r25sx")
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=2066851518]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 0)
 shape = SubResource("CylinderShape3D_glv2g")
+
+[node name="Ringing" type="AudioStreamPlayer3D" parent="." unique_id=130520228]
+stream = ExtResource("2_ilg4l")
+bus = &"SFX"
+
+[node name="Pickup" type="AudioStreamPlayer3D" parent="." unique_id=629852293]
+stream = ExtResource("3_4he7k")
+bus = &"SFX"

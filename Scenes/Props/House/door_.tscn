@@ -1,6 +1,9 @@
 [gd_scene format=4 uid="uid://cqw4t3a5pvec4"]
 
 [ext_resource type="Texture2D" uid="uid://cgenqimofewuu" path="res://Assets/Models/BlenderFiles/psx_style_modular_house_Planks012.png" id="1_fhxw1"]
+[ext_resource type="Script" uid="uid://kplip46qww5" path="res://Scenes/Door/Door.gd" id="2_c520b"]
+[ext_resource type="AudioStream" uid="uid://dp7prsqdafla2" path="res://Assets/SFX/soundreality-opening-door-411632.mp3" id="3_40ld2"]
+[ext_resource type="AudioStream" uid="uid://do2j45ymuyxdd" path="res://Assets/SFX/dragon-studio-door-close-652988.mp3" id="4_4xdmd"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ngydb"]
 resource_name = "Wooden"
@@ -79,7 +82,16 @@ data = PackedVector3Array(-0.025, 0.2, 0.7, -0.025, 0.1, 0.1, -0.025000095, 0.2,
 [node name="door " type="MeshInstance3D" unique_id=1802664535]
 mesh = SubResource("ArrayMesh_ks75q")
 
-[node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=430572615]
+[node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=430572615 groups=["Interaction", "Usable"]]
+script = ExtResource("2_c520b")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" unique_id=1022011893]
 shape = SubResource("ConcavePolygonShape3D_ahvl0")
+
+[node name="Open" type="AudioStreamPlayer3D" parent="StaticBody3D" unique_id=1280921112]
+stream = ExtResource("3_40ld2")
+bus = &"SFX"
+
+[node name="Close" type="AudioStreamPlayer3D" parent="StaticBody3D" unique_id=1014236847]
+stream = ExtResource("4_4xdmd")
+bus = &"SFX"

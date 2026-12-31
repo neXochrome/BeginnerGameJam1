@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://ejie4d2hxsg5"]
+
+[ext_resource type="Script" uid="uid://d1b35nb4iauyk" path="res://Scenes/Props/Box.gd" id="1_0qoj8"]
+[ext_resource type="AudioStream" uid="uid://b1vh5yraq1wud" path="res://Assets/SFX/Item Pick up (Counter Strike Source) - Sound Effect for editing.mp3" id="2_oxgs3"]
+
+[node name="Trash" type="CSGBox3D" unique_id=410157373 groups=["Interaction", "Usable"]]
+use_collision = true
+script = ExtResource("1_0qoj8")
+
+[node name="Audio" type="AudioStreamPlayer3D" parent="." unique_id=11008842]
+stream = ExtResource("2_oxgs3")
+max_db = 1.0

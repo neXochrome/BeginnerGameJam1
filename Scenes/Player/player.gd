@@ -64,99 +64,47 @@ func _unhandled_input(event: InputEvent) -> void:
 
 
 func _physics_process(delta: float) -> void:
-	if GameManager.player_locked or GameManager.dialogue.is_active():
-		return
-		
+	var locked: bool = GameManager.player_locked or GameManager.dialogue.is_active()
+
 	if is_on_floor():
 		_last_frame_was_on_floor = Engine.get_physics_frames()
-	
-	# Gravity
-	if not is_on_floor():
+	else:
 		velocity += get_gravity() * delta
-	
-	# Input
-	input_direction = Input.get_vector(
-		"Left",
-		"Right",
-		"Forward",
-		"Back"
-	)
-	
-	# Movement Direction
-	direction = (
-		head.transform.basis *
-		Vector3(input_direction.x, 0, input_direction.y)
-	).normalized()
-	
-	# Update Movement State FIRST
+
+	input_direction = Vector2.ZERO
+	if not locked:
+		input_direction = Input.get_vector("Left", "Right", "Forward", "Back")
+	direction = (head.transform.basis * Vector3(input_direction.x, 0, input_direction.y)).normalized()
+
 	StateHandler()
-	
-	# Set Movement Speed
 	match state:
 		StateMovement.idle:
 			SPEED = 0.0
-			
 		StateMovement.walk:
 			SPEED = WALK_SPEED
-			
 		StateMovement.run:
 			SPEED = SPRINT_SPEED
-			
 		StateMovement.air:
 			SPEED = AIR_SPEED
 
-	if not GameManager.player_locked and not GameManager.dialogue.is_active():
-		input_direction = Input.get_vector("Left", "Right", "Forward", "Back")
-		
-	direction = (head.transform.basis * Vector3(input_direction.x, 0, input_direction.y)).normalized()
-	if is_on_floor():
-		if direction:
-			velocity.x = direction.x * SPEED
-			velocity.z = direction.z * SPEED
-		else:
-			velocity.x = lerp(
-				velocity.x,
-				0.0,
-				delta * 7.0
-			)
-			
-			velocity.z = lerp(
-				velocity.z,
-				0.0,
-				delta * 7.0
-			)
+	if not is_on_floor():
+		velocity.x = lerp(velocity.x, direction.x * SPEED, delta * 3.0)
+		velocity.z = lerp(velocity.z, direction.z * SPEED, delta * 3.0)
+	elif direction:
+		velocity.x = direction.x * SPEED
+		velocity.z = direction.z * SPEED
 	else:
-		velocity.x = lerp(
-			velocity.x,
-			direction.x * SPEED,
-			delta * 3.0
-		)
-		
-		velocity.z = lerp(
-			velocity.z,
-			direction.z * SPEED,
-			delta * 3.0
-		)
-	
-	# Dynamic FOV
-	var ground_velocity = Vector2(
-		velocity.x,
-		velocity.z
-	).length()
-	
-	var fov_clamp = clamp(
-		ground_velocity - WALK_SPEED,
-		0.0,
-		SPRINT_SPEED - WALK_SPEED
-	)
-	
-	var target_FOV = FOV + FOV_CHANGE * fov_clamp
-	
-	timeBob += delta * velocity.length() * float(is_on_floor())
-	camera.transform.origin = _headbob(timeBob)
-	
+		velocity.x = lerp(velocity.x, 0.0, delta * 7.0)
+		velocity.z = lerp(velocity.z, 0.0, delta * 7.0)
+
+	var ground_speed := Vector2(velocity.x, velocity.z).length()
+	var bonus: float = clamp(ground_speed - WALK_SPEED, 0.0, SPRINT_SPEED - WALK_SPEED)
+	camera.fov = lerp(camera.fov, FOV + FOV_CHANGE * bonus, delta * 8.0)
+
+	timeBob += delta * ground_speed * float(is_on_floor())
+	camera.position = camera_base_position + _headbob(timeBob)
+
 	if not _snap_up_stairs_check(delta):
-		StateHandler()
 		move_and_slide()
 		_snap_down_to_stairs_check()
 	

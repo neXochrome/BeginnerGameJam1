@@ -25,6 +25,8 @@ mesh = SubResource("BoxMesh_h7sat")
 
 [node name="Open" type="AudioStreamPlayer3D" parent="Door" unique_id=1400854910]
 stream = ExtResource("2_kn2jx")
+bus = &"SFX"
 
 [node name="Close" type="AudioStreamPlayer3D" parent="Door" unique_id=520059658]
 stream = ExtResource("3_kl73d")
+bus = &"SFX"

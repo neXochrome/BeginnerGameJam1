@@ -2,14 +2,32 @@
 
 [ext_resource type="Script" uid="uid://dk4yonipvfl4p" path="res://Scenes/GameManager/game_manager.gd" id="1_ihm82"]
 [ext_resource type="Script" uid="uid://c6at473s8aoc2" path="res://Scenes/GameManager/dialogue.gd" id="1_mtm67"]
+[ext_resource type="Script" uid="uid://dcvom7qillyr0" path="res://Scenes/GameManager/paper.gd" id="2_6frkd"]
 [ext_resource type="Script" uid="uid://bflxoujbc8s0r" path="res://Scenes/GameManager/Cursor.gd" id="2_40gt6"]
+[ext_resource type="Texture2D" uid="uid://bqxaqo3i8fdiq" path="res://Assets/Santa.png" id="2_j51kq"]
 [ext_resource type="Texture2D" uid="uid://bhcq25ds0w6uw" path="res://Assets/Cursor_pack/PNG/Basic/Double/progress_full.png" id="2_tvo5b"]
 [ext_resource type="Texture2D" uid="uid://dq7kv8chsky6p" path="res://Assets/Cursor_pack/PNG/Basic/Double/progress_empty.png" id="2_w4wm0"]
+[ext_resource type="FontFile" uid="uid://bcnvay0h75k36" path="res://Assets/XTypewriter_Font_0_96/TrueType (.ttf)/XTypewriter-Regular.ttf" id="6_268yw"]
 [ext_resource type="AudioStream" uid="uid://ckfdjwcom25kp" path="res://Assets/SFX/dragon-studio-single-key-press-393908.mp3" id="6_b4vse"]
 [ext_resource type="Script" uid="uid://ddvvvcp0ii24k" path="res://Scenes/GameManager/task.gd" id="6_c15nt"]
 
 [node name="GameManager" type="Node" unique_id=1130730342]
 script = ExtResource("1_ihm82")
+
+[node name="Paper" type="Control" parent="." unique_id=205250144]
+layout_mode = 3
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+script = ExtResource("2_6frkd")
+
+[node name="Image" type="Sprite2D" parent="Paper" unique_id=1232900844]
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("2_j51kq")
 
 [node name="Crosshair" type="Control" parent="." unique_id=746074653]
 layout_mode = 3
@@ -18,25 +36,37 @@ anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
-offset_left = -20.0
-offset_top = -20.0
-offset_right = 20.0
-offset_bottom = 20.0
+offset_left = -9.0
+offset_top = -24.0
+offset_right = 31.0
+offset_bottom = 16.0
 grow_horizontal = 2
 grow_vertical = 2
+scale = Vector2(0.5, 0.5)
 size_flags_horizontal = 4
 mouse_filter = 2
 script = ExtResource("2_40gt6")
 
 [node name="CursorEmpty" type="Sprite2D" parent="Crosshair" unique_id=1510841286]
 position = Vector2(20, 20)
-scale = Vector2(0.5, 0.5)
 texture = ExtResource("2_w4wm0")
 
 [node name="CursorFull" type="Sprite2D" parent="Crosshair" unique_id=579637436]
 position = Vector2(20, 20)
-scale = Vector2(0.5, 0.5)
 texture = ExtResource("2_tvo5b")
+
+[node name="Label" type="Label" parent="Crosshair" unique_id=1352771358]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 1.1
+anchor_top = -0.5
+anchor_right = 2.0500002
+anchor_bottom = 1.35
+theme_override_fonts/font = ExtResource("6_268yw")
+theme_override_font_sizes/font_size = 32
+text = "E"
+horizontal_alignment = 1
+vertical_alignment = 1
 
 [node name="DialogueManager" type="Control" parent="." unique_id=527217311]
 layout_mode = 3
@@ -60,6 +90,8 @@ offset_top = -11.5
 offset_bottom = 11.5
 grow_horizontal = 2
 grow_vertical = 2
+theme_override_fonts/font = ExtResource("6_268yw")
+theme_override_font_sizes/font_size = 24
 text = "You : Hello my friend, how you doing"
 horizontal_alignment = 1
 vertical_alignment = 1
@@ -84,19 +116,36 @@ script = ExtResource("6_c15nt")
 
 [node name="objective" type="RichTextLabel" parent="TaskManager" unique_id=1356355907]
 layout_mode = 1
-anchors_preset = 14
+anchors_preset = -1
 anchor_top = 0.5
-anchor_right = 1.0
-anchor_bottom = 0.5
+anchor_right = 0.9990001
+anchor_bottom = 1.0
 offset_left = 1.000061
 offset_top = -11.0
-offset_right = -1.0
-offset_bottom = 12.000008
+offset_right = 0.15185547
+offset_bottom = 2.0
 grow_horizontal = 2
 grow_vertical = 2
+theme_override_fonts/normal_font = ExtResource("6_268yw")
+theme_override_font_sizes/normal_font_size = 24
 text = "This a task"
 horizontal_alignment = 1
 vertical_alignment = 1
 
 [node name="Timer" type="Timer" parent="TaskManager" unique_id=738785104]
 one_shot = true
+
+[node name="Progress" type="ProgressBar" parent="." unique_id=730915427]
+anchors_preset = -1
+anchor_left = 0.44400004
+anchor_top = 0.52000004
+anchor_right = 0.555
+anchor_bottom = 0.537
+offset_left = -0.4880371
+offset_top = 0.039978027
+offset_right = -0.35998535
+offset_bottom = 5.023987
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme_override_font_sizes/font_size = 1
