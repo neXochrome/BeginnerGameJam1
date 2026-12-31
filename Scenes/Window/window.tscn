@@ -43,7 +43,9 @@ shape = SubResource("BoxShape3D_80cb6")
 [node name="Open" type="AudioStreamPlayer3D" parent="." unique_id=996042874]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.5)
 stream = ExtResource("3_v8n6k")
+bus = &"SFX"
 
 [node name="Close" type="AudioStreamPlayer3D" parent="." unique_id=1583759576]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.5)
 stream = ExtResource("4_euasr")
+bus = &"SFX"

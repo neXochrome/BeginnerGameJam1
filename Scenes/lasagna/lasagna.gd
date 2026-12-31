@@ -28,6 +28,7 @@ func Interact():
 	GameManager.player_locked = true
 	GameManager.task_manager.objective.text = "Eat the food on the table (1/1)"
 	timer.start()
+	GameManager.fill_bar(timer.wait_time)
 	
 func _on_tasks_finished():
 	step += 1

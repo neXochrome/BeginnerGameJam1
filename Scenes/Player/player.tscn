@@ -6,12 +6,13 @@
 [sub_resource type="CapsuleMesh" id="CapsuleMesh_6e1qy"]
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_m45ma"]
+radius = 0.38427734
 
 [node name="Player" type="CharacterBody3D" unique_id=1027590084]
 script = ExtResource("1_uvnfx")
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1942913913]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
+transform = Transform3D(0.75, 0, 0, 0, 0.75, 0, 0, 0, 0.75, 0, 0.75, 0)
 mesh = SubResource("CapsuleMesh_6e1qy")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=2095995664]
@@ -19,7 +20,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
 shape = SubResource("CapsuleShape3D_m45ma")
 
 [node name="Head" type="Node3D" parent="." unique_id=807298367]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5, -0.15787601)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.75, -0.158)
 
 [node name="Camera3D" type="Camera3D" parent="Head" unique_id=1663214444]
 
@@ -30,9 +31,10 @@ script = ExtResource("2_a3d8c")
 
 [node name="StairsAhead" type="RayCast3D" parent="." unique_id=1844447742]
 unique_name_in_owner = true
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.55, -0.8)
+transform = Transform3D(0.9999998, -0.00043093183, 0.0004039379, 0.000432494, 0.9999924, -0.0038781133, -0.00040226485, 0.003878287, 0.99999243, 0, 0.555, -0.75)
 target_position = Vector3(0, -0.55, 0)
 
 [node name="StairsBelow" type="RayCast3D" parent="." unique_id=202969067]
 unique_name_in_owner = true
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.45, 0)
 target_position = Vector3(0, -0.75, 0)
