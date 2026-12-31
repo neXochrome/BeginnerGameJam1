@@ -11,6 +11,7 @@ extends StaticBody3D
 ]
 
 var step := 0
+var answered
 
 # Functions
 func _ready() -> void:
@@ -26,13 +27,17 @@ func NotAim():
 	GameManager.crosshair.NotDisplay()
 
 func Interact():
-	if not GameManager.task_manager.is_in_progress("phone"):
+	if answered or not GameManager.task_manager.is_in_progress("phone"):
 		return
+	answered = true      
 	ringing.stop()
 	pickup.play()
 	NotAim()
-	GameManager.task_manager.to_do("phone")
 	GameManager.dialogue.StartDialogue(sentences)
+	GameManager.task_manager.objective.text = "Answer the phone (1/1)"
+
+	await GameManager.dialogue.ended
+	GameManager.task_manager.to_do("phone")
 	
 func _on_tasks_finished():
 	step += 1

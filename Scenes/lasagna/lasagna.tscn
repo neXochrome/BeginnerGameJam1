@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://dy4h02w80tonm"]
+
+[ext_resource type="Script" uid="uid://bqwa83sai6yrb" path="res://Scenes/lasagna/lasagna.gd" id="1_4chxh"]
+
+[node name="Lasagna" type="CSGBox3D" unique_id=1540513646 groups=["Interaction", "Pickable", "Usable"]]
+use_collision = true
+size = Vector3(0.75, 0.154, 0.75)
+script = ExtResource("1_4chxh")
+
+[node name="Timer" type="Timer" parent="." unique_id=1840901473]
+wait_time = 5.0
+one_shot = true
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

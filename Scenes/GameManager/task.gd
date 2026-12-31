@@ -7,7 +7,8 @@ signal finished
 
 var tasks = [
 	{"action": "door", "text": "Open the door", "total": 1},
-	{"action": "trash", "text": "Clean the room", "total": 8},
+	{"action": "Clean", "text": "Clean the room", "total": 8},
+	{"action": "trash", "text": "Take out the trash", "total": 1},
 ]
 var index = 0
 var counter = 0
