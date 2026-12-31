@@ -1,0 +1,30 @@
+[gd_scene format=3 uid="uid://bnnp2ahf4rb8m"]
+
+[ext_resource type="PackedScene" uid="uid://ba40uegqai6h1" path="res://Scenes/Props/House/Supports/window_right.tscn" id="1_w75mt"]
+[ext_resource type="PackedScene" uid="uid://dbhtk2a04o6en" path="res://Scenes/Props/House/Supports/window_left.tscn" id="2_afxux"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_w75mt"]
+size = Vector3(0.12992848, 1.1919229, 0.43999997)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_afxux"]
+size = Vector3(0.12992848, 1.1919229, 0.43999997)
+
+[node name="Window" type="Node3D" unique_id=408319454]
+
+[node name="WindowR" parent="." unique_id=1175755175 instance=ExtResource("1_w75mt")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.41)
+
+[node name="StaticBody3D" type="StaticBody3D" parent="WindowR" unique_id=1362415189]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.023410268, 0.5912499, -0.19000001)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="WindowR/StaticBody3D" unique_id=1555338362]
+shape = SubResource("BoxShape3D_w75mt")
+
+[node name="WindowL" parent="." unique_id=1204068341 instance=ExtResource("2_afxux")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.41)
+
+[node name="StaticBody3D" type="StaticBody3D" parent="WindowL" unique_id=1768962913]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.023410268, 0.5912499, 0.1899999)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="WindowL/StaticBody3D" unique_id=87808146]
+shape = SubResource("BoxShape3D_afxux")

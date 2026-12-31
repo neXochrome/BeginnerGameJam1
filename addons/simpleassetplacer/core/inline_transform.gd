@@ -53,6 +53,8 @@ const ROTATE_REPEAT_MS := 100.0
 const FINE_MULTIPLIER := 0.1
 const LARGE_MULTIPLIER := 5.0
 const FLOOR_CAST_RANGE := 10000.0
+const ROTATION_STEP_DEGREES := 90.0
+
 
 ## Injected by plugin.gd (EditorPlugin.get_undo_redo)
 var undo_redo: EditorUndoRedoManager
@@ -1013,26 +1015,27 @@ func _apply_rotation(nodes: Array) -> bool:
 	var x_stepped := _stepped_pressed("rotate_x")
 	var y_stepped := _stepped_pressed("rotate_y")
 	var z_stepped := _stepped_pressed("rotate_z")
+
 	if not (x_stepped or y_stepped or z_stepped):
 		return false
 
-	var step: float = TransformKeybinds.get_number("rotation_step_degrees")
-	if TransformKeybinds.is_fine_modifier_held():
-		step *= FINE_MULTIPLIER
-	elif TransformKeybinds.is_large_modifier_held():
-		step *= LARGE_MULTIPLIER
+	var step := ROTATION_STEP_DEGREES
+
 	if TransformKeybinds.is_reverse_modifier_held():
 		step = -step
 
 	if x_stepped:
 		for node in nodes:
 			_rotate_node(node, "x", step)
+
 	if y_stepped:
 		for node in nodes:
 			_rotate_node(node, "y", step)
+
 	if z_stepped:
 		for node in nodes:
 			_rotate_node(node, "z", step)
+
 	return true
 
 
@@ -1265,23 +1268,24 @@ func _accumulate_drag_rotation() -> bool:
 	var x_stepped := _stepped_pressed("rotate_x")
 	var y_stepped := _stepped_pressed("rotate_y")
 	var z_stepped := _stepped_pressed("rotate_z")
+
 	if not (x_stepped or y_stepped or z_stepped):
 		return false
 
-	var step: float = TransformKeybinds.get_number("rotation_step_degrees")
-	if TransformKeybinds.is_fine_modifier_held():
-		step *= FINE_MULTIPLIER
-	elif TransformKeybinds.is_large_modifier_held():
-		step *= LARGE_MULTIPLIER
+	var step := ROTATION_STEP_DEGREES
+
 	if TransformKeybinds.is_reverse_modifier_held():
 		step = -step
 
 	if x_stepped:
 		_drag_basis = Basis(Vector3.RIGHT, deg_to_rad(step)) * _drag_basis
+
 	if y_stepped:
 		_drag_basis = Basis(Vector3.UP, deg_to_rad(step)) * _drag_basis
+
 	if z_stepped:
 		_drag_basis = Basis(Vector3.BACK, deg_to_rad(step)) * _drag_basis
+
 	return true
 
 
