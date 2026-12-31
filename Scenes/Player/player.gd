@@ -11,6 +11,9 @@ var input_direction := Vector2.ZERO
 
 var SENSITIVITY = 0.002
 
+# Toggles
+var mouse_captured := true
+
 # FOV
 var FOV = 75.0
 var FOV_CHANGE = 5.0
@@ -46,13 +49,34 @@ func _ready() -> void:
 
 
 func _unhandled_input(event: InputEvent) -> void:
+
+	# Toggle mouse capture with ESC
+	if event.is_action_pressed("ui_cancel"):
+		mouse_captured = !mouse_captured
+
+		if mouse_captured:
+			Input.mouse_mode = Input.MOUSE_MODE_CAPTURED
+		else:
+			Input.mouse_mode = Input.MOUSE_MODE_VISIBLE
+
+		return
+
+	# Capture mouse again when clicking
+	if event is InputEventMouseButton:
+		if event.pressed and not mouse_captured:
+			mouse_captured = true
+			Input.mouse_mode = Input.MOUSE_MODE_CAPTURED
+			return
+
+	# Mouse Look
 	if GameManager.dialogue.is_active():
 		return
-	
-	if event is InputEventMouseMotion:
+
+	if event is InputEventMouseMotion and mouse_captured:
 		head.rotate_y(-event.relative.x * SENSITIVITY)
-		
+
 		camera.rotate_x(-event.relative.y * SENSITIVITY)
+
 		camera.rotation.x = clamp(
 			camera.rotation.x,
 			deg_to_rad(-40),
@@ -61,7 +85,7 @@ func _unhandled_input(event: InputEvent) -> void:
 
 
 func _physics_process(delta: float) -> void:
-	if GameManager.dialogue.is_active():
+	if GameManager.dialogue.is_active() or not mouse_captured:
 		return
 	
 	# Gravity
