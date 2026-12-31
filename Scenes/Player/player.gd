@@ -51,11 +51,12 @@ func _ready() -> void:
 func _unhandled_input(event: InputEvent) -> void:
 	if GameManager.player_locked or GameManager.dialogue.is_active():
 		return
-	
-	if event is InputEventMouseMotion:
+
+	if event is InputEventMouseMotion and mouse_captured:
 		head.rotate_y(-event.relative.x * SENSITIVITY)
-		
+
 		camera.rotate_x(-event.relative.y * SENSITIVITY)
+
 		camera.rotation.x = clamp(
 			camera.rotation.x,
 			deg_to_rad(-40),

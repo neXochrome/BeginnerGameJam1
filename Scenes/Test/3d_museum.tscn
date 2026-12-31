@@ -10,6 +10,7 @@
 [ext_resource type="PackedScene" uid="uid://c5tkdg4sqloys" path="res://Scenes/Props/Road/straight_road.tscn" id="9_e1afc"]
 [ext_resource type="PackedScene" uid="uid://dg48whe6qoo3k" path="res://Scenes/Props/Road/three_way_road.tscn" id="10_bu1hn"]
 [ext_resource type="PackedScene" uid="uid://c4ywh8hb1d56k" path="res://Scenes/Props/Nature/tree.tscn" id="10_wax2m"]
+[ext_resource type="PackedScene" uid="uid://deiniehfdois0" path="res://Assets/Models/BlenderFiles/quarter_roof.glb" id="11_wax2m"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_e5gwl"]
 
@@ -84,5 +85,8 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.899362, -1.9073486e-06, 10.
 
 [node name="ThreeWayRoad" parent="." unique_id=653669797 instance=ExtResource("10_bu1hn")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.749941, 0, 13.052771)
+
+[node name="quarter_roof" parent="." unique_id=1653609926 instance=ExtResource("11_wax2m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.1, 0, -9.400001)
 
 [editable path="Player"]

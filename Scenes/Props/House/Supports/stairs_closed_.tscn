@@ -1,19 +1,19 @@
 [gd_scene format=4 uid="uid://ryqrxus8p3rh"]
 
-[ext_resource type="Texture2D" uid="uid://mijfussyjbvs" path="res://Assets/Models/BlenderFiles/psx_style_modular_house_PaintedPlaster018.png" id="1_bulak"]
-[ext_resource type="Texture2D" uid="uid://b7xmxenpinjcf" path="res://Assets/Models/BlenderFiles/psx_style_modular_house_WoodSiding009.png" id="2_bo65n"]
+[ext_resource type="Texture2D" uid="uid://mijfussyjbvs" path="res://Assets/Models/BlenderFiles/psx_style_modular_house_PaintedPlaster018.png" id="1_6umqf"]
+[ext_resource type="Texture2D" uid="uid://b7xmxenpinjcf" path="res://Assets/Models/BlenderFiles/psx_style_modular_house_WoodSiding009.png" id="2_21a7c"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_kgaxc"]
 resource_name = "GreenPlaster"
 cull_mode = 2
-albedo_texture = ExtResource("1_bulak")
+albedo_texture = ExtResource("1_6umqf")
 texture_filter = 2
 metadata/_gltf_primary_texture_coord = 0
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_o263b"]
 resource_name = "WoodenFloor"
 cull_mode = 2
-albedo_texture = ExtResource("2_bo65n")
+albedo_texture = ExtResource("2_21a7c")
 roughness = 0.6636363
 texture_filter = 2
 metadata/_gltf_primary_texture_coord = 0

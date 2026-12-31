@@ -1,0 +1,54 @@
+[gd_scene format=4 uid="uid://dqsd5wew3twtm"]
+
+[ext_resource type="Texture2D" uid="uid://xx7ocd0stk8s" path="res://Assets/Models/BlenderFiles/border_full_PaintedPlaster012.png" id="1_3ojv7"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_n7lmo"]
+resource_name = "DirtyBorder"
+cull_mode = 2
+albedo_texture = ExtResource("1_3ojv7")
+roughness = 0.5
+texture_filter = 2
+metadata/_gltf_primary_texture_coord = 0
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_e4tpl"]
+_surfaces = [{
+"aabb": AABB(-0.25, 0, -1, 0.20000005, 0.3, 2),
+"format": 34896613377,
+"index_count": 60,
+"index_data": PackedByteArray("AAABAAIAAAADAAEAAgABAAQABQABAAMABQADAAAABQAGAAEABAABAAYABAAGAAUABAAFAAcABQAAAAcAAgAEAAgACQAEAAcACQAIAAQACQAHAAAAAgAIAAoACQAKAAgAAAACAAoACQALAAoAAAAKAAsAAAALAAkA"),
+"name": "DirtyBorder",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 12,
+"vertex_data": PackedByteArray("/3+pqgAAAAAAAKmq//8AAP9/qar//wAAeACpqiEAAAD///////8AAHgA//8hAAAAAAD/////AAD/////AAAAAP//AAD//wAA//8AAAAAAAD/fwAA//8AAP9/AAAAAAAA")
+}]
+blend_shape_mode = 0
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_vk8cd"]
+resource_name = "border_full_border_001"
+_surfaces = [{
+"aabb": AABB(-0.25, 0, -1, 0.20000005, 0.3, 2),
+"attribute_data": PackedByteArray("rciuLNPB//+tyP//2sHKLIbPqJKGz/ZyrciGfa3IqJLawfZy2sGGfYbP///awcoshs+uLNPB/////4Z9BHeokv//qJIEd4Z9//+okgR39nL///ZyBHeokq3Ihn2Gz6iSrciokobP9nLTwYZ908H2cobPriytyP//hs///63Irizs//ZyBHeGfez/hn0Ed/Zy"),
+"format": 34896613399,
+"index_count": 60,
+"index_data": PackedByteArray("AAABAAIAAAADAAEABAAFAAYABgAHAAQACAAGAAUACAAJAAYACgALAAwACgANAAsADgAPABAADgARAA8AEgATABQAEgAVABMAFgAXABgAFgAZABcAFgAaABkAGQAaABsAHAAdAB4AHAAfAB0AIAAhACIAIAAjACEA"),
+"material": SubResource("StandardMaterial3D_n7lmo"),
+"name": "DirtyBorder",
+"primitive": 3,
+"uv_scale": Vector4(2.5948548, 1.6820467, 0, 0),
+"vertex_count": 36,
+"vertex_data": PackedByteArray("/3+pqgAA/z8AAKmq////P/9/qar///8/eACpqiEA/z///wAAAAAAAP////8AAAAA/3+pqgAAAAD/fwAAAAAAAHgA//8hABgAeACpqiEAAwD/////////v3gA//8hAP+//////wAA/78AAP//////v/9/qaoAAAAA/38AAP//AAD/fwAAAAAAAP9/qar//wAA//8AAAAA/7//////////v/////8AAP+///8AAP///7//f6mq//8AgP//AAD//wCA/38AAP//AID///////8AgAAAqar//wCAAAD/////AID//wAAAAD/P/9/AAD///8///8AAP///z//fwAAAAD/P3gA//8hAKwCAACpqv//AAB4AKmqIQCsAgAA/////wAAAAD/fwAA/38AAP9/AAD/f/7//3/+//9//v//f////3+z+v1/uvr/f/7//3/+//9//v//f////3//P/9//z//f/8//3//P/9//38AAP9/AAD/fwAA/38AAP9/////f////3////9/////f////3///wAA/38AAP9/AAD/fwAA/395QRh9///9vxX9pD7///2/")
+}]
+blend_shape_mode = 0
+shadow_mesh = SubResource("ArrayMesh_e4tpl")
+
+[sub_resource type="ConcavePolygonShape3D" id="ConcavePolygonShape3D_w0nxa"]
+data = PackedVector3Array(-0.14999998, 0.2, -1, -0.25, 0.2, 1, -0.14999998, 0.2, 1, -0.14999998, 0.2, -1, -0.24963236, 0.2, -0.9989729, -0.25, 0.2, 1, -0.049999952, 0, -1, -0.049999952, 0.3, -1, -0.14999998, 0.2, -1, -0.14999998, 0.2, -1, -0.14999998, 0, -1, -0.049999952, 0, -1, -0.049999952, 0.3, 1, -0.24963236, 0.3, -0.9989729, -0.049999952, 0.3, -1, -0.049999952, 0.3, 1, -0.25, 0.3, 1, -0.24963236, 0.3, -0.9989729, -0.14999998, 0.2, -1, -0.14999998, 0, 1, -0.14999998, 0, -1, -0.14999998, 0.2, -1, -0.14999998, 0.2, 1, -0.14999998, 0, 1, -0.049999952, 0, -1, -0.049999952, 0.3, 1, -0.049999952, 0.3, -1, -0.049999952, 0, -1, -0.049999952, 0, 1, -0.049999952, 0.3, 1, -0.14999998, 0.2, 1, -0.049999952, 0, 1, -0.14999998, 0, 1, -0.049999952, 0.3, 1, -0.25, 0.2, 1, -0.25, 0.3, 1, -0.14999998, 0.2, 1, -0.049999952, 0.3, 1, -0.049999952, 0, 1, -0.14999998, 0.2, 1, -0.25, 0.2, 1, -0.049999952, 0.3, 1, -0.049999952, 0, -1, -0.14999998, 0, 1, -0.049999952, 0, 1, -0.049999952, 0, -1, -0.14999998, 0, -1, -0.14999998, 0, 1, -0.24963236, 0.3, -0.9989729, -0.25, 0.2, 1, -0.24963236, 0.2, -0.9989729, -0.24963236, 0.3, -0.9989729, -0.25, 0.3, 1, -0.25, 0.2, 1, -0.24963236, 0.3, -0.9989729, -0.14999998, 0.2, -1, -0.049999952, 0.3, -1, -0.24963236, 0.3, -0.9989729, -0.24963236, 0.2, -0.9989729, -0.14999998, 0.2, -1)
+
+[node name="BorderFull" type="MeshInstance3D" unique_id=1017654435]
+mesh = SubResource("ArrayMesh_vk8cd")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=1214660239]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" unique_id=1047049645]
+shape = SubResource("ConcavePolygonShape3D_w0nxa")
