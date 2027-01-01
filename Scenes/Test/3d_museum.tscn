@@ -55,6 +55,7 @@
 [ext_resource type="PackedScene" uid="uid://cnwd4m51n3ysa" path="res://Assets/Models/Downloaded/psx_trash_can.glb" id="53_lmnlc"]
 [ext_resource type="PackedScene" uid="uid://de8afuvecjc0h" path="res://Assets/Models/Downloaded/trash-bag.glb" id="54_md0hh"]
 [ext_resource type="PackedScene" uid="uid://bh3jitvu4bi5v" path="res://Assets/Models/Downloaded/ps1ps2_kitchen_props_assets_free.glb" id="55_82b5y"]
+[ext_resource type="PackedScene" uid="uid://bcsgs28j5qrla" path="res://Scenes/Props/Items/KitchenProps/kitchen_furniture.tscn" id="56_31d4b"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_e5gwl"]
 
@@ -275,5 +276,8 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 25, 0, -22)
 
 [node name="Sketchfab_Scene3" parent="." unique_id=1573245013 instance=ExtResource("55_82b5y")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -25, 0, -40)
+
+[node name="Kitchen Furniture" parent="." unique_id=362224497 instance=ExtResource("56_31d4b")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -24, 0, -21)
 
 [editable path="Player"]

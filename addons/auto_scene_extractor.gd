@@ -2,10 +2,10 @@
 extends EditorScript
 
 # GLB LOCATION
-const SOURCE_SCENE = "res://Assets/Models/BlenderFiles/psx_additions.glb"
+const SOURCE_SCENE = "res://Scenes/Props/Items/KitchenProps/sketchfab_model.tscn"
 
 # WHERE EXTRACTED SCENES WILL BE SAVED
-const OUTPUT_DIR = "res://Scenes/Props/House/"
+const OUTPUT_DIR = "res://Scenes/Props/Items/KitchenProps/"
 
 
 

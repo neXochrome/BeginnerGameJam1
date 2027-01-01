@@ -1,7 +1,6 @@
 [gd_scene format=3 uid="uid://yoyuhgr6dsp1"]
 
 [ext_resource type="Texture2D" uid="uid://cbsfrdho1po2l" path="res://Assets/Textures/PrototypeTextures/Dark/texture_07.png" id="1_nmunk"]
-[ext_resource type="PackedScene" uid="uid://dy6trs8aby1rb" path="res://Scenes/Props/CustomHouses/house_1.tscn" id="2_1hu8h"]
 [ext_resource type="PackedScene" uid="uid://dg48whe6qoo3k" path="res://Scenes/Props/Road/three_way_road.tscn" id="2_dahi5"]
 [ext_resource type="PackedScene" uid="uid://d38locbocja67" path="res://Scenes/Player/player.tscn" id="2_nmunk"]
 [ext_resource type="PackedScene" uid="uid://c5tkdg4sqloys" path="res://Scenes/Props/Road/straight_road.tscn" id="3_ip5ju"]
@@ -10,6 +9,7 @@
 [ext_resource type="PackedScene" uid="uid://djfivfvh72af4" path="res://Scenes/Props/Road/side_walk_bent.tscn" id="5_d5b16"]
 [ext_resource type="Shader" uid="uid://bcv6o7mxxa2hk" path="res://Scenes/Props/Nature/proc_grass_texture.gdshader" id="6_vudmy"]
 [ext_resource type="Texture2D" uid="uid://c38o1ouq8pby4" path="res://Assets/Textures/grass 17 - 128x128.png" id="7_y36h8"]
+[ext_resource type="PackedScene" uid="uid://dy6trs8aby1rb" path="res://Scenes/Props/CustomHouses/house_1.tscn" id="8_1hu8h"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_ywtrf"]
 sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
@@ -90,9 +90,6 @@ shape = SubResource("BoxShape3D_d5b16")
 [node name="Environment" type="Node3D" parent="World" unique_id=528305152]
 
 [node name="Houses" type="Node3D" parent="World/Environment" unique_id=424605843]
-
-[node name="House1" parent="World/Environment/Houses" unique_id=1480751857 instance=ExtResource("2_1hu8h")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 25, 0, 66)
 
 [node name="Roads" type="Node3D" parent="World/Environment" unique_id=1624193485]
 
@@ -524,7 +521,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 0.28039736, -85)
 mesh = SubResource("PlaneMesh_y36h8")
 
 [node name="Player" parent="." unique_id=1027590084 instance=ExtResource("2_nmunk")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20.449846, 0.31377697, 68)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 38.449844, 0.31377697, 104)
 
 [node name="3DCursor" parent="." unique_id=1716888360 instance=ExtResource("3_ywtrf")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0, -6)
@@ -536,3 +533,6 @@ metadata/show_title_label = true
 metadata/show_number_label = true
 metadata/scale_affect_labels = true
 metadata/_edit_lock_ = true
+
+[node name="House1" parent="." unique_id=1170550813 instance=ExtResource("8_1hu8h")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 28, 0, 99)

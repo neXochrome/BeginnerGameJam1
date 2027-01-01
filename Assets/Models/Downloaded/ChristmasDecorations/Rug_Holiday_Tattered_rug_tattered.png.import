@@ -2,14 +2,11 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cor7g66utvepx"
+uid="uid://fhmnphrdgvht"
 path.s3tc="res://.godot/imported/Rug_Holiday_Tattered_rug_tattered.png-85ce1d00c4ed5e18287e16953bb32167.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
-}
-generator_parameters={
-"md5": "c2dfb54b5e6146b18159c9126e161256"
 }
 
 [deps]
