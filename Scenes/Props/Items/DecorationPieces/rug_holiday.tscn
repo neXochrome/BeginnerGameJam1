@@ -1,0 +1,5 @@
+[gd_scene format=3 uid="uid://c8si7gdqk2i6b"]
+
+[ext_resource type="PackedScene" uid="uid://d1dbd1fnvpq5c" path="res://Assets/Models/Downloaded/ChristmasDecorations/Rug_Holiday_Tattered.glb" id="1_k3lft"]
+
+[node name="Rug_Holiday" unique_id=111649669 instance=ExtResource("1_k3lft")]

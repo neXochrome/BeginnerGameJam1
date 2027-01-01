@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://uvhspp3qorg1"]
+
+[ext_resource type="PackedScene" uid="uid://dsgq1ryiwqnnu" path="res://Assets/Models/Downloaded/ChristmasDecorations/Armchair_Plaid_Sagging.glb" id="1_kgceh"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_kgceh"]
+size = Vector3(0.97770864, 0.50719094, 0.93255293)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_1hldq"]
+size = Vector3(0.97770864, 0.50719094, 0.18551475)
+
+[node name="Armchair" unique_id=1687187219 instance=ExtResource("1_kgceh")]
+
+[node name="StaticBody3D" type="StaticBody3D" parent="Armchair_Plaid_Sagging/Armchair_Plaid_Sagging_Body" parent_id_path=PackedInt32Array(77052120) index="0" unique_id=1501332598]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.010187656, 0.5346455, 0.021276355)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Armchair_Plaid_Sagging/Armchair_Plaid_Sagging_Body/StaticBody3D" index="0" unique_id=698971627]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.28105003, 0)
+shape = SubResource("BoxShape3D_kgceh")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="Armchair_Plaid_Sagging/Armchair_Plaid_Sagging_Body/StaticBody3D" index="1" unique_id=906221529]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.21894997, -0.3735191)
+shape = SubResource("BoxShape3D_1hldq")

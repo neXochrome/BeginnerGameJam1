@@ -2,14 +2,11 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://blnwayu6io4q8"
+uid="uid://cu0w3mg67m1d5"
 path.s3tc="res://.godot/imported/Nutcracker_Uncanny_Rigged_atlas_nutcracker.png-b7e85f588fc0a3bff078a307131b3068.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
-}
-generator_parameters={
-"md5": "ce9402f6bbc752ba01ef7c4f22b8326b"
 }
 
 [deps]

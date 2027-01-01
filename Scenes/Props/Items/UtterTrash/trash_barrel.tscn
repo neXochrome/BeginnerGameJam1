@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://dx1aihvyxeky3"]
+
+[ext_resource type="PackedScene" uid="uid://dgswyte4cnced" path="res://Assets/Models/Downloaded/barrel.glb" id="1_36bu5"]
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_36bu5"]
+height = 1.0
+radius = 0.4
+
+[node name="TrashBarrel" unique_id=1604968183 instance=ExtResource("1_36bu5")]
+
+[node name="StaticBody3D" type="StaticBody3D" parent="Barrel" parent_id_path=PackedInt32Array(86837576) index="0" unique_id=527967834]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Barrel/StaticBody3D" index="0" unique_id=1970783525]
+shape = SubResource("CylinderShape3D_36bu5")

@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://wj7yl5oangqw"]
+
+[ext_resource type="PackedScene" uid="uid://de8afuvecjc0h" path="res://Assets/Models/Downloaded/trash-bag.glb" id="1_nxg7x"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_venrx"]
+size = Vector3(0.61083984, 1.0852689, 1.1928339)
+
+[node name="trash-bag" unique_id=1320113909 instance=ExtResource("1_nxg7x")]
+
+[node name="StaticBody3D" type="StaticBody3D" parent="Bag" parent_id_path=PackedInt32Array(1325017256) index="0" unique_id=651692252]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.021211743, 0.5426344, 0.056754112)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Bag/StaticBody3D" index="0" unique_id=1063653915]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.011161804, 0, 0)
+shape = SubResource("BoxShape3D_venrx")

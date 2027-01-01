@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://ccvsdo8pn2yyq"]
+
+[ext_resource type="PackedScene" uid="uid://ff2nw4c14tv3" path="res://Assets/Models/Downloaded/cardboard-box.glb" id="1_sl7ct"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_0ulw8"]
+size = Vector3(0.3, 0.20000002, 0.5)
+
+[node name="cardboard-box" unique_id=1883779193 instance=ExtResource("1_sl7ct")]
+
+[node name="StaticBody3D" type="StaticBody3D" parent="Box" parent_id_path=PackedInt32Array(1844274805) index="0" unique_id=1848584842]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.10000001, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Box/StaticBody3D" index="0" unique_id=1094933894]
+shape = SubResource("BoxShape3D_0ulw8")
