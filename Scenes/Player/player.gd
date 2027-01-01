@@ -47,7 +47,6 @@ func _ready() -> void:
 	camera_base_position = camera.position
 	camera.fov = FOV
 
-
 func _unhandled_input(event: InputEvent) -> void:
 	if GameManager.player_locked or GameManager.dialogue.is_active():
 		return
