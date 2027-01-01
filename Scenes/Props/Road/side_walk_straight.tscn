@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://cj1lytxjauk3j"]
 
-[ext_resource type="PackedScene" uid="uid://3us6b2x6fwpu" path="res://Assets/Models/Downloaded/SideWalk_01.glb" id="1_mgt52"]
+[ext_resource type="PackedScene" uid="uid://3us6b2x6fwpu" path="res://Assets/Models/Downloaded/Road/SideWalk_01.glb" id="1_mgt52"]
+
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_mgt52"]
 size = Vector3(10, 0.39999998, 4)

@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://cw66q0bl8fl0b"]
+
+[ext_resource type="PackedScene" uid="uid://f3qdjuur3sp2" path="res://Assets/Models/Downloaded/ChristmasDecorations/Nutcracker_Uncanny_Rigged.glb" id="1_jra4l"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_eawfm"]
+size = Vector3(0.4333801, 1.49, 0.38637033)
+
+[node name="UncannyStatue" unique_id=1692728470 instance=ExtResource("1_jra4l")]
+
+[node name="StaticBody3D" type="StaticBody3D" parent="Nutcracker_Uncanny_Rigged/Nutcracker_Uncanny_Rigged_Body" parent_id_path=PackedInt32Array(821141893) index="0" unique_id=1102081981]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.005764067, 0.745, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Nutcracker_Uncanny_Rigged/Nutcracker_Uncanny_Rigged_Body/StaticBody3D" index="0" unique_id=716615082]
+shape = SubResource("BoxShape3D_eawfm")

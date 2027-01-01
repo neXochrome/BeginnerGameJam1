@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://bdyny4ddojc8p"]
+
+[ext_resource type="PackedScene" uid="uid://dm6uiv5p3rfic" path="res://Assets/Models/Downloaded/HomeFurniture_and_Items/SM_PSXH_Wardrobe.glb" id="1_sq4nv"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_sq4nv"]
+size = Vector3(1.28, 1.98, 0.62)
+
+[node name="Wardrope" unique_id=1062257171 instance=ExtResource("1_sq4nv")]
+
+[node name="StaticBody3D" type="StaticBody3D" parent="SM_PSXH_Wardrobe" parent_id_path=PackedInt32Array(1547477174) index="0" unique_id=1256260063]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.99, 0.02000001)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="SM_PSXH_Wardrobe/StaticBody3D" index="0" unique_id=512228884]
+shape = SubResource("BoxShape3D_sq4nv")

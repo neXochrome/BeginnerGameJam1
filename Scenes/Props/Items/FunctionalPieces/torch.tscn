@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://c3h7iob6jkw8t"]
+
+[ext_resource type="PackedScene" uid="uid://bn1whi6wpexc6" path="res://Assets/Models/Downloaded/HomeFurniture_and_Items/SM_PSXH_Flashlight.glb" id="1_p7jxt"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_p7jxt"]
+radius = 0.03187555
+height = 0.23095345
+
+[node name="Torch" unique_id=1109584963 instance=ExtResource("1_p7jxt")]
+
+[node name="StaticBody3D" type="StaticBody3D" parent="SM_PSXH_Flashlight" parent_id_path=PackedInt32Array(649677075) index="0" unique_id=1130868228]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0.03356223, -0.009476721)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="SM_PSXH_Flashlight/StaticBody3D" index="0" unique_id=2085471162]
+shape = SubResource("CapsuleShape3D_p7jxt")

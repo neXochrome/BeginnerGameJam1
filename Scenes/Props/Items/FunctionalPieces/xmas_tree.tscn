@@ -1,0 +1,5 @@
+[gd_scene format=3 uid="uid://bb1np8kefucvw"]
+
+[ext_resource type="PackedScene" uid="uid://0repjategoiv" path="res://Assets/Models/Downloaded/ChristmasDecorations/Tree_Xmas_Tall_Lit.glb" id="1_nynau"]
+
+[node name="XmasTree" unique_id=372931963 instance=ExtResource("1_nynau")]

@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://dg48whe6qoo3k"]
 
-[ext_resource type="PackedScene" uid="uid://dqeyqopuxmvhb" path="res://Assets/Models/Downloaded/Road_04.glb" id="1_p6uft"]
+[ext_resource type="PackedScene" uid="uid://dqeyqopuxmvhb" path="res://Assets/Models/Downloaded/Road/Road_04.glb" id="1_p6uft"]
+
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_hsrgd"]
 size = Vector3(10.000001, 0.20000002, 10.000001)

@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://yxbpqr8ajl65"]
+
+[ext_resource type="PackedScene" uid="uid://cfrrd54a7kkdw" path="res://Assets/Models/Downloaded/HomeFurniture_and_Items/SM_PSXH_Nightstand_Drawer.glb" id="1_6apbo"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_6apbo"]
+size = Vector3(0.364, 0.15400001, 0.3921254)
+
+[node name="NightStand_Drawer" unique_id=1813197897 instance=ExtResource("1_6apbo")]
+
+[node name="StaticBody3D" type="StaticBody3D" parent="SM_PSXH_Nightstand_Drawer" parent_id_path=PackedInt32Array(152670472) index="0" unique_id=1461629341]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.08100001, -0.1439373)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="SM_PSXH_Nightstand_Drawer/StaticBody3D" index="0" unique_id=725940907]
+shape = SubResource("BoxShape3D_6apbo")

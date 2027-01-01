@@ -1,0 +1,5 @@
+[gd_scene format=3 uid="uid://8lyttbe6t0v5"]
+
+[ext_resource type="PackedScene" uid="uid://m4swccixev24" path="res://Assets/Models/Downloaded/HomeFurniture_and_Items/SM_PSXH_Wardrobe_Door_L.glb" id="1_f8wtt"]
+
+[node name="WardrobeDoorLeft" unique_id=201214124 instance=ExtResource("1_f8wtt")]

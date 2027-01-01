@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://bxdqjtilmlr3p"]
+
+[ext_resource type="PackedScene" uid="uid://yilhc2ol704l" path="res://Assets/Models/Downloaded/HomeFurniture_and_Items/SM_PSXH_Chair.glb" id="1_dluav"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_f3e6c"]
+size = Vector3(0.44, 0.48686525, 0.45636863)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_dluav"]
+size = Vector3(0.44, 0.48686525, 0.08121166)
+
+[node name="Chair" unique_id=643903811 instance=ExtResource("1_dluav")]
+
+[node name="StaticBody3D" type="StaticBody3D" parent="SM_PSXH_Chair" parent_id_path=PackedInt32Array(1450991940) index="0" unique_id=1266384486]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.4797002, -0.013184309)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="SM_PSXH_Chair/StaticBody3D" index="0" unique_id=490936742]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.2368672, 0)
+shape = SubResource("BoxShape3D_f3e6c")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="SM_PSXH_Chair/StaticBody3D" index="1" unique_id=661261225]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.25223577, -0.18757848)
+shape = SubResource("BoxShape3D_dluav")

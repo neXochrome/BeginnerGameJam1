@@ -1,0 +1,5 @@
+[gd_scene format=3 uid="uid://ddfgnoq6f5lxa"]
+
+[ext_resource type="PackedScene" uid="uid://snnh2vop7nch" path="res://Assets/Models/Downloaded/ChristmasDecorations/Candle_Cluster_Melted.glb" id="1_xt1px"]
+
+[node name="Candle_on_Plate" unique_id=743099594 instance=ExtResource("1_xt1px")]

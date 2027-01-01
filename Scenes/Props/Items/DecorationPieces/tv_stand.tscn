@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://bcij54nwvtlv5"]
+
+[ext_resource type="PackedScene" uid="uid://dmakgq1tprd8d" path="res://Assets/Models/Downloaded/HomeFurniture_and_Items/SM_PSXH_TV_Stand.glb" id="1_swpyb"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_swpyb"]
+size = Vector3(0.8, 0.55, 0.5)
+
+[node name="TV_Stand" unique_id=44022147 instance=ExtResource("1_swpyb")]
+
+[node name="StaticBody3D" type="StaticBody3D" parent="SM_PSXH_TV_Stand" parent_id_path=PackedInt32Array(1393804475) index="0" unique_id=1098095462]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.275, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="SM_PSXH_TV_Stand/StaticBody3D" index="0" unique_id=1914670232]
+shape = SubResource("BoxShape3D_swpyb")

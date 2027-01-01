@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://cd6pdpdc8xlig"]
+
+[ext_resource type="PackedScene" uid="uid://ciaudnrcmg5s5" path="res://Assets/Models/Downloaded/ChristmasDecorations/Pine_Snowy_Tall.glb" id="1_6w0ti"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_6w0ti"]
+size = Vector3(2.0578656, 6.5080986, 3.0007677)
+
+[node name="SnowyPine" unique_id=734534920 instance=ExtResource("1_6w0ti")]
+
+[node name="StaticBody3D" type="StaticBody3D" parent="Pine_Snowy_Tall/Pine_Snowy_Tall_Body" parent_id_path=PackedInt32Array(592643800) index="0" unique_id=686352236]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.2540493, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Pine_Snowy_Tall/Pine_Snowy_Tall_Body/StaticBody3D" index="0" unique_id=2106195073]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.16418672, 0, 0.062116146)
+shape = SubResource("BoxShape3D_6w0ti")

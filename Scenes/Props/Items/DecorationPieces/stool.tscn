@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://drkdl38asahl1"]
+
+[ext_resource type="PackedScene" uid="uid://do3dayihsix57" path="res://Assets/Models/Downloaded/HomeFurniture_and_Items/SM_PSXH_Stool.glb" id="1_gaoee"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_gaoee"]
+size = Vector3(0.34122476, 0.48270088, 0.35)
+
+[node name="Stool" unique_id=2040238608 instance=ExtResource("1_gaoee")]
+
+[node name="StaticBody3D" type="StaticBody3D" parent="SM_PSXH_Stool" parent_id_path=PackedInt32Array(1870963777) index="0" unique_id=653956233]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.23864956, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="SM_PSXH_Stool/StaticBody3D" index="0" unique_id=67241422]
+shape = SubResource("BoxShape3D_gaoee")

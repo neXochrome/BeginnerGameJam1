@@ -1,0 +1,41 @@
+[gd_scene format=4 uid="uid://c3wv10tt1prbd"]
+
+[ext_resource type="PackedScene" uid="uid://dt0w5actne7dl" path="res://Assets/Models/Downloaded/Fences/Fence_Wood_Post.glb" id="1_crj0i"]
+[ext_resource type="Material" uid="uid://yxxk16tpl8f0" path="res://Assets/Materials/fence_wood.material" id="2_rwvsr"]
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_mvaqd"]
+_surfaces = [{
+"aabb": AABB(-0.065, -0.01999998, -0.065, 0.13, 1.925, 0.13),
+"format": 34896613377,
+"index_count": 168,
+"index_data": PackedByteArray("AAABAAIAAQADAAIABAAAAAIAAAAFAAEABAACAAYABgACAAMAAAAEAAcACAAFAAAACAAAAAcABQAJAAEACgAFAAgABQAKAAkAAQAJAAsAAQALAAMACwAJAAwACQAKAA0ACQANAAwACgAIAA4ACgAOAA0ACAAPAA4ACAAHAA8AEAANAA4AEAAOAA8ADQARAAwADQAQABEACwAMABIADAARABIAAwALABIABwATAA8ABwAEABMAEAAPABQAEwAUAA8AEAAVABEAEgARABUAEAAUABUAAwASABYAEgAVABYABgADABYAFAATABcAFAAXABUAFQAXABYABgAWABcABAAXABMABAAGABcAGAAZABoAGgAZABsAGAAcABkAGgAbAB0AGAAaAB0AGQAeABsAGQAcAB4AHgAdABsAHAAYAB8AHAAfAB4AGAAdAB8AHgAfAB0A"),
+"name": "M_Fence_Wood",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 32,
+"vertex_data": PackedByteArray("iR2b+7TSAACJHRABSi0AAIkdm/tKLQAASi2b+4kdAABKLav8tNIAAIkdEAG00gAASi2r/EotAABKLZv7deIAAEotEAF14gAASi0AAEotAABKLQAAtNIAAEotEAGJHQAAtNIAAEotAAC00gAAtNIAALTSEAF14gAAtNKb+3XiAAB14hABtNIAAHXiEAFKLQAAtNIQAYkdAAC00qv8tNIAAHXim/u00gAAdeKb+0otAAC00pv7iR0AALTSq/xKLQAAAAD/////AAAAAAH8AAAAAAAA//8AAAAA//8B/AAAAAAAAAH8//8AAP////8AAAAA//8B/P//AAD///////8AAA==")
+}]
+blend_shape_mode = 0
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_c6d3c"]
+resource_name = "Assets_Fence_Wood_Post"
+_surfaces = [{
+"aabb": AABB(-0.065, -0.01999998, -0.065, 0.13, 1.925, 0.13),
+"attribute_data": PackedByteArray("ZRqC/tkgzm3ZIIL+ZRrObfI1P2+WL+f9li8/b/I15/1nK9ZvCiWC/gol1m9nK4L+vFjp/fxet3H8Xun9vFi3cTbVVQWt28wLNtXMC63bVQU95pwDs+wSCj3mEgqz7JwDZys7bwol1m8KJTtvbyTWb2cr1m8CLNZvCiWC/m8kgv6f5ZwDPeYSCp/lEgo85rAKPeacAzzm/gKz7P4Cs+ycA5jUVgU21cwLmNTMCzbVaQw21VUFNtW4BK3bzAus22kMvFiC/vxe6f38XoL+lV/q/bxY6f0kWOr9ZRrObdkgMG3ZIM5tZRowbfI15/2WL4L+li/n/fI1gv7IGc1tZRqC/sgZgv5lGs5t2SDObXYhgv7ZIIL+diHNbfsuP2+WL+f9+y7n/ZYvP29e+pLBmfw8y176PMuZ/JLBmfyZvl7677SZ/O+0XvqZvn6OOB9DjI4Vfo6OFUOMOB9e+jXOmfzf117639eZ/DXOeaSLFyOuNSF5pDUhI66LF7nAgx1jyi0nucAtJ2PKgx0="),
+"format": 34896613399,
+"index_count": 168,
+"index_data": PackedByteArray("AAABAAIAAAADAAEABAAFAAYABAAHAAUACAAJAAoACAALAAkADAANAA4ADAAPAA0AEAARABIAEAATABEAFAAVABYAFAAXABUAGAAZABoAGwAaABkAGAAcABkAGAAdABwAGwAZAB4AGwAeAB8AIAAhACIAIQAjACIAIAAkACEAJQAkACAAJAAlACYAJAAmACcAKAApACoAKQArACoAKAAsACkALQAsACgALgArACkALgAvACsAMAAxADIAMwAyADEAMAA0ADEAMAA1ADQANgA3ADgANgA5ADcAOgA7ADwAOgA9ADsAPgA/AEAAPgBBAD8AQgBDAEQAQgBFAEMARgBHAEgARgBJAEcASgBLAEwASgBNAEsATgBPAFAATgBRAE8AUgBTAFQAUgBVAFMAVgBXAFgAVgBZAFcAWgBbAFwAWgBdAFsAXgBfAGAAXgBhAF8A"),
+"material": ExtResource("2_rwvsr"),
+"name": "M_Fence_Wood",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 98,
+"vertex_data": PackedByteArray("iR2b+7TS//+JHRABSi3//4kdm/tKLf//iR0QAbTS//914hABtNL//3Xim/tKLf//deIQAUot//914pv7tNL//0otEAF14v//tNKb+3Xi//+00hABdeL//0otm/t14v//Si2b+4kd//+00hABiR3//7TSm/uJHf//Si0QAYkd//9KLQAASi1U1bTSAAC00lTVtNIAAEotVNVKLQAAtNJU1Uotq/y00lTVtNKr/EotVNW00qv8tNJU1Uotq/xKLVTVSi0AALTSwve00hABdeJy97TSAAC00lf4deIQAbTScfpKLRABdeIH/IkdEAG00nX6tNKb+3XidfZ14pv7tNJb+kotm/t14gTOtNKr/LTSQ8a00pv7deIdvHXim/u00hPASi2r/LTSZNeJHZv7tNI964kdm/tKLY70Si2r/EotAutKLRABiR1T47TSAABKLaHvtNIQAYkde/x14hABSi1O9UotAABKLf3ViR0QAUotkNO00gAAtNLB3HXiEAG00hDtSi2r/Eot4de00pv7iR2i6rTSq/xKLQzYdeKb+0otzexKLZv7iR276okdm/tKLc3siR0QAbTSEO1KLQAASi0C64kdEAFKLY70Si0AALTSwdx14pv7tNIQ7bTSq/xKLQLrdeKb+0otjvS00qv8tNLB3EotEAF14nz2iR2b+7TSa/pKLZv7deKG9okdEAG00mH6iR0QAUot2OxKLZv7iR167okdm/tKLdPsSi0QAYkdfe600hABiR167nXim/tKLdjstNKb+4kdfe514hABSi3T7AAA/////1TVAAAB/AAAVNUAAP//AABU1QAAAfz//1TV//8B/P//VNX/////AABU1f//AfwAAFTV////////VNUAAAH8////v/////////+///8B/P///78AAP//////vwAA//8AAP////8B/AAA////////AAD//wAAAfwAAP//AAAB/AAAVNX//wH8//9U1f//AfwAAFTVAAAB/P//VNUAAP////9U1f////8AAFTV////////VNUAAP//AABU1f8//3//P/9//z//f/8//3//v/9//7//f/+//3//v/9//3//f/9//3//f/9//3//f////3////9/////f////3+qKlTVqipU1aoqVNWqKlTVVNWqKlTVqipU1aoqVNWqKp7YEu6GE4bnOJLZWEUTp9na6CTrqVm3bMGYPJNepjqTGvsaJ9zLRhE30rQFqkBfAxfsMyvM9I4sBu3QQ87e+DqzRb3JjiY5y14s7sYHFBi94TwpzE9Ndcp0FhnYPQw91Of0vKIn4mV6id2rdczOR4bh+o2dtvnMTj1UwXMGRc9eLjwGbRpYi2nBqz2M+LovodDD+JLkp3OWP2fAbLzsWSa97L0YolnBbEUxonnB9DJarPnDTtglt3Q9C82lus5chibaR4tTBjuxVFWqqlRVqqpUVaqqVFWqqqqqVFWqqlRVqqpUVaqqVFX/f/9//3//f/9//3//f/9//z//v/8//7//P/+//z//v6oqVNWqKlTVqipU1aoqVNVU1aoqVNWqKlTVqipU1aoq")
+}]
+blend_shape_mode = 0
+shadow_mesh = SubResource("ArrayMesh_mvaqd")
+
+[node name="FenceEnd" unique_id=1828928549 instance=ExtResource("1_crj0i")]
+
+[node name="Fence_Wood_Post" parent="." index="0" unique_id=1387686417]
+mesh = SubResource("ArrayMesh_c6d3c")

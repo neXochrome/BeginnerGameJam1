@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://cy7j0ch1cicqn"]
+
+[ext_resource type="PackedScene" uid="uid://bmfdhj0nssqnw" path="res://Assets/Models/Downloaded/HomeFurniture_and_Items/SM_PSXH_Nightstand.glb" id="1_ww1om"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ww1om"]
+size = Vector3(0.49, 0.565, 0.43)
+
+[node name="NightStand" unique_id=965385156 instance=ExtResource("1_ww1om")]
+
+[node name="StaticBody3D" type="StaticBody3D" parent="SM_PSXH_Nightstand" parent_id_path=PackedInt32Array(831879676) index="0" unique_id=1346244543]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.2825, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="SM_PSXH_Nightstand/StaticBody3D" index="0" unique_id=2100592372]
+shape = SubResource("BoxShape3D_ww1om")
