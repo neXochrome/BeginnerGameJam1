@@ -98,6 +98,7 @@ transform = Transform3D(0.75, 0, 0, 0, 0.75, 0, 0, 0, 0.75, 16, -0.25, -26)
 mesh = SubResource("CapsuleMesh_6ixb2")
 
 [node name="CollisionShape3D" parent="Player" index="1" unique_id=2095995664]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.7479248, 0)
 shape = SubResource("CapsuleShape3D_gi53a")
 
 [node name="Objects" type="Node3D" parent="." unique_id=1529043554]
