@@ -6,11 +6,12 @@
 [ext_resource type="PackedScene" uid="uid://b4mo7va8ev6eg" path="res://Scenes/Phone/phone.tscn" id="3_arg7f"]
 [ext_resource type="PackedScene" uid="uid://bah80xikjvrev" path="res://Scenes/Door/pivot.tscn" id="4_01khy"]
 [ext_resource type="PackedScene" uid="uid://buyrpkibcwexw" path="res://Scenes/Window/window.tscn" id="9_n7rho"]
-[ext_resource type="PackedScene" uid="uid://ryqrxus8p3rh" path="res://Scenes/Props/House/stairs_closed_.tscn" id="10_ullan"]
+[ext_resource type="PackedScene" uid="uid://ryqrxus8p3rh" path="res://Scenes/Props/House/Supports/stairs_closed_.tscn" id="10_ullan"]
 [ext_resource type="PackedScene" uid="uid://co3murcd384yl" path="res://Scenes/TrashCan/trash_can.tscn" id="11_v41f0"]
 [ext_resource type="PackedScene" uid="uid://bsgultui6fe2b" path="res://Scenes/Fridge/fridge.tscn" id="12_b7xji"]
-[ext_resource type="PackedScene" uid="uid://cqw4t3a5pvec4" path="res://Scenes/Props/House/door_.tscn" id="12_ylu2h"]
+[ext_resource type="PackedScene" uid="uid://cqw4t3a5pvec4" path="res://Scenes/Props/House/Supports/door_.tscn" id="12_ylu2h"]
 [ext_resource type="PackedScene" uid="uid://dy4h02w80tonm" path="res://Scenes/lasagna/lasagna.tscn" id="13_8cnmx"]
+[ext_resource type="PackedScene" uid="uid://c4bpxw7fmjbyh" path="res://Scenes/Dish/dish.tscn" id="13_b7xji"]
 [ext_resource type="PackedScene" uid="uid://566pbaduffli" path="res://Scenes/Sheet/sheet.tscn" id="13_t8rw8"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_5ukr8"]
@@ -111,3 +112,6 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 0.5, 0)
 
 [node name="Sheet" parent="." unique_id=797037947 instance=ExtResource("13_t8rw8")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.025, 0.51, -6.999)
+
+[node name="Dish" parent="." unique_id=802399552 instance=ExtResource("13_b7xji")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.322075, 0.49769914, 0)

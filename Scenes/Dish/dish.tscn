@@ -1,0 +1,34 @@
+[gd_scene format=3 uid="uid://c4bpxw7fmjbyh"]
+
+[ext_resource type="Script" uid="uid://cx4yxy8nswdvg" path="res://Scenes/Dish/dish.gd" id="1_baige"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_6u6vg"]
+size = Vector3(2.0270996, 1, 1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_baige"]
+size = Vector3(2.0292969, 1, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_baige"]
+size = Vector3(0.69921875, 0.033203125, 0.66308594)
+
+[node name="Dish" type="StaticBody3D" unique_id=802399552 groups=["Interaction", "Usable"]]
+script = ExtResource("1_baige")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1981323749]
+mesh = SubResource("BoxMesh_6u6vg")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1488923981]
+shape = SubResource("BoxShape3D_baige")
+
+[node name="NotDished" type="MeshInstance3D" parent="." unique_id=818199292]
+transform = Transform3D(0.75, 0, 0, 0, 0.75, 0, 0, 0, 0.75, 0.4709614, 0.51510674, 0)
+mesh = SubResource("BoxMesh_baige")
+
+[node name="Dished" type="MeshInstance3D" parent="." unique_id=1220654101]
+transform = Transform3D(0.75, 0, 0, 0, 0.75, 0, 0, 0, 0.75, -0.50413156, 0.51510674, 0)
+mesh = SubResource("BoxMesh_baige")
+
+[node name="Timer" type="Timer" parent="." unique_id=1635298132]
+wait_time = 10.0
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
