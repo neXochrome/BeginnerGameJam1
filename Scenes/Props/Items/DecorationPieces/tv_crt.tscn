@@ -7,7 +7,7 @@ size = Vector3(0.54, 0.4393174, 0.498796)
 
 [node name="TV_CRT" unique_id=1403657280 instance=ExtResource("1_4d0m7")]
 
-[node name="StaticBody3D" type="StaticBody3D" parent="SM_PSXH_TV_CRT" parent_id_path=PackedInt32Array(337931723) index="0" unique_id=1375136363]
+[node name="StaticBody3D" type="StaticBody3D" parent="SM_PSXH_TV_CRT" parent_id_path=PackedInt32Array(686096332) index="0" unique_id=1375136363]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.36400002, -0.040602)
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="SM_PSXH_TV_CRT/StaticBody3D" index="0" unique_id=735096286]

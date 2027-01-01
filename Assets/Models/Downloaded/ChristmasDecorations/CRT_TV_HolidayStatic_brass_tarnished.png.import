@@ -2,14 +2,11 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://osp48db2jy5r"
+uid="uid://dvbsseoqd1p2h"
 path.s3tc="res://.godot/imported/CRT_TV_HolidayStatic_brass_tarnished.png-f68429db991ea6643bc835855d8d2ebb.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
-}
-generator_parameters={
-"md5": "7f15cd3b55978ac38e206f84d71d0e68"
 }
 
 [deps]

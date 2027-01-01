@@ -10,7 +10,7 @@ size = Vector3(0.44, 0.48686525, 0.08121166)
 
 [node name="Chair" unique_id=643903811 instance=ExtResource("1_dluav")]
 
-[node name="StaticBody3D" type="StaticBody3D" parent="SM_PSXH_Chair" parent_id_path=PackedInt32Array(1450991940) index="0" unique_id=1266384486]
+[node name="StaticBody3D" type="StaticBody3D" parent="SM_PSXH_Chair" parent_id_path=PackedInt32Array(682554396) index="0" unique_id=1266384486]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.4797002, -0.013184309)
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="SM_PSXH_Chair/StaticBody3D" index="0" unique_id=490936742]

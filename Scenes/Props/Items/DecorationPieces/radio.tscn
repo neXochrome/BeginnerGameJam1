@@ -7,7 +7,7 @@ size = Vector3(0.33330122, 0.21546483, 0.1364)
 
 [node name="Radio" unique_id=1969263877 instance=ExtResource("1_3upta")]
 
-[node name="StaticBody3D" type="StaticBody3D" parent="SM_PSXH_Radio" parent_id_path=PackedInt32Array(80044349) index="0" unique_id=764146136]
+[node name="StaticBody3D" type="StaticBody3D" parent="SM_PSXH_Radio" parent_id_path=PackedInt32Array(514448526) index="0" unique_id=764146136]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.06759809, 0.21399999, 0.008200001)
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="SM_PSXH_Radio/StaticBody3D" index="0" unique_id=1876067624]

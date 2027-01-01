@@ -7,7 +7,7 @@ size = Vector3(0.99999994, 0.8, 2.0012662)
 
 [node name="Bed" unique_id=37089209 instance=ExtResource("1_yt1se")]
 
-[node name="StaticBody3D" type="StaticBody3D" parent="Bed" parent_id_path=PackedInt32Array(1742733718) index="2" unique_id=375803771]
+[node name="StaticBody3D" type="StaticBody3D" parent="Bed" parent_id_path=PackedInt32Array(2020542336) index="2" unique_id=375803771]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.4, 0)
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Bed/StaticBody3D" index="0" unique_id=1782651578]
