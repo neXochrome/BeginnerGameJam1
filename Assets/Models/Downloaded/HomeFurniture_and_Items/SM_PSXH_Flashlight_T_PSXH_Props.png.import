@@ -2,14 +2,11 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://3kol2jar1irq"
+uid="uid://d3vy2bsew2rku"
 path.s3tc="res://.godot/imported/SM_PSXH_Flashlight_T_PSXH_Props.png-69b9fec80ad505a68cc239ac930d00ed.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
-}
-generator_parameters={
-"md5": "34ad7275eede82454254574b12cf3f96"
 }
 
 [deps]

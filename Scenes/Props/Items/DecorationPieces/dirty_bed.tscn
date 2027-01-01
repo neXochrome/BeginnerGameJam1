@@ -7,7 +7,7 @@ size = Vector3(1.0065193, 1.1420001, 2.0665193)
 
 [node name="DirtyBed" unique_id=718465220 instance=ExtResource("1_n78v5")]
 
-[node name="StaticBody3D" type="StaticBody3D" parent="SM_PSXH_Bed" parent_id_path=PackedInt32Array(1562516492) index="0" unique_id=1121644253]
+[node name="StaticBody3D" type="StaticBody3D" parent="SM_PSXH_Bed" parent_id_path=PackedInt32Array(807987265) index="0" unique_id=1121644253]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.57100004, 0)
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="SM_PSXH_Bed/StaticBody3D" index="0" unique_id=1133154085]

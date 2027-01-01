@@ -44,6 +44,18 @@
 [ext_resource type="PackedScene" uid="uid://2vvx6b3dwxnt" path="res://Assets/Models/Downloaded/ChristmasDecorations/Snowman_Uncanny.glb" id="42_w23mk"]
 [ext_resource type="PackedScene" uid="uid://ik1axsqpcepl" path="res://Assets/Models/Downloaded/ChristmasDecorations/Streetlamp_Vintage_Snow.glb" id="43_pp0ia"]
 [ext_resource type="PackedScene" uid="uid://0repjategoiv" path="res://Assets/Models/Downloaded/ChristmasDecorations/Tree_Xmas_Tall_Lit.glb" id="44_ha1sa"]
+[ext_resource type="PackedScene" uid="uid://dsgq1ryiwqnnu" path="res://Assets/Models/Downloaded/ChristmasDecorations/Armchair_Plaid_Sagging.glb" id="45_3x4fv"]
+[ext_resource type="PackedScene" uid="uid://d1dbd1fnvpq5c" path="res://Assets/Models/Downloaded/ChristmasDecorations/Rug_Holiday_Tattered.glb" id="46_ud2r3"]
+[ext_resource type="PackedScene" uid="uid://dgswyte4cnced" path="res://Assets/Models/Downloaded/barrel.glb" id="47_irq04"]
+[ext_resource type="PackedScene" uid="uid://ff2nw4c14tv3" path="res://Assets/Models/Downloaded/cardboard-box.glb" id="48_82b5y"]
+[ext_resource type="PackedScene" uid="uid://ccdnxjcb20s66" path="res://Assets/Models/Downloaded/crumpled-can.glb" id="49_31d4b"]
+[ext_resource type="PackedScene" uid="uid://svrnjgmipe7x" path="res://Assets/Models/Downloaded/dumpster.glb" id="50_lyg7o"]
+[ext_resource type="PackedScene" uid="uid://dbtispilausbe" path="res://Assets/Models/Downloaded/glass-bottle.glb" id="51_w4y86"]
+[ext_resource type="PackedScene" uid="uid://c1sqknqnsfmgk" path="res://Assets/Models/Downloaded/psx_toilet_dirty.glb" id="52_8n6jq"]
+[ext_resource type="PackedScene" uid="uid://cnwd4m51n3ysa" path="res://Assets/Models/Downloaded/psx_trash_can.glb" id="53_lmnlc"]
+[ext_resource type="PackedScene" uid="uid://de8afuvecjc0h" path="res://Assets/Models/Downloaded/trash-bag.glb" id="54_md0hh"]
+[ext_resource type="PackedScene" uid="uid://bh3jitvu4bi5v" path="res://Assets/Models/Downloaded/ps1ps2_kitchen_props_assets_free.glb" id="55_82b5y"]
+[ext_resource type="PackedScene" uid="uid://bcsgs28j5qrla" path="res://Scenes/Props/Items/KitchenProps/kitchen_furniture.tscn" id="56_31d4b"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_e5gwl"]
 
@@ -82,6 +94,7 @@ material = SubResource("StandardMaterial3D_prx2t")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.3219817, 1.3806736, 5.021747)
 
 [node name="MeshInstance3D" parent="Player" index="0" unique_id=1942913913]
+transform = Transform3D(0.75, 0, 0, 0, 0.75, 0, 0, 0, 0.75, 16, -0.25, -26)
 mesh = SubResource("CapsuleMesh_6ixb2")
 
 [node name="CollisionShape3D" parent="Player" index="1" unique_id=2095995664]
@@ -230,5 +243,41 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 35, 0, -32)
 
 [node name="Tree_Xmas_Tall_Lit2" parent="." unique_id=372931963 instance=ExtResource("44_ha1sa")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 38, 0, -32)
+
+[node name="Armchair_Plaid_Sagging2" parent="." unique_id=1687187219 instance=ExtResource("45_3x4fv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -22)
+
+[node name="Rug_Holiday_Tattered2" parent="." unique_id=111649669 instance=ExtResource("46_ud2r3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -22)
+
+[node name="barrel" parent="." unique_id=1604968183 instance=ExtResource("47_irq04")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, 0, -22)
+
+[node name="cardboard-box" parent="." unique_id=1883779193 instance=ExtResource("48_82b5y")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9, 0, -22)
+
+[node name="crumpled-can" parent="." unique_id=1579491907 instance=ExtResource("49_31d4b")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 0, -22)
+
+[node name="dumpster" parent="." unique_id=1785709633 instance=ExtResource("50_lyg7o")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 0, -22)
+
+[node name="glass-bottle" parent="." unique_id=1040527843 instance=ExtResource("51_w4y86")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 15, 0, -22)
+
+[node name="Sketchfab_Scene" parent="." unique_id=1699064027 instance=ExtResource("52_8n6jq")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16, 0, -22)
+
+[node name="Sketchfab_Scene2" parent="." unique_id=1114796307 instance=ExtResource("53_lmnlc")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22, 0, -22)
+
+[node name="trash-bag" parent="." unique_id=1320113909 instance=ExtResource("54_md0hh")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 25, 0, -22)
+
+[node name="Sketchfab_Scene3" parent="." unique_id=1573245013 instance=ExtResource("55_82b5y")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -25, 0, -40)
+
+[node name="Kitchen Furniture" parent="." unique_id=362224497 instance=ExtResource("56_31d4b")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -24, 0, -21)
 
 [editable path="Player"]

@@ -2,14 +2,11 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dr8k0e2t5s5ee"
+uid="uid://bbdq8nvjpalog"
 path.s3tc="res://.godot/imported/SM_PSXH_Wardrobe_Door_L_T_PSXH_Brass.png-512a993dceef27d2a47dc84b34314063.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
-}
-generator_parameters={
-"md5": "3e28e5f2d661bd0471a361e1b865d881"
 }
 
 [deps]
