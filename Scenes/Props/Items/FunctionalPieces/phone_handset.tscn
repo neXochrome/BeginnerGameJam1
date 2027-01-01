@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://b522f14kdpaya"]
+
+[ext_resource type="PackedScene" uid="uid://nev3xaxcldpp" path="res://Assets/Models/Downloaded/HomeFurniture_and_Items/SM_PSXH_Phone_Handset.glb" id="1_a71g6"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_a71g6"]
+size = Vector3(0.28982842, 0.07852094, 0.07382843)
+
+[node name="PhoneHandset" unique_id=1596920291 instance=ExtResource("1_a71g6")]
+
+[node name="StaticBody3D" type="StaticBody3D" parent="SM_PSXH_Phone_Handset" parent_id_path=PackedInt32Array(1465724583) index="0" unique_id=1639706949]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.03886047, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="SM_PSXH_Phone_Handset/StaticBody3D" index="0" unique_id=1080284577]
+shape = SubResource("BoxShape3D_a71g6")

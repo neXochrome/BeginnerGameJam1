@@ -1,0 +1,5 @@
+[gd_scene format=3 uid="uid://b6e0hnm4ux6wd"]
+
+[ext_resource type="PackedScene" uid="uid://c40um0criwlbi" path="res://Assets/Models/Downloaded/ChristmasDecorations/Gift_Box_Large_Plaid.glb" id="1_tj0br"]
+
+[node name="DecoGifts" unique_id=242796257 instance=ExtResource("1_tj0br")]

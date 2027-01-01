@@ -1,0 +1,5 @@
+[gd_scene format=3 uid="uid://dpwemje8a4aw8"]
+
+[ext_resource type="PackedScene" uid="uid://cebb4j4eykqah" path="res://Assets/Models/Downloaded/ChristmasDecorations/Cookies_And_Milk_Plate.glb" id="1_bwkix"]
+
+[node name="SpilledMilkandCookies" unique_id=1177185257 instance=ExtResource("1_bwkix")]

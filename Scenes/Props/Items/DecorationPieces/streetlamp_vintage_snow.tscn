@@ -1,0 +1,5 @@
+[gd_scene format=3 uid="uid://cu3avnmwpuiui"]
+
+[ext_resource type="PackedScene" uid="uid://ik1axsqpcepl" path="res://Assets/Models/Downloaded/ChristmasDecorations/Streetlamp_Vintage_Snow.glb" id="1_4vmt2"]
+
+[node name="Streetlamp_Vintage_Snow" unique_id=494864916 instance=ExtResource("1_4vmt2")]

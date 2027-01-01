@@ -10,6 +10,40 @@
 [ext_resource type="PackedScene" uid="uid://c5tkdg4sqloys" path="res://Scenes/Props/Road/straight_road.tscn" id="9_e1afc"]
 [ext_resource type="PackedScene" uid="uid://dg48whe6qoo3k" path="res://Scenes/Props/Road/three_way_road.tscn" id="10_bu1hn"]
 [ext_resource type="PackedScene" uid="uid://c4ywh8hb1d56k" path="res://Scenes/Props/Nature/tree.tscn" id="10_wax2m"]
+[ext_resource type="PackedScene" uid="uid://deiniehfdois0" path="res://Assets/Models/BlenderFiles/quarter_roof.glb" id="11_wax2m"]
+[ext_resource type="PackedScene" uid="uid://c3wv10tt1prbd" path="res://Scenes/Props/House/OuterFence/fence_end.tscn" id="12_rmfjm"]
+[ext_resource type="PackedScene" uid="uid://c5cbwykaa45hd" path="res://Scenes/Props/House/OuterFence/fence_gate.tscn" id="13_i5vcx"]
+[ext_resource type="PackedScene" uid="uid://e6idrlyuaahy" path="res://Scenes/Props/House/OuterFence/wood_fence.tscn" id="14_lng0i"]
+[ext_resource type="PackedScene" uid="uid://cy1uxifn8fj4b" path="res://Assets/Models/Downloaded/HomeFurniture_and_Items/SM_PSXH_Bed.glb" id="15_c3g73"]
+[ext_resource type="PackedScene" uid="uid://yilhc2ol704l" path="res://Assets/Models/Downloaded/HomeFurniture_and_Items/SM_PSXH_Chair.glb" id="16_i7p3w"]
+[ext_resource type="PackedScene" uid="uid://bn1whi6wpexc6" path="res://Assets/Models/Downloaded/HomeFurniture_and_Items/SM_PSXH_Flashlight.glb" id="17_y5my5"]
+[ext_resource type="PackedScene" uid="uid://cnnnsayxglwqs" path="res://Assets/Models/Downloaded/HomeFurniture_and_Items/SM_PSXH_Fuse.glb" id="18_nmsls"]
+[ext_resource type="PackedScene" uid="uid://5ekfy04t15e6" path="res://Assets/Models/Downloaded/HomeFurniture_and_Items/SM_PSXH_Fusebox.glb" id="19_q5wgg"]
+[ext_resource type="PackedScene" uid="uid://cxcw3lo87ffnc" path="res://Assets/Models/Downloaded/HomeFurniture_and_Items/SM_PSXH_Fusebox_Door.glb" id="20_gvra1"]
+[ext_resource type="PackedScene" uid="uid://do3hyhyj0efhe" path="res://Assets/Models/Downloaded/HomeFurniture_and_Items/SM_PSXH_Hanging_Bulb.glb" id="21_buecv"]
+[ext_resource type="PackedScene" uid="uid://d3087h288rppo" path="res://Assets/Models/Downloaded/HomeFurniture_and_Items/SM_PSXH_Key_Brass.glb" id="22_82d5n"]
+[ext_resource type="PackedScene" uid="uid://bmfdhj0nssqnw" path="res://Assets/Models/Downloaded/HomeFurniture_and_Items/SM_PSXH_Nightstand.glb" id="23_jtckm"]
+[ext_resource type="PackedScene" uid="uid://cfrrd54a7kkdw" path="res://Assets/Models/Downloaded/HomeFurniture_and_Items/SM_PSXH_Nightstand_Drawer.glb" id="24_ckdg2"]
+[ext_resource type="PackedScene" uid="uid://dvmbgq4n3bfkp" path="res://Assets/Models/Downloaded/HomeFurniture_and_Items/SM_PSXH_Phone_Base.glb" id="25_cwvn7"]
+[ext_resource type="PackedScene" uid="uid://nev3xaxcldpp" path="res://Assets/Models/Downloaded/HomeFurniture_and_Items/SM_PSXH_Phone_Handset.glb" id="26_cpv86"]
+[ext_resource type="PackedScene" uid="uid://b4qlocn34slhd" path="res://Assets/Models/Downloaded/HomeFurniture_and_Items/SM_PSXH_Radio.glb" id="27_3x4fv"]
+[ext_resource type="PackedScene" uid="uid://do3dayihsix57" path="res://Assets/Models/Downloaded/HomeFurniture_and_Items/SM_PSXH_Stool.glb" id="28_ud2r3"]
+[ext_resource type="PackedScene" uid="uid://crc6561gu4pi8" path="res://Assets/Models/Downloaded/HomeFurniture_and_Items/SM_PSXH_Table.glb" id="29_hansv"]
+[ext_resource type="PackedScene" uid="uid://qmhmui8amujx" path="res://Assets/Models/Downloaded/HomeFurniture_and_Items/SM_PSXH_TV_CRT.glb" id="30_jl65f"]
+[ext_resource type="PackedScene" uid="uid://dmakgq1tprd8d" path="res://Assets/Models/Downloaded/HomeFurniture_and_Items/SM_PSXH_TV_Stand.glb" id="31_w23mk"]
+[ext_resource type="PackedScene" uid="uid://dm6uiv5p3rfic" path="res://Assets/Models/Downloaded/HomeFurniture_and_Items/SM_PSXH_Wardrobe.glb" id="32_pp0ia"]
+[ext_resource type="PackedScene" uid="uid://m4swccixev24" path="res://Assets/Models/Downloaded/HomeFurniture_and_Items/SM_PSXH_Wardrobe_Door_L.glb" id="33_ha1sa"]
+[ext_resource type="PackedScene" uid="uid://0vib3usnig4y" path="res://Assets/Models/Downloaded/HomeFurniture_and_Items/SM_PSXH_Wardrobe_Door_R.glb" id="34_fxsds"]
+[ext_resource type="PackedScene" uid="uid://t3qrjud7qa1q" path="res://Assets/Models/Downloaded/HomeFurniture_and_Items/bed.glb" id="35_i7p3w"]
+[ext_resource type="PackedScene" uid="uid://snnh2vop7nch" path="res://Assets/Models/Downloaded/ChristmasDecorations/Candle_Cluster_Melted.glb" id="36_cwvn7"]
+[ext_resource type="PackedScene" uid="uid://cebb4j4eykqah" path="res://Assets/Models/Downloaded/ChristmasDecorations/Cookies_And_Milk_Plate.glb" id="37_cpv86"]
+[ext_resource type="PackedScene" uid="uid://bnpxqsr57kqeu" path="res://Assets/Models/Downloaded/ChristmasDecorations/Garland_Lights_Swag.glb" id="38_3x4fv"]
+[ext_resource type="PackedScene" uid="uid://c40um0criwlbi" path="res://Assets/Models/Downloaded/ChristmasDecorations/Gift_Box_Large_Plaid.glb" id="39_ud2r3"]
+[ext_resource type="PackedScene" uid="uid://f3qdjuur3sp2" path="res://Assets/Models/Downloaded/ChristmasDecorations/Nutcracker_Uncanny_Rigged.glb" id="40_hansv"]
+[ext_resource type="PackedScene" uid="uid://ciaudnrcmg5s5" path="res://Assets/Models/Downloaded/ChristmasDecorations/Pine_Snowy_Tall.glb" id="41_jl65f"]
+[ext_resource type="PackedScene" uid="uid://2vvx6b3dwxnt" path="res://Assets/Models/Downloaded/ChristmasDecorations/Snowman_Uncanny.glb" id="42_w23mk"]
+[ext_resource type="PackedScene" uid="uid://ik1axsqpcepl" path="res://Assets/Models/Downloaded/ChristmasDecorations/Streetlamp_Vintage_Snow.glb" id="43_pp0ia"]
+[ext_resource type="PackedScene" uid="uid://0repjategoiv" path="res://Assets/Models/Downloaded/ChristmasDecorations/Tree_Xmas_Tall_Lit.glb" id="44_ha1sa"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_e5gwl"]
 
@@ -57,6 +91,7 @@ shape = SubResource("CapsuleShape3D_gi53a")
 
 [node name="3DCursor" parent="." unique_id=70521302 instance=ExtResource("5_1xvj6")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14, 0, 10)
+visible = false
 metadata/cursor_id = 0
 metadata/size_scale = 2.0
 metadata/constant_screen_size = true
@@ -84,5 +119,116 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.899362, -1.9073486e-06, 10.
 
 [node name="ThreeWayRoad" parent="." unique_id=653669797 instance=ExtResource("10_bu1hn")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.749941, 0, 13.052771)
+
+[node name="quarter_roof" parent="." unique_id=1653609926 instance=ExtResource("11_wax2m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.1, 0, -9.400001)
+
+[node name="FenceEnd" parent="." unique_id=1828928549 instance=ExtResource("12_rmfjm")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0, -18)
+
+[node name="FenceEnd2" parent="." unique_id=1955978658 instance=ExtResource("12_rmfjm")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -18)
+
+[node name="FenceGate" parent="." unique_id=583342408 instance=ExtResource("13_i5vcx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0, -18)
+
+[node name="WoodFence" parent="." unique_id=1307674672 instance=ExtResource("14_lng0i")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, -18)
+
+[node name="WoodFence2" parent="." unique_id=1804967195 instance=ExtResource("14_lng0i")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0, -18)
+
+[node name="SM_PSXH_Bed2" parent="." unique_id=718465220 instance=ExtResource("15_c3g73")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3, 0, -22)
+
+[node name="SM_PSXH_Chair2" parent="." unique_id=643903811 instance=ExtResource("16_i7p3w")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5, 0, -22)
+
+[node name="SM_PSXH_Flashlight2" parent="." unique_id=1109584963 instance=ExtResource("17_y5my5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6, 0, -22)
+
+[node name="SM_PSXH_Fuse2" parent="." unique_id=1268363033 instance=ExtResource("18_nmsls")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7, 0, -22)
+
+[node name="SM_PSXH_Fusebox2" parent="." unique_id=248184748 instance=ExtResource("19_q5wgg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8, 0, -22)
+
+[node name="SM_PSXH_Fusebox_Door2" parent="." unique_id=1247712120 instance=ExtResource("20_gvra1")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9, 0, -22)
+
+[node name="SM_PSXH_Hanging_Bulb2" parent="." unique_id=928116280 instance=ExtResource("21_buecv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10, 1, -22)
+
+[node name="SM_PSXH_Key_Brass2" parent="." unique_id=1613482712 instance=ExtResource("22_82d5n")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11, 0, -22)
+
+[node name="SM_PSXH_Nightstand2" parent="." unique_id=965385156 instance=ExtResource("23_jtckm")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12, 0, -22)
+
+[node name="SM_PSXH_Nightstand_Drawer2" parent="." unique_id=1813197897 instance=ExtResource("24_ckdg2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13, 0, -22)
+
+[node name="SM_PSXH_Phone_Base2" parent="." unique_id=113883223 instance=ExtResource("25_cwvn7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14, 0, -22)
+
+[node name="SM_PSXH_Phone_Handset2" parent="." unique_id=1596920291 instance=ExtResource("26_cpv86")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -15, 0, -22)
+
+[node name="SM_PSXH_Radio2" parent="." unique_id=1969263877 instance=ExtResource("27_3x4fv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16, 0, -22)
+
+[node name="SM_PSXH_Stool2" parent="." unique_id=2040238608 instance=ExtResource("28_ud2r3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -17, 0, -22)
+
+[node name="SM_PSXH_Table2" parent="." unique_id=870630880 instance=ExtResource("29_hansv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -19, 0, -22)
+
+[node name="SM_PSXH_TV_CRT2" parent="." unique_id=1403657280 instance=ExtResource("30_jl65f")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -21, 0, -22)
+
+[node name="SM_PSXH_TV_Stand2" parent="." unique_id=44022147 instance=ExtResource("31_w23mk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -23, 0, -22)
+
+[node name="SM_PSXH_Wardrobe2" parent="." unique_id=1062257171 instance=ExtResource("32_pp0ia")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -25, 0, -22)
+
+[node name="SM_PSXH_Wardrobe_Door_L2" parent="." unique_id=201214124 instance=ExtResource("33_ha1sa")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -27, 0, -22)
+
+[node name="SM_PSXH_Wardrobe_Door_R2" parent="." unique_id=1092345871 instance=ExtResource("34_fxsds")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -28, 0, -22)
+
+[node name="bed" parent="." unique_id=37089209 instance=ExtResource("35_i7p3w")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -22)
+
+[node name="bed2" parent="." unique_id=1909990756 instance=ExtResource("35_i7p3w")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 0, -22)
+
+[node name="Candle_Cluster_Melted2" parent="." unique_id=743099594 instance=ExtResource("36_cwvn7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 15, 0, -31)
+
+[node name="Cookies_And_Milk_Plate2" parent="." unique_id=1177185257 instance=ExtResource("37_cpv86")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16, 0, -31)
+
+[node name="Garland_Lights_Swag2" parent="." unique_id=1947717019 instance=ExtResource("38_3x4fv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18, 0, -31)
+
+[node name="Gift_Box_Large_Plaid2" parent="." unique_id=242796257 instance=ExtResource("39_ud2r3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20, 0, -31)
+
+[node name="Nutcracker_Uncanny_Rigged2" parent="." unique_id=2058678335 instance=ExtResource("40_hansv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22, 0, -31)
+
+[node name="Pine_Snowy_Tall2" parent="." unique_id=734534920 instance=ExtResource("41_jl65f")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 26, 0, -32)
+
+[node name="Snowman_Uncanny2" parent="." unique_id=1861134296 instance=ExtResource("42_w23mk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 31, 0, -32)
+
+[node name="Streetlamp_Vintage_Snow2" parent="." unique_id=494864916 instance=ExtResource("43_pp0ia")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 35, 0, -32)
+
+[node name="Tree_Xmas_Tall_Lit2" parent="." unique_id=372931963 instance=ExtResource("44_ha1sa")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 38, 0, -32)
 
 [editable path="Player"]

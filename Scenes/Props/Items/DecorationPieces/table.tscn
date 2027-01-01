@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://facgik746qbw"]
+
+[ext_resource type="PackedScene" uid="uid://crc6561gu4pi8" path="res://Assets/Models/Downloaded/HomeFurniture_and_Items/SM_PSXH_Table.glb" id="1_de0du"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_de0du"]
+size = Vector3(1.4, 0.755, 0.798)
+
+[node name="Table" unique_id=870630880 instance=ExtResource("1_de0du")]
+
+[node name="StaticBody3D" type="StaticBody3D" parent="SM_PSXH_Table" parent_id_path=PackedInt32Array(1414415171) index="0" unique_id=343100718]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.3775, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="SM_PSXH_Table/StaticBody3D" index="0" unique_id=384563261]
+shape = SubResource("BoxShape3D_de0du")

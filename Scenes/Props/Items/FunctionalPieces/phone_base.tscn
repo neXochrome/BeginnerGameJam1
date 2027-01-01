@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://c0siwmjpygpw2"]
+
+[ext_resource type="PackedScene" uid="uid://dvmbgq4n3bfkp" path="res://Assets/Models/Downloaded/HomeFurniture_and_Items/SM_PSXH_Phone_Base.glb" id="1_ko4ba"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ko4ba"]
+size = Vector3(0.2626243, 0.142, 0.2098355)
+
+[node name="PhoneBase" unique_id=113883223 instance=ExtResource("1_ko4ba")]
+
+[node name="StaticBody3D" type="StaticBody3D" parent="SM_PSXH_Phone_Base" parent_id_path=PackedInt32Array(1543036424) index="0" unique_id=1103784190]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.026312143, 0.071, 0.004917741)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="SM_PSXH_Phone_Base/StaticBody3D" index="0" unique_id=972327596]
+shape = SubResource("BoxShape3D_ko4ba")

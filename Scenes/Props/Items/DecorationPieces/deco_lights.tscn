@@ -1,0 +1,5 @@
+[gd_scene format=3 uid="uid://bvqovd7rql4nn"]
+
+[ext_resource type="PackedScene" uid="uid://bnpxqsr57kqeu" path="res://Assets/Models/Downloaded/ChristmasDecorations/Garland_Lights_Swag.glb" id="1_js6oj"]
+
+[node name="DecoLights" unique_id=1947717019 instance=ExtResource("1_js6oj")]

@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://dm6q1ru717ryu"]
+
+[ext_resource type="PackedScene" uid="uid://5ekfy04t15e6" path="res://Assets/Models/Downloaded/HomeFurniture_and_Items/SM_PSXH_Fusebox.glb" id="1_wfpkf"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_wfpkf"]
+size = Vector3(0.34, 0.565007, 0.111908264)
+
+[node name="FuseBox" unique_id=248184748 instance=ExtResource("1_wfpkf")]
+
+[node name="StaticBody3D" type="StaticBody3D" parent="SM_PSXH_Fusebox" parent_id_path=PackedInt32Array(2108290627) index="0" unique_id=2138473651]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.2825035, 0.054045867)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="SM_PSXH_Fusebox/StaticBody3D" index="0" unique_id=353210377]
+shape = SubResource("BoxShape3D_wfpkf")

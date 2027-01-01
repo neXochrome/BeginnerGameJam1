@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://b3vo2ufpf2wlu"]
+
+[ext_resource type="PackedScene" uid="uid://cnnnsayxglwqs" path="res://Assets/Models/Downloaded/HomeFurniture_and_Items/SM_PSXH_Fuse.glb" id="1_fwmwl"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_hnfd4"]
+radius = 0.009986095
+height = 0.06
+
+[node name="Fuse" unique_id=1268363033 instance=ExtResource("1_fwmwl")]
+
+[node name="StaticBody3D" type="StaticBody3D" parent="SM_PSXH_Fuse" parent_id_path=PackedInt32Array(1987363352) index="0" unique_id=537641225]
+transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, 0, 0.011000002, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="SM_PSXH_Fuse/StaticBody3D" index="0" unique_id=315817568]
+shape = SubResource("CapsuleShape3D_hnfd4")

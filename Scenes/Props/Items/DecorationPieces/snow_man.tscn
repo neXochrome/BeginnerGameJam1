@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://b4taququcjstt"]
+
+[ext_resource type="PackedScene" uid="uid://2vvx6b3dwxnt" path="res://Assets/Models/Downloaded/ChristmasDecorations/Snowman_Uncanny.glb" id="1_bn643"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_rptyk"]
+size = Vector3(1.2672422, 1.6894485, 0.9919742)
+
+[node name="SnowMan" unique_id=1861134296 instance=ExtResource("1_bn643")]
+
+[node name="StaticBody3D" type="StaticBody3D" parent="Snowman_Uncanny/Snowman_Uncanny_Body" parent_id_path=PackedInt32Array(95396403) index="0" unique_id=2070794228]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.033494532, 0.84472424, 0.03855148)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Snowman_Uncanny/Snowman_Uncanny_Body/StaticBody3D" index="0" unique_id=199581540]
+shape = SubResource("BoxShape3D_rptyk")
