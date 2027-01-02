@@ -15,6 +15,7 @@
 script = ExtResource("1_ihm82")
 
 [node name="Paper" type="Control" parent="." unique_id=205250144]
+visible = false
 layout_mode = 3
 anchors_preset = 8
 anchor_left = 0.5
@@ -50,10 +51,12 @@ script = ExtResource("2_40gt6")
 
 [node name="CursorEmpty" type="Sprite2D" parent="Crosshair" unique_id=1510841286]
 position = Vector2(20, 20)
+scale = Vector2(0.3, 0.3)
 texture = ExtResource("2_w4wm0")
 
 [node name="CursorFull" type="Sprite2D" parent="Crosshair" unique_id=579637436]
 position = Vector2(20, 20)
+scale = Vector2(0.3, 0.3)
 texture = ExtResource("2_tvo5b")
 
 [node name="Label" type="Label" parent="Crosshair" unique_id=1352771358]
@@ -64,7 +67,7 @@ anchor_top = -0.5
 anchor_right = 2.0500002
 anchor_bottom = 1.35
 theme_override_fonts/font = ExtResource("6_268yw")
-theme_override_font_sizes/font_size = 32
+theme_override_font_sizes/font_size = 22
 text = "E"
 horizontal_alignment = 1
 vertical_alignment = 1
@@ -92,7 +95,7 @@ offset_bottom = 11.5
 grow_horizontal = 2
 grow_vertical = 2
 theme_override_fonts/font = ExtResource("6_268yw")
-theme_override_font_sizes/font_size = 24
+theme_override_font_sizes/font_size = 9
 text = "You : Hello my friend, how you doing"
 horizontal_alignment = 1
 vertical_alignment = 1
@@ -128,7 +131,7 @@ offset_bottom = 2.0
 grow_horizontal = 2
 grow_vertical = 2
 theme_override_fonts/normal_font = ExtResource("6_268yw")
-theme_override_font_sizes/normal_font_size = 24
+theme_override_font_sizes/normal_font_size = 9
 text = "This a task"
 horizontal_alignment = 1
 vertical_alignment = 1
