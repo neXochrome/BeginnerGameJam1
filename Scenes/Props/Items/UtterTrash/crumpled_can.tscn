@@ -7,8 +7,8 @@ size = Vector3(0.22092696, 0.05743838, 0.30531025)
 
 [node name="crumpled-can" unique_id=1579491907 instance=ExtResource("1_nu7pp")]
 
-[node name="StaticBody3D" type="StaticBody3D" parent="Can" parent_id_path=PackedInt32Array(318982307) index="0" unique_id=466350205]
+[node name="StaticBody3D" type="StaticBody3D" parent="." index="0" unique_id=466350205]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.02871919, 0)
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Can/StaticBody3D" index="0" unique_id=988945141]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" index="0" unique_id=988945141]
 shape = SubResource("BoxShape3D_g713n")

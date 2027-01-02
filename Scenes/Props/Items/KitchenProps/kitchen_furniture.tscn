@@ -1,6 +1,8 @@
 [gd_scene format=4 uid="uid://bcsgs28j5qrla"]
 
 [ext_resource type="Texture2D" uid="uid://2qkm63l7kr6u" path="res://Assets/Models/Downloaded/ps1ps2_kitchen_props_assets_free_0.png" id="1_e7twd"]
+[ext_resource type="Script" uid="uid://cx4yxy8nswdvg" path="res://Scenes/Dish/dish.gd" id="1_i0lhs"]
+[ext_resource type="PackedScene" uid="uid://cvym4u1oh7nig" path="res://Scenes/Props/Items/KitchenProps/plate_empty.tscn" id="3_r6vkg"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_rldf6"]
 resource_name = "Atlas_Texture"
@@ -281,7 +283,11 @@ _surfaces = [{
 blend_shape_mode = 0
 shadow_mesh = SubResource("ArrayMesh_rk0fr")
 
-[node name="Kitchen Furniture" type="Node3D" unique_id=362224497]
+[sub_resource type="BoxShape3D" id="BoxShape3D_i0lhs"]
+size = Vector3(1.1481934, 0.80841064, 0.6899414)
+
+[node name="Kitchen Furniture" type="StaticBody3D" unique_id=830661787 groups=["Interaction", "Usable"]]
+script = ExtResource("1_i0lhs")
 
 [node name="Node3D" type="Node3D" parent="." unique_id=1359785622]
 transform = Transform3D(0.003, 0, 0, 0, 0.003, 0, 0, 0, 0.003, 0, 0, 0)
@@ -330,3 +336,69 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -35.071503, 133.72845, 135.51
 
 [node name="Short Cabinet Door_Atlas Texture_0" type="MeshInstance3D" parent="Node3D/Short Cabinet Door" unique_id=184240003]
 mesh = SubResource("ArrayMesh_mbdut")
+
+[node name="NotDished" type="Node3D" parent="." unique_id=1615396371]
+
+[node name="Plate" parent="NotDished" unique_id=777910148 instance=ExtResource("3_r6vkg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.1058341, 0.7538513, -0.13147083)
+
+[node name="Plate2" parent="NotDished" unique_id=111317514 instance=ExtResource("3_r6vkg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.1058341, 0.76465863, -0.13147083)
+
+[node name="Plate3" parent="NotDished" unique_id=840550993 instance=ExtResource("3_r6vkg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.1058341, 0.7742373, -0.13147083)
+
+[node name="Plate4" parent="NotDished" unique_id=1922785158 instance=ExtResource("3_r6vkg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.1058341, 0.7845559, -0.13147083)
+
+[node name="Plate5" parent="NotDished" unique_id=1298662442 instance=ExtResource("3_r6vkg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.1058341, 0.79549795, -0.13147083)
+
+[node name="Plate6" parent="NotDished" unique_id=1847089800 instance=ExtResource("3_r6vkg")]
+transform = Transform3D(0.98556465, 0.16929974, 0, -0.16929974, 0.98556465, 0, 0, 0, 1, -0.88189507, 0.7922856, -0.13147083)
+
+[node name="Plate7" parent="NotDished" unique_id=1789367749 instance=ExtResource("3_r6vkg")]
+transform = Transform3D(0.98556465, 0.16929974, 0, -0.16929974, 0.98556465, 0, 0, 0, 1, -0.8701708, 0.7969817, -0.13147083)
+
+[node name="Plate8" parent="NotDished" unique_id=21223087 instance=ExtResource("3_r6vkg")]
+transform = Transform3D(0.98556465, 0.16929974, 0, -0.16929974, 0.98556465, 0, 0, 0, 1, -0.8701708, 0.81072325, -0.13147083)
+
+[node name="Dished" type="Node3D" parent="." unique_id=1409648203]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.80113953, 0.10004336, 0)
+
+[node name="Plate" parent="Dished" unique_id=1675849190 instance=ExtResource("3_r6vkg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.1058341, 0.7538513, -0.13147083)
+
+[node name="Plate2" parent="Dished" unique_id=531906487 instance=ExtResource("3_r6vkg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.1058341, 0.76465863, -0.13147083)
+
+[node name="Plate3" parent="Dished" unique_id=1060817842 instance=ExtResource("3_r6vkg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.1058341, 0.7742373, -0.13147083)
+
+[node name="Plate4" parent="Dished" unique_id=126953842 instance=ExtResource("3_r6vkg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.1058341, 0.7845559, -0.13147083)
+
+[node name="Plate5" parent="Dished" unique_id=1404787196 instance=ExtResource("3_r6vkg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.1058341, 0.79549795, -0.13147083)
+
+[node name="Plate6" parent="Dished" unique_id=343359570 instance=ExtResource("3_r6vkg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.0958142, 0.8196437, -0.1276618)
+
+[node name="Plate7" parent="Dished" unique_id=611433441 instance=ExtResource("3_r6vkg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.0854905, 0.8313562, -0.13147083)
+
+[node name="Plate8" parent="Dished" unique_id=1657751858 instance=ExtResource("3_r6vkg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.0854905, 0.8450978, -0.13147083)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1441858907]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.96356064, 0.44716895, -0.15640289)
+shape = SubResource("BoxShape3D_i0lhs")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="." unique_id=1835091893]
+transform = Transform3D(-4.3711385e-08, 0, 0.99999994, 0, 1, 0, -0.99999994, 0, -4.3711385e-08, 0.16688171, 0.44018042, 0.9743228)
+shape = SubResource("BoxShape3D_i0lhs")
+
+[node name="DishTimer" type="Timer" parent="." unique_id=1971526849]
+wait_time = 10.0
+
+[connection signal="timeout" from="DishTimer" to="." method="_on_timer_timeout"]

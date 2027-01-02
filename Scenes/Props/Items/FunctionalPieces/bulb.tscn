@@ -7,8 +7,16 @@ radius = 0.2925
 
 [node name="Bulb" unique_id=928116280 instance=ExtResource("1_cce2d")]
 
-[node name="StaticBody3D" type="StaticBody3D" parent="SM_PSXH_Hanging_Bulb" parent_id_path=PackedInt32Array(1235871756) index="0" unique_id=2041919752]
+[node name="SM_PSXH_Hanging_Bulb" parent="." index="0" unique_id=1151150015]
+cast_shadow = 0
+
+[node name="StaticBody3D" type="StaticBody3D" parent="SM_PSXH_Hanging_Bulb" index="0" unique_id=2041919752]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.2925, 0)
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="SM_PSXH_Hanging_Bulb/StaticBody3D" index="0" unique_id=1209657566]
 shape = SubResource("SphereShape3D_cce2d")
+
+[node name="OmniLight3D" type="OmniLight3D" parent="SM_PSXH_Hanging_Bulb/StaticBody3D" index="1" unique_id=1611167630]
+shadow_enabled = true
+distance_fade_enabled = true
+omni_attenuation = 0.5

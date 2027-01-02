@@ -35,7 +35,7 @@ func _process(_delta: float) -> void:
 	
 func _on_tasks_finished():
 	step += 1
-	if step == 3:
+	if step == 4:
 		GameManager.task_manager.set_tasks([
 			{"action": "read", "text": "Read the note", "total": 1}
 		])

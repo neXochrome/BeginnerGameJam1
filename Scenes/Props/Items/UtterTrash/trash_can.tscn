@@ -1,17 +1,22 @@
 [gd_scene format=3 uid="uid://bl4ijxy0nldu1"]
 
 [ext_resource type="PackedScene" uid="uid://cnwd4m51n3ysa" path="res://Assets/Models/Downloaded/psx_trash_can.glb" id="1_exuhq"]
+[ext_resource type="Script" uid="uid://dj8whi8k0pol" path="res://Scenes/TrashCan/trash_can.gd" id="2_ucvuu"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_exuhq"]
 size = Vector3(1.0625, 2.0625, 0.9375)
 
-[node name="TrashCan" unique_id=1114796307 instance=ExtResource("1_exuhq")]
+[node name="TrashCan" unique_id=1114796307 groups=["Interaction", "Usable"] instance=ExtResource("1_exuhq")]
 
-[node name="Object_6" parent="Sketchfab_model/root/GLTF_SceneRootNode/_2/root_1/trash can_0" parent_id_path=PackedInt32Array(1393375053) index="0" unique_id=1304079928]
+[node name="Sketchfab_model" parent="." index="0" unique_id=2121387895]
+unique_name_in_owner = true
+
+[node name="Object_6" parent="Sketchfab_model/root/GLTF_SceneRootNode/_2/root_1/trash can_0" parent_id_path=PackedInt32Array(193867340) index="0" unique_id=1047722207]
 transform = Transform3D(0.625, 0, 0, 0, 0.625, 0, 0, 0, 0.625, 0, 0, 0)
 
-[node name="StaticBody3D" type="StaticBody3D" parent="Sketchfab_model/root/GLTF_SceneRootNode/_2/root_1/trash can_0/Object_6" index="0" unique_id=1549821313]
+[node name="StaticBody3D" type="StaticBody3D" parent="Sketchfab_model/root/GLTF_SceneRootNode/_2/root_1/trash can_0/Object_6" index="0" unique_id=1549821313 groups=["Interaction", "Usable"]]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.03125, 0)
+script = ExtResource("2_ucvuu")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Sketchfab_model/root/GLTF_SceneRootNode/_2/root_1/trash can_0/Object_6/StaticBody3D" index="0" unique_id=21023288]
 shape = SubResource("BoxShape3D_exuhq")

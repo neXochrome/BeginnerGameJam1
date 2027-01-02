@@ -1,7 +1,8 @@
-extends CSGBox3D
+extends StaticBody3D
 
 # Nodes References
-@onready var timer: Timer = $Timer
+@onready var eat_timer: Timer = $EatTimer
+@onready var pizza_slice: Node3D = $"Node3D/Pizza Slice"
 
 # Variables
 var step := 0
@@ -9,6 +10,7 @@ var eating := false
 
 # Functions
 func _ready() -> void:
+	pizza_slice.visible = true
 	GameManager.task_manager.finished.connect(_on_tasks_finished)
 
 func Aim():
@@ -27,8 +29,8 @@ func Interact():
 	NotAim()
 	GameManager.player_locked = true
 	GameManager.task_manager.objective.text = "Eat the food on the table (1/1)"
-	timer.start()
-	GameManager.fill_bar(timer.wait_time)
+	eat_timer.start()
+	GameManager.fill_bar(eat_timer.wait_time)
 	
 func _on_tasks_finished():
 	step += 1
@@ -41,4 +43,4 @@ func _on_timer_timeout() -> void:
 	GameManager.player_locked = false 
 	GameManager.task_manager.to_do("eat")
 	NotAim()
-	queue_free()
+	pizza_slice.visible = false
