@@ -1,4 +1,4 @@
-extends CSGBox3D
+extends StaticBody3D
 
 @onready var audio: AudioStreamPlayer3D = $Audio
 var busy := false
@@ -22,7 +22,6 @@ func Interact():
 	GameManager.player_locked = false
 	GameManager.task_manager.to_do("Clean")
 	hide()
-	use_collision = false
 	audio.play()
 	await audio.finished
 	queue_free()

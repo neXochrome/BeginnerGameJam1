@@ -1,14 +1,30 @@
 [gd_scene format=3 uid="uid://c0siwmjpygpw2"]
 
 [ext_resource type="PackedScene" uid="uid://dvmbgq4n3bfkp" path="res://Assets/Models/Downloaded/HomeFurniture_and_Items/SM_PSXH_Phone_Base.glb" id="1_ko4ba"]
+[ext_resource type="Script" uid="uid://da5a2tu0pb6gb" path="res://Scenes/Phone/phone.gd" id="2_4yqxh"]
+[ext_resource type="PackedScene" uid="uid://nev3xaxcldpp" path="res://Assets/Models/Downloaded/HomeFurniture_and_Items/SM_PSXH_Phone_Handset.glb" id="3_05h0j"]
+[ext_resource type="AudioStream" uid="uid://cirl3mprtmhgj" path="res://Assets/SFX/scottishperson-sound-effect-old-phone-191761.mp3" id="4_hikrt"]
+[ext_resource type="AudioStream" uid="uid://cej8d7laqrhx" path="res://Assets/SFX/freesound_community-phone-pick-up-46796.mp3" id="5_qjyx8"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_ko4ba"]
 size = Vector3(0.2626243, 0.142, 0.2098355)
 
 [node name="PhoneBase" unique_id=113883223 instance=ExtResource("1_ko4ba")]
 
-[node name="StaticBody3D" type="StaticBody3D" parent="SM_PSXH_Phone_Base" parent_id_path=PackedInt32Array(1543036424) index="0" unique_id=1103784190]
+[node name="StaticBody3D" type="StaticBody3D" parent="SM_PSXH_Phone_Base" parent_id_path=PackedInt32Array(533614903) index="0" unique_id=1103784190 groups=["Interaction", "Usable"]]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.026312143, 0.071, 0.004917741)
+script = ExtResource("2_4yqxh")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="SM_PSXH_Phone_Base/StaticBody3D" index="0" unique_id=972327596]
 shape = SubResource("BoxShape3D_ko4ba")
+
+[node name="SM_PSXH_Phone_Handset2" parent="SM_PSXH_Phone_Base/StaticBody3D" index="1" unique_id=2126739998 instance=ExtResource("3_05h0j")]
+transform = Transform3D(1.4458112, 0, 0, 0, 1, 0, 0, 0, 1.3112437, -0.020982161, -0.00229799, -0.0061264336)
+
+[node name="Ringing" type="AudioStreamPlayer3D" parent="SM_PSXH_Phone_Base/StaticBody3D" index="2" unique_id=1504497344]
+stream = ExtResource("4_hikrt")
+bus = &"SFX"
+
+[node name="Pickup" type="AudioStreamPlayer3D" parent="SM_PSXH_Phone_Base/StaticBody3D" index="3" unique_id=1765787896]
+stream = ExtResource("5_qjyx8")
+bus = &"SFX"

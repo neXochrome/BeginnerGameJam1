@@ -1,0 +1,5 @@
+[gd_scene format=3 uid="uid://dbq8283ulpcxq"]
+
+[ext_resource type="PackedScene" uid="uid://ccdnxjcb20s66" path="res://Assets/Models/Downloaded/crumpled-can.glb" id="1_xkk2i"]
+
+[node name="crumpled-can" unique_id=973417705 instance=ExtResource("1_xkk2i")]

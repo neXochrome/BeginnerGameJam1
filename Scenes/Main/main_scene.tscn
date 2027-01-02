@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://yoyuhgr6dsp1"]
 
 [ext_resource type="Texture2D" uid="uid://cbsfrdho1po2l" path="res://Assets/Textures/PrototypeTextures/Dark/texture_07.png" id="1_nmunk"]
+[ext_resource type="Texture2D" uid="uid://cs8pkbjqikrpo" path="res://Assets/Textures/starry-night.png" id="1_vsipk"]
 [ext_resource type="PackedScene" uid="uid://dg48whe6qoo3k" path="res://Scenes/Props/Road/three_way_road.tscn" id="2_dahi5"]
 [ext_resource type="PackedScene" uid="uid://d38locbocja67" path="res://Scenes/Player/player.tscn" id="2_nmunk"]
 [ext_resource type="PackedScene" uid="uid://c5tkdg4sqloys" path="res://Scenes/Props/Road/straight_road.tscn" id="3_ip5ju"]
@@ -11,12 +12,12 @@
 [ext_resource type="Texture2D" uid="uid://c38o1ouq8pby4" path="res://Assets/Textures/grass 17 - 128x128.png" id="7_y36h8"]
 [ext_resource type="PackedScene" uid="uid://dy6trs8aby1rb" path="res://Scenes/Props/CustomHouses/house_1.tscn" id="8_1hu8h"]
 
-[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_ywtrf"]
-sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
-ground_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
+[sub_resource type="PanoramaSkyMaterial" id="PanoramaSkyMaterial_6tgd8"]
+panorama = ExtResource("1_vsipk")
+filter = false
 
 [sub_resource type="Sky" id="Sky_k0o2j"]
-sky_material = SubResource("ProceduralSkyMaterial_ywtrf")
+sky_material = SubResource("PanoramaSkyMaterial_6tgd8")
 
 [sub_resource type="Environment" id="Environment_dahi5"]
 background_mode = 2
@@ -535,4 +536,7 @@ metadata/scale_affect_labels = true
 metadata/_edit_lock_ = true
 
 [node name="House1" parent="." unique_id=1170550813 instance=ExtResource("8_1hu8h")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 28, 0, 99)
+
+[node name="House1" parent="House1" unique_id=1480751857 instance=ExtResource("8_1hu8h")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 28, 0, 99)

@@ -1,5 +1,6 @@
 [gd_scene format=4 uid="uid://bjotidowf4hq3"]
 
+[ext_resource type="Script" uid="uid://bqwa83sai6yrb" path="res://Scenes/lasagna/lasagna.gd" id="1_pgpxb"]
 [ext_resource type="Texture2D" uid="uid://2qkm63l7kr6u" path="res://Assets/Models/Downloaded/ps1ps2_kitchen_props_assets_free_0.png" id="1_vwnpn"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_rldf6"]
@@ -79,7 +80,11 @@ _surfaces = [{
 blend_shape_mode = 0
 shadow_mesh = SubResource("ArrayMesh_xdx5a")
 
-[node name="Plate" type="Node3D" unique_id=777910148]
+[sub_resource type="BoxShape3D" id="BoxShape3D_vwnpn"]
+size = Vector3(0.26367188, 0.0107421875, 0.24804688)
+
+[node name="Plate" type="StaticBody3D" unique_id=686448446 groups=["Interaction", "Usable"]]
+script = ExtResource("1_pgpxb")
 
 [node name="Node3D" type="Node3D" parent="." unique_id=638845796]
 transform = Transform3D(0.004, 0, 0, 0, 0.004, 0, 0, 0, 0.004, 0, 0, 0)
@@ -92,3 +97,11 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.1451683, 0.6450958, 5.14428
 
 [node name="Pizza Slice_Atlas Texture_0" type="MeshInstance3D" parent="Node3D/Pizza Slice" unique_id=709474144]
 mesh = SubResource("ArrayMesh_hgofx")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=2043976609]
+shape = SubResource("BoxShape3D_vwnpn")
+
+[node name="EatTimer" type="Timer" parent="." unique_id=1448631315]
+wait_time = 5.0
+
+[connection signal="timeout" from="EatTimer" to="." method="_on_timer_timeout"]

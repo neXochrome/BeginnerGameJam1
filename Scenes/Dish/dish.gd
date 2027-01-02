@@ -1,9 +1,9 @@
 extends StaticBody3D
 
 # Nodes References
-@onready var not_dished: MeshInstance3D = $NotDished
-@onready var dished: MeshInstance3D = $Dished
-@onready var timer: Timer = $Timer
+@onready var not_dished: Node3D = $NotDished
+@onready var dished: Node3D = $Dished
+@onready var dish_timer: Timer = $DishTimer
 
 # Variables
 var step := 0
@@ -31,12 +31,12 @@ func Interact():
 	NotAim()
 	GameManager.player_locked = true
 	GameManager.task_manager.objective.text = "Clear out the plates on sale (1/1)"
-	timer.start()
-	GameManager.fill_bar(timer.wait_time)
+	dish_timer.start()
+	GameManager.fill_bar(dish_timer.wait_time)
 	
 func _on_tasks_finished():
 	step += 1
-	if step == 4:
+	if step == 3:
 		GameManager.task_manager.set_tasks([
 			{"action": "dish", "text": "Clear out the plates on sale", "total": 1}
 		])
